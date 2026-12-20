@@ -1,0 +1,88 @@
+category: life
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/home-sounds/icon.webp
+accent: '#915136'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.notalone.home
+    name:
+      zh: 独居音效屋
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.notalone.home
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.3
+screenshots:
+  en:
+  - src: /images/home-sounds/hm-1.webp
+    alt: Cooking sound playback
+  - src: /images/home-sounds/hm-2.webp
+    alt: Household sound scene picker
+  - src: /images/home-sounds/hm-3.webp
+    alt: Safety tips for unexpected visitors
+  - src: /images/home-sounds/hm-4.webp
+    alt: Advice on answering a knock
+  zh:
+  - src: /images/home-sounds/hm-1.webp
+    alt: 烹饪音效播放界面
+  - src: /images/home-sounds/hm-2.webp
+    alt: 居家声音场景选择
+  - src: /images/home-sounds/hm-3.webp
+    alt: 陌生人来访相关小知识
+  - src: /images/home-sounds/hm-4.webp
+    alt: 陌生人敲门应对指南
+en:
+  name: Home Sounds
+  tagline: Play familiar sounds around the house
+  description: Play a short spoken response when a delivery arrives or put on familiar household sounds in the background. Choose a brief cue for the doorstep or let kitchen and running-water sounds continue for a while.
+  badges:
+  - Home sounds
+  - Spoken replies
+  - Timer
+  highlights:
+  - icon: hand
+    title: Doorstep replies
+    description: Choose a prerecorded line that fits the delivery.
+  - icon: layout
+    title: Household sounds
+    description: Pick chopping, running water or a ringing phone.
+  - icon: zap
+    title: A quick cue
+    description: Tap an effect when a single brief sound is enough.
+  - icon: clock
+    title: Loop or set a timer
+    description: Loop a room sound while you are busy, or set it to stop after a short interval.
+  faqs:
+  - q: Which sound plays a short reply for a delivery?
+    a: Choose a prerecorded doorstep reply. Kitchen and running-water sounds are intended for background playback.
+  - q: Can I stop a looping sound after a set time?
+    a: Yes. Choose a playback duration and the loop stops when the timer ends.
+zh:
+  name: 独居音效屋
+  tagline: 播放厨房和客厅音效，选择门口应答语音
+  description: 在家等外卖、快递时，可以播放一句门口应答，或让厨房切菜声、洗手声等日常声音在背景里响起。按当下的场景选择一段短音效，也能让环境声持续一会儿。
+  badges:
+  - 居家音效
+  - 门口应答
+  - 定时停止
+  highlights:
+  - icon: hand
+    title: 门口应答
+    description: 快递到门口时，从预录语音里选择符合当下情景的一句。
+  - icon: layout
+    title: 厨房与日常
+    description: 在切菜声、流水声和电话铃声等生活音效之间选择。
+  - icon: zap
+    title: 短声播放
+    description: 只需要一声提示时，直接点选对应音效播放。
+  - icon: clock
+    title: 循环和定时
+    description: 可以让环境声一直循环，也可以设定播放时间，到点自动停止。
+  faqs:
+  - q: 外卖到了，想让手机播一句话，选哪种声音？
+    a: 选择门口应答中的预录语句。切菜声、流水声等环境音更适合持续作为背景。
+  - q: 环境声可以播一段时间后自己停吗？
+    a: 可以为循环播放设置时长，计时结束时声音会自动停止。

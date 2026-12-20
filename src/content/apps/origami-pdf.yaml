@@ -1,0 +1,93 @@
+category: efficiency
+applicationCategory: UtilitiesApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/origami-pdf/icon.webp
+accent: '#2b6db8'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-07'
+    package: com.vector123.origamipdf.hm
+    name:
+      zh: 纸鹤PDF
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.origamipdf.hm
+    privacy: https://vector123.com/legal/origamipdf-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/origami-pdf/hm-1.webp
+    alt: PDF reading and annotation tools
+  - src: /images/origami-pdf/hm-2.webp
+    alt: Document conversion and merging options
+  - src: /images/origami-pdf/hm-3.webp
+    alt: Page numbering and watermark features
+  - src: /images/origami-pdf/hm-4.webp
+    alt: Background tools and watermark settings
+  - src: /images/origami-pdf/hm-5.webp
+    alt: Page number position preview
+  zh:
+  - src: /images/origami-pdf/hm-1.webp
+    alt: PDF 阅读和批注工具
+  - src: /images/origami-pdf/hm-2.webp
+    alt: 长图转换、合并与图片转 PDF
+  - src: /images/origami-pdf/hm-3.webp
+    alt: 页码与水印功能说明
+  - src: /images/origami-pdf/hm-4.webp
+    alt: 背景处理介绍与水印设置
+  - src: /images/origami-pdf/hm-5.webp
+    alt: 添加页码时的位置预览
+en:
+  name: Origami PDF
+  tagline: Read and annotate PDF files
+  description: Read and annotate PDFs on your phone, then bring scattered files together. Combine documents, turn photos into a PDF or share pages as one long image that someone can read directly in a chat.
+  badges:
+  - PDF markup
+  - Merge files
+  - Long images
+  highlights:
+  - icon: hand
+    title: Annotate as you read
+    description: Highlight a passage while reading, then return to your marked pages when organizing the document.
+  - icon: layout
+    title: Combine files
+    description: Gather several PDFs for one project into a single document.
+  - icon: image
+    title: Images and PDFs
+    description: Collect photographed pages in a PDF or turn PDF content into a tall image.
+  - icon: check
+    title: Numbers and watermarks
+    description: Add page numbers for reference or a watermark to indicate intended use.
+  faqs:
+  - q: Can I turn photos of printed pages into one file?
+    a: Use image-to-PDF conversion to collect the photos in a document. Existing PDFs can be combined with the merge tool.
+  - q: How can I share pages for reading directly in a chat?
+    a: Export the pages as one long image so the recipient can scroll through them in the conversation.
+zh:
+  name: 纸鹤PDF
+  tagline: 阅读和批注 PDF，整理页面并转换文档格式
+  description: 用手机读 PDF、标注重点，再把散落的资料整理成一份文档。可以合并多份文件，把一组照片装订成 PDF，也可以把需要分享的页面转成长图，方便对方直接翻看。
+  badges:
+  - PDF 批注
+  - 文件合并
+  - 长图导出
+  highlights:
+  - icon: hand
+    title: 阅读批注
+    description: 阅读时标注重点，整理文档时回看标记过的页面。
+  - icon: layout
+    title: 合并文档
+    description: 把同一项目的多份 PDF 合在一起，减少来回切换文件的次数。
+  - icon: image
+    title: 图片与 PDF 互转
+    description: 把拍下的纸质资料整理成 PDF，或将 PDF 内容转成长图。
+  - icon: check
+    title: 页码与水印
+    description: 分发资料前添加页码或水印，便于引用和区分用途。
+  faqs:
+  - q: 几张纸质资料的照片能合成一个文件吗？
+    a: 可以用图片转 PDF 把照片整理成文档。有多份现成 PDF 时可用合并功能。
+  - q: 对方想在聊天窗口直接看内容怎么办？
+    a: 用转长图功能把页面生成一张连续图片，发送后就可以上下滑动阅读。

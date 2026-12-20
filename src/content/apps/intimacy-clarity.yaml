@@ -1,0 +1,103 @@
+category: life
+visible: true
+featured: false
+order: 0
+publishedAt: '2026-11-20'
+icon: /images/intimacy-clarity/icon.webp
+accent: '#c24d61'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.intimacyclarity
+    name:
+      en: 'Intimacy Clarity: Private Log'
+      zh: 亲密有数：私密日记
+    url: https://play.google.com/store/apps/details?id=com.vector123.intimacyclarity
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/intimacy-clarity-privacy-policy.md
+    privacyLang: en
+    version: 1.0.0
+  harmonyOS:
+    versionReleasedAt: '2026-12-07'
+    package: com.vector123.hm.intimacyclarity
+    name:
+      zh: 亲密有数
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.intimacyclarity
+    privacy: https://vector123.com/legal/intimacy-privacy-policy-zh.html
+    privacyLang: zh-CN
+    version: 1.0.1
+screenshots:
+  en:
+  - src: /images/intimacy-clarity/play-1.webp
+    alt: Recent entries overview
+  - src: /images/intimacy-clarity/play-2.webp
+    alt: Calendar and list history options
+  - src: /images/intimacy-clarity/play-3.webp
+    alt: Rating trend graph
+  - src: /images/intimacy-clarity/play-4.webp
+    alt: November calendar history
+  - src: /images/intimacy-clarity/play-5.webp
+    alt: Privacy and security settings
+  zh:
+  - src: /images/intimacy-clarity/hm-1.webp
+    alt: 体验记录与近期状态
+  - src: /images/intimacy-clarity/hm-2.webp
+    alt: 本地保存与账号说明
+  - src: /images/intimacy-clarity/hm-3.webp
+    alt: 选择评分填写记录
+  - src: /images/intimacy-clarity/hm-4.webp
+    alt: 日历查找与评分变化
+  - src: /images/intimacy-clarity/hm-5.webp
+    alt: 数据依据与参考范围说明
+en:
+  name: Intimacy Clarity
+  tagline: Keep a private intimacy journal
+  description: Keep a private journal of intimate moments as an adult. Start with a rating and add only the context you want to remember. Later, look back through the calendar or search your notes to understand changes in your own entries.
+  badges:
+  - Local journal
+  - PIN lock
+  - Trends
+  highlights:
+  - icon: hand
+    title: As much detail as you like
+    description: Log a rating alone or include the time, duration, tags and a note.
+  - icon: clock
+    title: Calendar and list
+    description: Browse by date or search for a phrase you remember.
+  - icon: chart
+    title: Rating trends
+    description: Use the history view to revisit individual notes alongside changes over time.
+  - icon: shield
+    title: Access and backups
+    description: Set an optional PIN or save an encrypted backup with a password you choose.
+  faqs:
+  - q: Do I need to record duration and personal details every time?
+    a: A rating is enough. Add the time, duration, tags or notes only if you want to.
+  - q: How can I find the notes behind a change in ratings?
+    a: Check the trend, then browse the calendar for those dates or search for a phrase from your notes.
+zh:
+  name: 亲密有数
+  tagline: 私密记录亲密生活，回顾日记和变化趋势
+  description: 这本面向成年人的私人日记，可以只留下一次感受评分，也可以补上时间、标签和几句话。日后按日期翻看或检索笔记，把一段时间的变化和当时的具体感受联系起来。
+  badges:
+  - 本地日记
+  - PIN 锁
+  - 趋势回顾
+  highlights:
+  - icon: hand
+    title: 记录详略自选
+    description: 只记评分，或补充时间、时长、标签和当下的想法。
+  - icon: clock
+    title: 日历与列表
+    description: 记得日期时翻日历，记得关键词时用搜索找回某篇记录。
+  - icon: chart
+    title: 评分趋势
+    description: 从趋势回到单次记录，对照当时写下的内容。
+  - icon: shield
+    title: 日记访问与备份
+    description: 可选用 PIN 锁，也可以用自设密码保存加密备份。
+  faqs:
+  - q: 每次都要填写时长和详细内容吗？
+    a: 可以只记一个评分。时间、时长、标签和笔记按需补充即可。
+  - q: 想回顾某段时间的感受，怎样找回原来的笔记？
+    a: 先看评分趋势，再按日期翻日历。记得某个词时也可以搜索记录。

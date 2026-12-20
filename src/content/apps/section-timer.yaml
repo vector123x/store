@@ -1,0 +1,95 @@
+category: efficiency
+applicationCategory: UtilitiesApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2023-01-07'
+icon: /images/section-timer/icon.webp
+accent: '#1ccbcb'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.pomodoro.focustimer.tomatoclock
+    name:
+      en: 'Section Timer: Pomodoro Focus'
+      zh: 分时器 - 番茄钟学习计时器
+    url: https://play.google.com/store/apps/details?id=com.vector123.pomodoro.focustimer.tomatoclock
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/pomodoro-timer-privacy-policy.md
+    privacyLang: en
+    version: 1.0.12
+screenshots:
+  en:
+  - src: /images/section-timer/play-1.webp
+    alt: Green 25-minute focus timer
+  - src: /images/section-timer/play-2.webp
+    alt: Break countdown with 37 seconds left
+  - src: /images/section-timer/play-3.webp
+    alt: Completed countdown at zero
+  - src: /images/section-timer/play-4.webp
+    alt: Pink focus timer with umbrella
+  - src: /images/section-timer/play-5.webp
+    alt: Purple focus timer with cactus
+  zh:
+  - src: /images/section-timer/play-1.webp
+    alt: 绿色二十五分钟专注计时
+  - src: /images/section-timer/play-2.webp
+    alt: 休息倒计时剩余三十七秒
+  - src: /images/section-timer/play-3.webp
+    alt: 倒计时归零完成界面
+  - src: /images/section-timer/play-4.webp
+    alt: 带遮阳伞的粉色专注计时
+  - src: /images/section-timer/play-5.webp
+    alt: 带仙人掌的紫色专注计时
+en:
+  name: Section Timer
+  tagline: Break study time into focus sessions
+  description: Break a study session or writing project into timed stretches of work and rest. Start with the classic Pomodoro rhythm or set separate durations for each part, then choose a background sound to accompany the session.
+  badges:
+  - Pomodoro
+  - Custom breaks
+  - Soundscapes
+  highlights:
+  - icon: clock
+    title: Classic Pomodoro
+    description: Try a 25-minute focus period followed by a five-minute break for your next study block.
+  - icon: hand
+    title: Your own intervals
+    description: Set work and break lengths independently for quick drills or longer writing.
+  - icon: moon
+    title: Background sounds
+    description: Choose an ambient sound for reading or a pause between sessions.
+  - icon: target
+    title: A clear countdown
+    description: Check the remaining time at a glance without leaving the timer.
+  faqs:
+  - q: Do I have to stop reading after 25 minutes?
+    a: The classic cycle is 25 minutes on and five off. Set your own focus and break lengths for longer reading.
+  - q: Can I play sound while a focus timer runs?
+    a: Yes. Choose an in-app background sound to accompany the countdown.
+zh:
+  name: 分时器
+  tagline: 用番茄倒计时安排学习，在专注和休息间切换
+  description: 把阅读、写作或备考安排成一轮轮专注和短休息。可以从经典的番茄钟开始，也能按任务长短分别设置工作与休息时间，再选一段适合当前环境的背景音。
+  badges:
+  - 番茄计时
+  - 自定间隔
+  - 背景音
+  highlights:
+  - icon: clock
+    title: 经典番茄钟
+    description: 试试专注 25 分钟、休息 5 分钟的学习节奏。
+  - icon: hand
+    title: 自定义时长
+    description: 把专注与休息时间分开设置，适应背单词或长篇写作的节奏。
+  - icon: moon
+    title: 环境背景音
+    description: 为阅读或休息选择一段背景声音，给不同阶段换个氛围。
+  - icon: target
+    title: 简洁倒计时
+    description: 把剩余时间放在视线中心，看一眼就知道本轮还剩多久。
+  faqs:
+  - q: 想读书 40 分钟再休息，必须按 25 分钟一轮吗？
+    a: 25 分钟专注和 5 分钟休息是经典组合，专注与休息时长都可以单独修改。
+  - q: 专注计时期间能同时播放声音吗？
+    a: 可以选择应用内的背景音，让它伴随倒计时播放。

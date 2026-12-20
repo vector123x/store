@@ -1,0 +1,93 @@
+category: tools
+applicationCategory: MultimediaApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/local-reader/icon.webp
+accent: '#dfa26a'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-09'
+    package: com.vector123.hm.localreader.audiobook
+    name:
+      zh: 本地听书阅读器
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.localreader.audiobook
+    privacy: https://vector123.com/legal/tts-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.3.2
+screenshots:
+  en:
+  - src: /images/local-reader/hm-1.webp
+    alt: Importing books for reading or narration
+  - src: /images/local-reader/hm-2.webp
+    alt: Chapter three in the narration view
+  - src: /images/local-reader/hm-3.webp
+    alt: Table of contents and bookmarks
+  - src: /images/local-reader/hm-4.webp
+    alt: Search results within the book
+  - src: /images/local-reader/hm-5.webp
+    alt: Sleep timer with sentence and chapter options
+  zh:
+  - src: /images/local-reader/hm-1.webp
+    alt: 导入本地书籍阅读或朗读
+  - src: /images/local-reader/hm-2.webp
+    alt: 第三回正文与朗读界面
+  - src: /images/local-reader/hm-3.webp
+    alt: 章节目录和书签
+  - src: /images/local-reader/hm-4.webp
+    alt: 在书中查找千秋的结果
+  - src: /images/local-reader/hm-5.webp
+    alt: 定时、句末或章末停止朗读
+en:
+  name: Local Book Reader
+  tagline: Listen to books and documents offline
+  description: Bring novels, ebooks and working documents into a single local library. Read on screen at your desk, switch to device narration while walking and mark passages you want to study when you sit down again.
+  badges:
+  - Read aloud
+  - Ebook import
+  - Bookmarks
+  highlights:
+  - icon: grid
+    title: Ebook formats
+    description: Add EPUB, MOBI, AZW3 and plain text books to the shelf.
+  - icon: layout
+    title: Read documents
+    description: Keep PDF, Word and Markdown files alongside your reading material.
+  - icon: hand
+    title: Read or listen
+    description: Start with a file on your phone. When you finish listening, switch back to the text to study a passage.
+  - icon: clock
+    title: Progress and bookmarks
+    description: Return to your last position or jump back to a bookmarked passage.
+  faqs:
+  - q: Can I keep books and work documents on the same shelf?
+    a: Yes. Import EPUB, MOBI and TXT books alongside PDF and Word documents.
+  - q: How can I return to a passage I heard?
+    a: Switch to the text and bookmark the passage. Later, open the bookmark or resume from your saved position.
+zh:
+  name: 本地听书阅读器
+  tagline: 导入电子书和文档，在阅读与离线朗读间切换
+  description: 把手机里的小说、电子书和工作文档放进同一个书架。坐下时翻页阅读，出门后改用设备语音朗读，遇到想仔细看的段落再切回文字，用书签留住下次要回来的位置。
+  badges:
+  - 本地听书
+  - 多格式导入
+  - 书签续读
+  highlights:
+  - icon: grid
+    title: 电子书导入
+    description: 把 EPUB、MOBI、AZW3 和 TXT 等常见格式的书籍导入书架。
+  - icon: layout
+    title: 文档阅读
+    description: 把 PDF、Word 和 Markdown 资料放在一起，方便翻阅学习材料。
+  - icon: hand
+    title: 听读切换
+    description: 导入手机中的书籍，听到想细读的段落时切回文字阅读。
+  - icon: clock
+    title: 进度与书签
+    description: 保存上次阅读的位置，给需要反复查看的段落加上书签。
+  faqs:
+  - q: 电子书和办公文件能放在同一个书架吗？
+    a: 可以。书架支持 EPUB、MOBI、TXT 等电子书，也能导入 PDF 和 Word 文档。
+  - q: 听到一段想仔细读的内容，怎么留住位置？
+    a: 切回文字阅读，在这一段加书签。下次可从书签或保存的阅读进度继续。

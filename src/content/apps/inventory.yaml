@@ -1,0 +1,93 @@
+category: efficiency
+applicationCategory: BusinessApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/inventory/icon.webp
+accent: '#23a7e9'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.wuzhangguanjia
+    name:
+      zh: 物品在册
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.wuzhangguanjia
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.5
+screenshots:
+  en:
+  - src: /images/inventory/hm-1.webp
+    alt: Inventory value and subscriptions
+  - src: /images/inventory/hm-2.webp
+    alt: Subscription and laptop entries
+  - src: /images/inventory/hm-3.webp
+    alt: Purchase timeline grouped by month
+  - src: /images/inventory/hm-4.webp
+    alt: Clothing and electronics list
+  - src: /images/inventory/hm-5.webp
+    alt: Export and import settings
+  zh:
+  - src: /images/inventory/hm-1.webp
+    alt: 物品总价值与订阅概览
+  - src: /images/inventory/hm-2.webp
+    alt: 爱奇艺订阅与笔记本电脑条目
+  - src: /images/inventory/hm-3.webp
+    alt: 按月份整理的物品时间线
+  - src: /images/inventory/hm-4.webp
+    alt: 服装和电子设备列表
+  - src: /images/inventory/hm-5.webp
+    alt: 数据导出和导入设置
+en:
+  name: Personal Inventory
+  tagline: Catalog purchases and subscriptions
+  description: Keep purchases, warranties and recurring subscriptions together. Check what a device cost, look up when its warranty ends or review upcoming charges without hunting through old receipts and renewal messages.
+  badges:
+  - Renewals
+  - Warranties
+  - Reminders
+  highlights:
+  - icon: layout
+    title: Purchase records
+    description: Store purchase dates, prices and warranty details for service visits.
+  - icon: clock
+    title: Recurring costs
+    description: Keep renewal dates and accumulated subscription fees beside your one-off purchases.
+  - icon: chart
+    title: Purchase timeline
+    description: Review purchases and renewals by month or year with totals for the period.
+  - icon: target
+    title: Find an item
+    description: Narrow the list by platform, category or name to find a particular entry.
+  faqs:
+  - q: How do I separate an introductory price from later charges?
+    a: Record the initial discount, renewal cycle and next charge under the subscription. Review its cumulative cost as it renews.
+  - q: Where can I find an appliance warranty when arranging a repair?
+    a: Search by item name or seller and open the purchase record for its date and warranty details.
+zh:
+  name: 物品在册
+  tagline: 登记物品价格和保修期，在时间线上回顾订阅开销
+  description: 把新买的家电、常用数码产品和按月续费的服务记在一起。想知道一件东西花了多少、还在不在保修期，或下个月有哪些订阅要扣款时，都能从记录里查到。
+  badges:
+  - 订阅追踪
+  - 保修管理
+  - 到期提醒
+  highlights:
+  - icon: layout
+    title: 物品档案
+    description: 按物品记下购买日期、价格和保修信息，维修时方便查询。
+  - icon: clock
+    title: 订阅与续费
+    description: 记录下一次扣款日期和累计订阅费用，与一次性购买的物品分开管理。
+  - icon: chart
+    title: 物历时间线
+    description: 按年或月回顾新购物品与续费事件，查看这段时间的合计花费。
+  - icon: target
+    title: 搜索与筛选
+    description: 按平台、分类或名称缩小范围，找出要核对的那一笔。
+  faqs:
+  - q: 怎样区分订阅首月优惠和后续扣款？
+    a: 把订阅当作周期性项目，分别记录首单优惠、续费周期和下次扣款日期，续费后可查累计花费。
+  - q: 家电需要维修时从哪里查保修资料？
+    a: 按名称或购买平台找到物品档案，查看当时填写的购买日期和保修信息。

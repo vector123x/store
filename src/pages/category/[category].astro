@@ -1,0 +1,8 @@
+---
+import Home from '../../components/Home.astro';
+import { categoryPaths } from '../../lib/catalog';
+export async function getStaticPaths() {
+  return categoryPaths();
+}
+---
+<Home lang="en" category={Astro.props.category} />

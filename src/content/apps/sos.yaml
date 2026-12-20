@@ -1,0 +1,92 @@
+category: tools
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/sos/icon.webp
+accent: '#6685ca'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.zhaoying.sos
+    name:
+      zh: SOS求助工具
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.zhaoying.sos
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/sos/hm-1.webp
+    alt: Ready screen and brightness option
+  - src: /images/sos/hm-2.webp
+    alt: Full-screen help message
+  - src: /images/sos/hm-3.webp
+    alt: Active alarm with exit countdown
+  - src: /images/sos/hm-4.webp
+    alt: Disguised conversation view
+  - src: /images/sos/hm-5.webp
+    alt: Siren and buzzer selection
+  zh:
+  - src: /images/sos/hm-1.webp
+    alt: 准备状态与亮度增强选项
+  - src: /images/sos/hm-2.webp
+    alt: 全屏显示我需要帮助
+  - src: /images/sos/hm-3.webp
+    alt: 警报中的长按退出倒计时
+  - src: /images/sos/hm-4.webp
+    alt: 伪装聊天界面
+  - src: /images/sos/hm-5.webp
+    alt: 警笛和蜂鸣等报警音效
+en:
+  name: SOS Tool
+  tagline: Prepare a discreet request for help
+  description: Show a written request for help when speaking is difficult. The app offers a chat-style display, audible alerts and shortcuts for calling preset contacts. Displaying a message on screen does not automatically contact emergency services.
+  badges:
+  - Silent display
+  - Alerts
+  - Call shortcuts
+  highlights:
+  - icon: layout
+    title: Silent display
+    description: Choose a Chinese or English prompt or loop your own written message.
+  - icon: hand
+    title: Chat-style screen
+    description: Customize a nickname and lines of text for a simulated conversation on screen.
+  - icon: zap
+    title: Audible alerts
+    description: Select an alert sound and choose immediate or delayed playback.
+  - icon: clock
+    title: Contact shortcuts
+    description: Set up two contacts and start a call from the home screen.
+  faqs:
+  - q: Does displaying a message automatically notify a contact?
+    a: No. The text and simulated chat appear on your screen. They do not message anyone or contact emergency services. Calling is a separate action.
+  - q: How many contacts can I set up for quick calling?
+    a: You can preset two contacts and choose one from the home screen to start a call.
+zh:
+  name: SOS求助工具
+  tagline: 通过聊天式界面，在不便出声时传递求助信息
+  description: 不方便开口时，可以把求助文字显示在屏幕上，让身边的人看到。应用还提供聊天样式的展示界面、声音警报和预设联系人的拨号入口。屏幕展示本身不会自动通知救援人员。
+  badges:
+  - 无声展示
+  - 声音警报
+  - 拨号快捷键
+  highlights:
+  - icon: layout
+    title: 无声文字展示
+    description: 选择中文或英文提示，也能自定义要在屏幕上循环展示的文字。
+  - icon: hand
+    title: 聊天样式
+    description: 设置昵称和对话内容，以模拟聊天的形式在本机展示信息。
+  - icon: zap
+    title: 声音警报
+    description: 从不同警报声中选择，支持立即播放或延迟触发。
+  - icon: clock
+    title: 常用联系人
+    description: 预先设置两位联系人，需要时可从首页发起拨号。
+  faqs:
+  - q: 屏幕上的求助文字会自动发给联系人吗？
+    a: 文字展示和模拟聊天只在本机显示，不会自动发送消息或联系救援服务。拨号需要另行操作。
+  - q: 可以预先设置几位紧急联系人？
+    a: 可以设置两位，之后从首页选择联系人发起拨号。

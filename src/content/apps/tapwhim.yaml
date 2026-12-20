@@ -1,0 +1,100 @@
+category: tools
+applicationCategory: EntertainmentApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2026-11-27'
+icon: /images/tapwhim/icon.webp
+accent: '#a6818a'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.pickora
+    name:
+      en: 'TapWhim: Random Finger Picker'
+      zh: 指尖选人
+    url: https://play.google.com/store/apps/details?id=com.vector123.pickora
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/refs/heads/master/pickora-privacy-policy.md
+    privacyLang: en
+    version: 1.0.2
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.pickora
+    name:
+      zh: 随机选人
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.pickora
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/tapwhim/play-1.webp
+    alt: Role assignment results
+  - src: /images/tapwhim/play-2.webp
+    alt: Random selection mode picker
+  - src: /images/tapwhim/play-3.webp
+    alt: Drawing one participant
+  zh:
+  - src: /images/tapwhim/hm-1.webp
+    alt: 多人按住屏幕随机选人
+  - src: /images/tapwhim/hm-2.webp
+    alt: 随机排序和分队
+  - src: /images/tapwhim/hm-3.webp
+    alt: 随机配对同伴
+  - src: /images/tapwhim/hm-4.webp
+    alt: 自定义角色与公开抽取
+  - src: /images/tapwhim/hm-5.webp
+    alt: 看到信号松手的反应比拼
+en:
+  name: TapWhim
+  tagline: Pick a player with a touch
+  description: Settle who starts a board game or how to split a group into teams. Everyone puts a finger on one phone to draw names, make pairs or shuffle the order. Try a reaction round between games.
+  badges:
+  - Finger draw
+  - Teams
+  - Roles
+  highlights:
+  - icon: hand
+    title: One-screen draw
+    description: Pick one or more people at random, up to the device’s simultaneous touch limit.
+  - icon: grid
+    title: Turn order and teams
+    description: Set a turn order for a board game or divide the same players into teams for the next round.
+  - icon: layout
+    title: Pairs and roles
+    description: Draw one pair, pair everyone or assign public roles with your own names.
+  - icon: zap
+    title: Reaction challenge
+    description: Wait for the signal and see who lifts a finger first.
+  faqs:
+  - q: Why are some fingers missing from a round?
+    a: The number of simultaneous touches depends on the device. Check that everyone’s touch point is visible before starting.
+  - q: Can we assign more than the first turn for a board game?
+    a: Shuffle the whole order, create pairs or teams, or assign public roles using your own role names.
+zh:
+  name: 随机选人
+  tagline: 多人手指同屏抽签，随机选人、配对或分组
+  description: 桌游谁先开始，聚会怎么分队？大家把手指放在同一部手机上，就能随机选人、排顺序、配对或分组。还可以指定公开角色，等信号一出现，比比谁先抬手。
+  badges:
+  - 同屏抽签
+  - 随机分队
+  - 角色分配
+  highlights:
+  - icon: hand
+    title: 同屏抽签
+    description: 随机选出一位或多位参与者，同时可参与的人数取决于设备触控支持。
+  - icon: grid
+    title: 顺序和分组
+    description: 开局时抽取行动顺序，下一轮也能用同一部手机重新分队。
+  - icon: layout
+    title: 配对与角色
+    description: 只抽取一对或让全员配对，也能用自定义名称分配公开角色。
+  - icon: zap
+    title: 抬手反应赛
+    description: 等信号出现后抬起手指，看看这一轮谁的反应最快。
+  faqs:
+  - q: 为什么有人按住屏幕后没有被选入这一轮？
+    a: 同一时间能识别的手指数受设备多点触控上限影响。开局前先检查每个人的触点是否都已显示。
+  - q: 桌游除了抽先手，还能安排什么？
+    a: 可以随机排列整轮顺序、配对、分队，也可以用自定义角色名分配公开角色。

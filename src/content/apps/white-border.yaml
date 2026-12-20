@@ -1,0 +1,103 @@
+category: visual
+visible: true
+featured: true
+order: 2
+publishedAt: '2020-03-22'
+icon: /images/white-border/icon.webp
+accent: '#fb3b80'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.whiteborder
+    name:
+      en: "White Border: Square Fit Photo"
+      zh: 白边框 - 留白之美，给照片添加纯色、渐变、虚化背景边框
+    url: https://play.google.com/store/apps/details?id=com.vector123.whiteborder
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/white-border-privacy-policy.md
+    privacyLang: en
+    version: 4.5.0
+  harmonyOS:
+    versionReleasedAt: '2026-12-07'
+    package: com.vector123.whiteborder.hm
+    name:
+      zh: 白边框
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.whiteborder.hm
+    privacy: https://vector123.com/legal/white-border-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.1.1
+screenshots:
+  en:
+  - src: /images/white-border/play-1.webp
+    alt: Green margins around a floral portrait
+  - src: /images/white-border/play-2.webp
+    alt: Sampling color from blossoms
+  - src: /images/white-border/play-3.webp
+    alt: Adding a label to a cherry blossom photo
+  - src: /images/white-border/play-4.webp
+    alt: Decorative lines beside a portrait
+  - src: /images/white-border/play-5.webp
+    alt: Portrait paired with hex color swatches
+  zh:
+  - src: /images/white-border/hm-1.webp
+    alt: 多款边框与取色模板
+  - src: /images/white-border/hm-2.webp
+    alt: 人像下方的配色色板
+  - src: /images/white-border/hm-3.webp
+    alt: 带倾斜白框的快照效果
+  - src: /images/white-border/hm-4.webp
+    alt: 人像照片上的线条装饰
+  - src: /images/white-border/hm-5.webp
+    alt: 亮度和对比度等调色功能
+en:
+  name: White Border
+  tagline: Fit a full photo into a square without cropping
+  description: Fit a wide landscape or tall portrait into a square without cutting off the edges. Keep a simple white margin, pull a color from the photo or soften the background with blur. Finish with a filter or a few words to give a series of posts a consistent look.
+  badges:
+  - No crop
+  - Soft blur
+  - Color picker
+  highlights:
+  - icon: layout
+    title: Fit the whole photo
+    description: Switch between square, 4:5 and 9:16 layouts, then move or scale the image to balance the margins.
+  - icon: palette
+    title: Colors, gradients and blur
+    description: Sample a border color from the picture, use a gradient or fill the background with a blurred copy.
+  - icon: sparkles
+    title: Filters and tone
+    description: Try a cool film filter, then fine-tune brightness and contrast before adding a border.
+  - icon: image
+    title: Palette collages
+    description: On Android, pair a picture with swatches drawn from it and choose whether to show the hex codes.
+  faqs:
+  - q: How can I post a wide group photo as a square without losing anyone?
+    a: Choose a 1:1 canvas and scale the photo to fit everyone. Fill the remaining space with a white border, gradient or blurred background.
+  - q: Does the border have to be white?
+    a: Choose another solid color, sample a shade from the photo or use a blurred copy to extend the scene.
+zh:
+  name: 白边框
+  tagline: 保留完整画面，添加纯色、渐变或虚化边框
+  description: 把横向风景或竖幅人像放进方形画布，发图时不必裁掉边缘的人物和景物。可以留一圈干净的白边，也能从原片取色、加渐变或虚化背景，再用滤镜和文字把照片做成一组风格统一的作品。
+  badges:
+  - 免裁剪
+  - 背景虚化
+  - 照片取色
+  highlights:
+  - icon: layout
+    title: 自由调整画布
+    description: 在方形、4:5 和 9:16 等比例间切换，移动或缩放照片，给主体留出合适的空间。
+  - icon: palette
+    title: 边框取色与虚化
+    description: 从照片里取一种颜色作边框，也可以用渐变或模糊后的原片填满背景。
+  - icon: sparkles
+    title: 滤镜与影调
+    description: 先试试冷调电影滤镜，再调整亮度和对比度，最后选取边框。
+  - icon: image
+    title: 照片与色卡拼贴
+    description: 在 Android 版中提取照片主色，把色卡与原图排在一起，还能选择是否显示十六进制色值。
+  faqs:
+  - q: 想把横图发成方图，又不想裁掉两边的人怎么办？
+    a: 选 1:1 画布，缩小并移动照片，让两侧人物都在框内，再用白边、渐变或虚化背景填补留白。
+  - q: 白边一定是纯白色吗？
+    a: 可以换成其他纯色，也能从照片取色。想让边缘自然延续原片时可以用虚化背景。

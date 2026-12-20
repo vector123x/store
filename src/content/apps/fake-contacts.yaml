@@ -1,0 +1,94 @@
+category: tools
+visible: true
+featured: false
+order: 0
+publishedAt: '2023-03-15'
+icon: /images/fake-contacts/icon.webp
+accent: '#0693f1'
+platforms:
+  googlePlay:
+    usPrice: 2.49
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.fakecontacts
+    name:
+      en: 'Fake Contacts: Privacy Shield'
+      zh: 假联系人：向手机添加假联系人来保护隐私
+    url: https://play.google.com/store/apps/details?id=com.vector123.fakecontacts
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/fake-contacts-privacy-policy.md
+    privacyLang: en
+    version: 1.4.1
+screenshots:
+  en:
+  - src: /images/fake-contacts/play-1.webp
+    alt: Contact count and dialing codes
+  - src: /images/fake-contacts/play-2.webp
+    alt: Generated names and phone numbers
+  - src: /images/fake-contacts/play-3.webp
+    alt: Editing a sample contact
+  - src: /images/fake-contacts/play-4.webp
+    alt: Adding a name prefix
+  - src: /images/fake-contacts/play-5.webp
+    alt: Country list showing US and UK codes
+  zh:
+  - src: /images/fake-contacts/play-1.webp
+    alt: 生成数量与国家区号列表
+  - src: /images/fake-contacts/play-2.webp
+    alt: 生成的姓名和电话号码
+  - src: /images/fake-contacts/play-3.webp
+    alt: 编辑示例联系人的姓名和号码
+  - src: /images/fake-contacts/play-4.webp
+    alt: 输入批量姓名前缀
+  - src: /images/fake-contacts/play-5.webp
+    alt: 列表中的美国和英国区号
+en:
+  name: Fake Contacts
+  tagline: Generate fictional contact entries
+  description: Populate a demo address book with fictional entries instead of using personal contacts. Adjust names and numbers, label a batch with a recognizable prefix and use the entries to test imports, browsing and cleanup.
+  badges:
+  - Test data
+  - Prefixes
+  - vCard export
+  highlights:
+  - icon: zap
+    title: Generate a batch
+    description: Generate sample numbers to see how a long contact list looks.
+  - icon: hand
+    title: Edit sample fields
+    description: Edit first names, surnames and numbers for specific test cases.
+  - icon: check
+    title: Label test entries
+    description: Add a shared prefix to recognize and remove test entries together.
+  - icon: layout
+    title: Export a vCard
+    description: Export a sample address book as a vCard to test an import without using real contacts.
+  faqs:
+  - q: How do I tell demo contacts apart from other entries?
+    a: Set a shared name prefix such as Test_ before generation so you can identify and remove the batch later.
+  - q: Can I test an import with names I choose?
+    a: Yes. Edit sample names and numbers, export a vCard and check the import on a test device.
+zh:
+  name: 假联系人
+  tagline: 生成虚拟姓名和号码，批量添加联系人
+  description: 给演示设备或测试环境准备一批虚构联系人，避免用真实亲友的资料做演示。可以编辑姓名与号码，给同一批记录加上容易识别的前缀，再测试导入、浏览和清理流程。
+  badges:
+  - 批量生成
+  - 自定前缀
+  - vCard 导出
+  highlights:
+  - icon: zap
+    title: 批量生成
+    description: 用随机号码快速建立多条示例记录，观察长列表的显示效果。
+  - icon: hand
+    title: 自定义字段
+    description: 分别调整姓、名和电话号码，构造想要测试的样例。
+  - icon: check
+    title: 统一前缀
+    description: 给一批姓名加上相同前缀，方便辨认和批量移除。
+  - icon: layout
+    title: vCard 导出
+    description: 将示例通讯录导出为 vCard，用于测试联系人导入流程。
+  faqs:
+  - q: 演示用的联系人怎样和其他条目区分？
+    a: 生成前设置统一的姓名前缀，例如 Test_，之后可以按前缀辨认并批量移除这批记录。
+  - q: 测试通讯录导入时能用自定义姓名吗？
+    a: 可以。编辑姓名和号码后导出 vCard，在测试设备上验证导入结果。

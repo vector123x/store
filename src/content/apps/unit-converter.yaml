@@ -1,0 +1,92 @@
+category: tools
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/unit-converter/icon.webp
+accent: '#244782'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.converter
+    name:
+      zh: 灵动单位换算
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.converter
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/unit-converter/hm-1.webp
+    alt: Measurement type selector
+  - src: /images/unit-converter/hm-2.webp
+    alt: Square metre and square foot conversion
+  - src: /images/unit-converter/hm-3.webp
+    alt: Volume in litres and gallons
+  - src: /images/unit-converter/hm-4.webp
+    alt: Kilometres and miles per hour
+  - src: /images/unit-converter/hm-5.webp
+    alt: Decimal, hexadecimal, octal and binary values
+  zh:
+  - src: /images/unit-converter/hm-1.webp
+    alt: 长度、体积和温度等换算类别
+  - src: /images/unit-converter/hm-2.webp
+    alt: 平方米与平方英尺换算
+  - src: /images/unit-converter/hm-3.webp
+    alt: 升与加仑等体积换算
+  - src: /images/unit-converter/hm-4.webp
+    alt: 公里每小时与英里每小时换算
+  - src: /images/unit-converter/hm-5.webp
+    alt: 十进制、十六进制、八进制和二进制对照
+en:
+  name: Unit Converter
+  tagline: Convert everyday measurements
+  description: Work out a room’s area or add ingredient weights before changing units. Basic arithmetic and conversion share one workspace, so you can use a calculated value directly without copying it between apps.
+  badges:
+  - Calculator
+  - Unit groups
+  - Theme colors
+  highlights:
+  - icon: layout
+    title: Everyday units
+    description: Switch between units of length, area, mass, temperature and speed without leaving the calculator.
+  - icon: grid
+    title: Beyond everyday measures
+    description: Browse volume, pressure and energy when a project calls for other measures.
+  - icon: zap
+    title: Built-in arithmetic
+    description: Add lengths or multiply dimensions before converting the result.
+  - icon: palette
+    title: Dynamic theme
+    description: Use Material You colors to match the calculator to your system theme.
+  faqs:
+  - q: Do I need another calculator to add lengths before converting?
+    a: Add the lengths with the built-in calculator, then choose the destination unit under length.
+  - q: Which category should I use after multiplying room length by width?
+    a: Choose area for length times width. Use volume instead if you also include the room’s height.
+zh:
+  name: 灵动单位换算
+  tagline: 输入数值换算常用单位，直接对照计算结果
+  description: 量好房间尺寸想换算面积，或看配方时需要把几份材料的重量加起来？在同一处完成四则运算和单位换算，直接拿计算结果继续比较不同单位下的数值。
+  badges:
+  - 内置计算器
+  - 多类单位
+  - 动态主题
+  highlights:
+  - icon: layout
+    title: 常用单位
+    description: 用内置计算器处理数值，直接换算长度、面积、质量、温度和速度。
+  - icon: grid
+    title: 更多物理量
+    description: 还可按体积、压力和能量等类别查找需要的单位。
+  - icon: zap
+    title: 内置计算器
+    description: 先把多段长度相加，或算出长乘宽，再接着做换算。
+  - icon: palette
+    title: 动态主题
+    description: 使用 Material You 动态配色，让换算界面和系统色彩相呼应。
+  faqs:
+  - q: 几段长度要先相加再换算，需切到计算器吗？
+    a: 不用。先用内置计算器相加，再在长度分类选目标单位。
+  - q: 房间的长宽相乘后应该选哪类单位？
+    a: 长乘宽得到的是面积，请选择面积换算。如果算的是房间容积，则选体积。

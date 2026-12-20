@@ -1,0 +1,93 @@
+category: life
+applicationCategory: HealthApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/water-log/icon.webp
+accent: '#58c6f6'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.waterlog.tracker
+    name:
+      zh: 喝水打卡记
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.waterlog.tracker
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.3.6
+screenshots:
+  en:
+  - src: /images/water-log/hm-1.webp
+    alt: Water intake versus daily goal
+  - src: /images/water-log/hm-2.webp
+    alt: Current and best streaks
+  - src: /images/water-log/hm-3.webp
+    alt: Individual drinks logged today
+  - src: /images/water-log/hm-4.webp
+    alt: Updating the hydration goal
+  - src: /images/water-log/hm-5.webp
+    alt: Custom cup volume entry
+  zh:
+  - src: /images/water-log/hm-1.webp
+    alt: 今日饮水量与目标对照
+  - src: /images/water-log/hm-2.webp
+    alt: 当前和最佳连续打卡天数
+  - src: /images/water-log/hm-3.webp
+    alt: 当天每次饮水记录
+  - src: /images/water-log/hm-4.webp
+    alt: 更新饮水目标
+  - src: /images/water-log/hm-5.webp
+    alt: 自定义水杯容量
+en:
+  name: Water Log
+  tagline: Keep a daily water log
+  description: Set the size of your usual cup and log each drink as you finish it. Watch the daily total build toward a target you choose and look back at earlier days to see how your routine changes.
+  badges:
+  - Offline log
+  - Cup sizes
+  - Daily goal
+  highlights:
+  - icon: hand
+    title: Your usual cup
+    description: Set the volume of your usual cup to avoid retyping it each time.
+  - icon: target
+    title: Daily progress
+    description: Compare the amount logged today with your personal goal.
+  - icon: chart
+    title: Units and trends
+    description: Choose milliliters or ounces and compare daily totals across different dates.
+  - icon: shield
+    title: Offline entries
+    description: Record a drink on your device without signing in or connecting to a network.
+  faqs:
+  - q: What if my cup isn’t a standard size?
+    a: Set the usual serving to the actual capacity. Each cup you log adds that amount to the day’s total.
+  - q: Can I log a bottle marked in ounces?
+    a: Yes. Choose ounces or milliliters to match the bottle and check the daily total.
+zh:
+  name: 喝水打卡记
+  tagline: 随手记下每次饮水量，查看当天喝水进度
+  description: 把常用杯子的容量设好，喝完一杯就记下来。当天的饮水总量会随着每次记录更新，可以对照自己设定的目标查看进度，也能翻看前几天的饮水变化。
+  badges:
+  - 离线记录
+  - 自定杯量
+  - 饮水目标
+  highlights:
+  - icon: hand
+    title: 自定义杯量
+    description: 按手边水杯的容量设置每次记录的分量，少做重复输入。
+  - icon: target
+    title: 每日目标
+    description: 把今天已经记录的总量和自己设定的目标放在一起看。
+  - icon: chart
+    title: 单位与趋势
+    description: 在毫升与盎司之间切换，比较不同日期的饮水总量。
+  - icon: shield
+    title: 离线日记
+    description: 不需要账号或网络，随时在手机上记下这次喝了多少。
+  faqs:
+  - q: 家里的杯子不是标准容量，怎样记一杯？
+    a: 先把常用杯量设为实际容量，之后按杯记录，应用会累计到当天总量。
+  - q: 水瓶标注的是盎司，可以换单位吗？
+    a: 支持毫升与盎司切换，可选择和瓶身一致的单位，再查看当天进度。

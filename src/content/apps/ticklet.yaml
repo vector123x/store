@@ -1,0 +1,93 @@
+category: efficiency
+applicationCategory: UtilitiesApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/ticklet/icon.webp
+accent: '#1dcbcb'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-20'
+    package: com.vector123.ticklet.hm
+    name:
+      zh: 番茄钟时刻集
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.ticklet.hm
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.6
+screenshots:
+  en:
+  - src: /images/ticklet/hm-1.webp
+    alt: Focus timer
+  - src: /images/ticklet/hm-2.webp
+    alt: Daily focus progress
+  - src: /images/ticklet/hm-3.webp
+    alt: Weekly focus records
+  - src: /images/ticklet/hm-4.webp
+    alt: Monthly focus summary
+  - src: /images/ticklet/hm-5.webp
+    alt: Clock with date
+  zh:
+  - src: /images/ticklet/hm-1.webp
+    alt: 专注计时器
+  - src: /images/ticklet/hm-2.webp
+    alt: 当天专注进度
+  - src: /images/ticklet/hm-3.webp
+    alt: 一周专注记录
+  - src: /images/ticklet/hm-4.webp
+    alt: 月度专注统计
+  - src: /images/ticklet/hm-5.webp
+    alt: 日期和时钟显示
+en:
+  name: Ticklet
+  tagline: Time your focus sessions
+  description: Time a study or work session, take a break and start the next round when you’re ready. Check how many focus sessions you completed today or leave the phone on your desk as a digital clock between tasks.
+  badges:
+  - Focus totals
+  - Intervals
+  - Desk clock
+  highlights:
+  - icon: clock
+    title: Classic focus cycle
+    description: Begin with 25 minutes of work followed by a five-minute pause.
+  - icon: hand
+    title: Custom intervals
+    description: Set the length of work and rest intervals separately to fit a study session or a short task.
+  - icon: chart
+    title: Daily totals
+    description: Each completed round adds to the count you can review for the day.
+  - icon: layout
+    title: Desk clock
+    description: Switch to a digital readout with an optional ticking sound.
+  faqs:
+  - q: Do I have to count completed focus rounds myself?
+    a: Completed rounds are recorded automatically. Check the day’s totals to review them.
+  - q: Can I use it as a clock between tasks?
+    a: Switch to the digital clock and optionally turn on the ticking sound.
+zh:
+  name: 番茄钟时刻集
+  tagline: 用番茄钟安排专注时间，回顾每天的专注统计
+  description: 把一段学习或工作时间交给番茄钟，结束后切换到休息，再开始下一轮。当天完成了多少次专注可以回头查看，暂时不用计时时，也能把手机放在桌边当数字时钟。
+  badges:
+  - 专注统计
+  - 番茄计时
+  - 数字时钟
+  highlights:
+  - icon: clock
+    title: 经典番茄节奏
+    description: 从 25 分钟专注和 5 分钟休息开始，交替安排手边的任务。
+  - icon: hand
+    title: 独立设置时长
+    description: 专注和休息时长可以分别设置，适应不同的学习和工作节奏。
+  - icon: chart
+    title: 专注统计
+    description: 完成一轮后自动累计次数，回顾一天里完成的专注时段。
+  - icon: layout
+    title: 数字时钟
+    description: 切换到数字时间显示，也可打开模拟时钟的滴答声。
+  faqs:
+  - q: 每天完成的番茄钟需要手动累计吗？
+    a: 完成的专注轮次会自动记录，可以在当天统计里回看。
+  - q: 没有专注任务时能让它只显示时间吗？
+    a: 切换到数字时钟即可，喜欢传统钟表声时可以同时打开滴答声。

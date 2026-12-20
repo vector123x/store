@@ -1,0 +1,92 @@
+category: life
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/tea-timer/icon.webp
+accent: '#c2804c'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-07'
+    package: com.vector123.hm.teatimer
+    name:
+      zh: 泡茶计时
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.teatimer
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/tea-timer/hm-1.webp
+    alt: Tea steeping countdown
+  - src: /images/tea-timer/hm-2.webp
+    alt: Timers for two cups
+  - src: /images/tea-timer/hm-3.webp
+    alt: Tea color changing with the countdown
+  - src: /images/tea-timer/hm-4.webp
+    alt: Brewing tips and reminder feature
+  - src: /images/tea-timer/hm-5.webp
+    alt: Article about bitterness in tea
+  zh:
+  - src: /images/tea-timer/hm-1.webp
+    alt: 茶叶浸泡倒计时
+  - src: /images/tea-timer/hm-2.webp
+    alt: 两杯茶独立计时
+  - src: /images/tea-timer/hm-3.webp
+    alt: 随倒计时变深的茶汤颜色
+  - src: /images/tea-timer/hm-4.webp
+    alt: 泡茶提醒与冲泡技巧
+  - src: /images/tea-timer/hm-5.webp
+    alt: 茶汤变苦的原因介绍
+en:
+  name: Tea Timer
+  tagline: Time each cup of tea
+  description: Choose a tea and start a countdown as it begins to steep. Watch the animated cup deepen in color and get a notification when time is up. Two cups can run on separate timers, even when their brewing times differ.
+  badges:
+  - Two timers
+  - Tea presets
+  - Alerts
+  highlights:
+  - icon: grid
+    title: Tea presets
+    description: Start with a preset or add a favorite tea to your own menu.
+  - icon: clock
+    title: Adjust each steep
+    description: Use the timer for successive infusions to compare how a shorter or longer steep changes the flavor.
+  - icon: layout
+    title: Two cups at once
+    description: Run two independent countdowns and check the remaining time for each cup.
+  - icon: palette
+    title: Watch the infusion
+    description: Follow the color change in the cup or wait for the completion notification.
+  faqs:
+  - q: Can two teas steep for different lengths of time?
+    a: Yes. Run up to two timers together, each with its own countdown.
+  - q: What if my usual tea isn’t in the presets?
+    a: Add it to your personal tea list and choose a steeping time. Adjust the duration for later infusions if needed.
+zh:
+  name: 泡茶计时
+  tagline: 设定茶叶浸泡时长，掌握每一泡的出汤时间
+  description: 选好茶种，把茶叶放进杯里，点一下就开始倒计时。看着杯中的颜色随时间逐渐加深，到点接收提示。两杯茶需要不同的浸泡时间时，也可以分别计时，互不打断。
+  badges:
+  - 双杯计时
+  - 茶类预设
+  - 到时通知
+  highlights:
+  - icon: grid
+    title: 茶类预设
+    description: 直接选择常见茶类开始计时，也可以把自己的茶加入茶单。
+  - icon: clock
+    title: 逐泡调整
+    description: 连续冲泡时，试着改变每一泡的时长，比较茶汤浓淡。
+  - icon: layout
+    title: 双杯计时
+    description: 同时给两杯茶设置独立倒计时，分别查看还要等多久。
+  - icon: palette
+    title: 茶汤动画与通知
+    description: 通过杯中色彩变化观察进度，离开画面时也能等待结束通知。
+  faqs:
+  - q: 两杯茶的浸泡时间不同，需要分开启动两个应用吗？
+    a: 同一应用最多可以同时为两杯茶计时，每一杯都有独立的倒计时。
+  - q: 常喝的茶不在预设里怎么办？
+    a: 可以把茶种加到自己的茶单并设置冲泡时长。连续冲泡时也能按口味调整时间。

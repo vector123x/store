@@ -1,0 +1,93 @@
+category: life
+applicationCategory: ReferenceApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/chaoshan-food/icon.webp
+accent: '#b83e23'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.chaoshan.chaoweitujian.hm
+    name:
+      zh: 潮汕美食图鉴
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.chaoshan.chaoweitujian.hm
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/chaoshan-food/hm-1.webp
+    alt: Chaoshan cuisine guide
+  - src: /images/chaoshan-food/hm-2.webp
+    alt: Oyster omelette ingredients and recipe
+  - src: /images/chaoshan-food/hm-3.webp
+    alt: Snack search by name or ingredient
+  - src: /images/chaoshan-food/hm-4.webp
+    alt: Festivals and seasonal traditions
+  - src: /images/chaoshan-food/hm-5.webp
+    alt: Articles about local food culture
+  zh:
+  - src: /images/chaoshan-food/hm-1.webp
+    alt: 潮汕美食图鉴首页
+  - src: /images/chaoshan-food/hm-2.webp
+    alt: 潮汕蚝烙用料和做法
+  - src: /images/chaoshan-food/hm-3.webp
+    alt: 按名称或食材搜索小吃
+  - src: /images/chaoshan-food/hm-4.webp
+    alt: 潮汕节日和年节礼俗
+  - src: /images/chaoshan-food/hm-5.webp
+    alt: 潮汕饮食文化文章
+en:
+  name: Chaoshan Food Guide
+  tagline: Explore the dishes of Chaoshan
+  description: Explore Chaoshan through its everyday snacks and festival dishes. Start with a food you remember, read how it’s prepared, or follow the lunar calendar to discover what families put on the table for a particular occasion.
+  badges:
+  - Dish guide
+  - Festivals
+  - Favorites
+  highlights:
+  - icon: grid
+    title: Browse local snacks
+    description: Browse dishes by name to rediscover a snack you tried on a trip.
+  - icon: layout
+    title: Behind the dish
+    description: Read preparation notes alongside the local customs surrounding a dish.
+  - icon: clock
+    title: Festival calendar
+    description: Look up a festival by its lunar date to see which dishes families prepare for it.
+  - icon: check
+    title: Save a favorite
+    description: Keep a list of dishes to revisit when planning a meal or your next visit.
+  faqs:
+  - q: How do I find dishes associated with a festival?
+    a: Find the festival by lunar date and open its entry to explore the foods and customs associated with it.
+  - q: Can I keep a list of snacks for a trip?
+    a: Save interesting dishes to Favorites and reopen the list when you arrive.
+zh:
+  name: 潮汕美食图鉴
+  tagline: 查潮汕小吃做法，了解节日饮食习俗
+  description: 从一道小吃出发，读懂潮汕人的日常餐桌与节庆习俗。既可以翻看食物的做法和来历，也可以沿农历节日查找应景菜式，把记忆中的味道和当地的生活联系起来。
+  badges:
+  - 小吃图鉴
+  - 节令饮食
+  - 菜式收藏
+  highlights:
+  - icon: grid
+    title: 小吃图鉴
+    description: 按菜名翻看条目，找出旅途中吃过、回家后还想了解的小吃。
+  - icon: layout
+    title: 做法与来历
+    description: 把制作方法和饮食文化放在一起读，了解一道小吃是怎样做出来的。
+  - icon: clock
+    title: 节日餐桌
+    description: 按农历日期查节庆习俗，了解当地家庭为节日准备哪些食物。
+  - icon: check
+    title: 收藏菜式
+    description: 收藏想尝试的菜品，计划下次探店或准备家宴时再翻出来。
+  faqs:
+  - q: 怎样查某个节日常吃的潮汕菜？
+    a: 从节日页按农历日期找到节庆条目，再查看相关食物和习俗。
+  - q: 能把想尝试的小吃留到旅行时再看吗？
+    a: 可以，看到感兴趣的条目就加入收藏，到当地后从收藏列表重新打开。

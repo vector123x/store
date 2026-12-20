@@ -1,0 +1,90 @@
+category: life
+visible: true
+featured: false
+order: 0
+publishedAt: '2022-10-14'
+icon: /images/life-checklist/icon.webp
+accent: '#3b776f'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.lifechecklist
+    name:
+      en: Life Checklist
+      zh: 生活清单
+    url: https://play.google.com/store/apps/details?id=com.vector123.lifechecklist
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/life-checklist-privacy-policy.md
+    privacyLang: en
+    version: 1.0.6
+screenshots:
+  en:
+  - src: /images/life-checklist/play-1.webp
+    alt: Checklist of life experiences
+  - src: /images/life-checklist/play-2.webp
+    alt: Exported list with completed items
+  - src: /images/life-checklist/play-3.webp
+    alt: Editing an existing item
+  - src: /images/life-checklist/play-4.webp
+    alt: Adding a relationship goal
+  zh:
+  - src: /images/life-checklist/play-1.webp
+    alt: 人生经历清单
+  - src: /images/life-checklist/play-2.webp
+    alt: 带完成标记的导出预览
+  - src: /images/life-checklist/play-3.webp
+    alt: 编辑已有清单项目
+  - src: /images/life-checklist/play-4.webp
+    alt: 新增感情目标
+en:
+  name: Life Checklist
+  tagline: Keep a checklist of life experiences
+  description: Build a personal list of places to visit, skills to learn and things you’ve already done. Tick off experiences as they happen, look back at your progress and pick something new to try next.
+  badges:
+  - Custom lists
+  - Check marks
+  - Share as image
+  highlights:
+  - icon: hand
+    title: Make it yours
+    description: Start with one small goal and add experiences that matter to you.
+  - icon: check
+    title: Tick things off
+    description: Check an item after a trip or first attempt to mark the occasion.
+  - icon: layout
+    title: Revise your plans
+    description: Rewrite a broad wish as a specific goal and remove items you’ve outgrown.
+  - icon: image
+    title: Share a snapshot
+    description: Save the list as an image to share with a friend who took part.
+  faqs:
+  - q: Can I change a goal after adding it?
+    a: Yes. Edit the wording, add new experiences or remove items you no longer want on the list.
+  - q: How can I share what I’ve completed?
+    a: Tick off the finished items and save an image of the current checklist to send to friends.
+zh:
+  name: 生活清单
+  tagline: 勾选经历过的事情，看看还有什么想尝试
+  description: 把想去的地方、想学的本领或已经完成的心愿写进一张生活清单。做过一件就勾上一项，偶尔回头看看留下的足迹，也给下一次想尝试的事情留个位置。
+  badges:
+  - 自定义清单
+  - 完成标记
+  - 图片分享
+  highlights:
+  - icon: hand
+    title: 自己定清单
+    description: 从一件具体的小事开始，陆续加上自己想完成的经历。
+  - icon: check
+    title: 标记已完成
+    description: 完成旅行或第一次尝试后打上勾，留下清楚的完成标记。
+  - icon: layout
+    title: 随计划调整
+    description: 把宽泛的心愿改成具体目标，删掉已经不感兴趣的项目。
+  - icon: image
+    title: 图片分享
+    description: 将当前清单保存成图片，发给一起完成计划的朋友。
+  faqs:
+  - q: 已经写好的心愿可以改吗？
+    a: 可以随时编辑原来的内容，新增想尝试的事，或删除不再适合的项目。
+  - q: 怎样把勾选进度分享给朋友？
+    a: 先把已经完成的项目勾好，再把当前清单保存成图片发给朋友。

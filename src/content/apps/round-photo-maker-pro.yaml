@@ -1,0 +1,94 @@
+category: visual
+visible: true
+featured: false
+order: 0
+publishedAt: '2023-03-21'
+icon: /images/round-photo-maker-pro/icon.webp
+accent: '#86b863'
+platforms:
+  googlePlay:
+    usPrice: 0.99
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.roundphotomaker.pro
+    name:
+      en: Round Photo Marker Pro
+      zh: 圆形记 Pro - 圆形照片、方圆照片、方块照片、圆形头像
+    url: https://play.google.com/store/apps/details?id=com.vector123.roundphotomaker.pro
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/round-photo-marker-pro-privacy-policy.md
+    privacyLang: en
+    version: 1.5.6
+screenshots:
+  en:
+  - src: /images/round-photo-maker-pro/play-1.webp
+    alt: Round photographer portrait on green
+  - src: /images/round-photo-maker-pro/play-2.webp
+    alt: Floral portrait on a pale background
+  - src: /images/round-photo-maker-pro/play-3.webp
+    alt: Gradient ring around a smiling face
+  - src: /images/round-photo-maker-pro/play-4.webp
+    alt: Square portrait with adjustable border color
+  - src: /images/round-photo-maker-pro/play-5.webp
+    alt: Corner controls for a rounded portrait
+  zh:
+  - src: /images/round-photo-maker-pro/play-1.webp
+    alt: 绿色背景上的圆形摄影人像
+  - src: /images/round-photo-maker-pro/play-2.webp
+    alt: 浅色背景上的花丛人像
+  - src: /images/round-photo-maker-pro/play-3.webp
+    alt: 笑脸头像的渐变圆框
+  - src: /images/round-photo-maker-pro/play-4.webp
+    alt: 方形人像的边框颜色设置
+  - src: /images/round-photo-maker-pro/play-5.webp
+    alt: 调整人像四角的圆角大小
+en:
+  name: Round Photo Marker Pro
+  tagline: Make profile pictures and round logos
+  description: Crop a portrait or logo and give it a border that separates it from the background. The ad-free Pro edition lets you refine the edge width and color, then use the transparent image across different layouts.
+  badges:
+  - Ad-free
+  - Transparency
+  - Border width
+  highlights:
+  - icon: layout
+    title: Portraits and logos
+    description: Use a round crop for a portrait or a square frame when preparing a logo.
+  - icon: palette
+    title: Border color
+    description: Choose a contrast color for a portrait or a matching shade for a subtle logo edge.
+  - icon: image
+    title: Transparent corners
+    description: Keep the area outside the crop clear so the image sits on dark or light backgrounds.
+  - icon: sparkles
+    title: Ad-free editing
+    description: Try different border weights and colors without ad interruptions in Pro.
+  faqs:
+  - q: Does the Pro edition show ads while I edit?
+    a: The Pro edition on Google Play is ad-free, including while you adjust the shape and border.
+  - q: How do I avoid white corners when reusing a logo?
+    a: Keep the background transparent after cropping so the underlying color shows through outside the shape.
+zh:
+  name: 圆形记 Pro
+  tagline: 裁剪圆形和方形头像，制作边缘透明的标志
+  description: 给头像、店铺标志或贴纸裁出干净的轮廓，再用边框把主体和背景分开。Pro 版提供无广告编辑体验，可以反复调整描边宽度和颜色，把透明底图片用在不同版面里。
+  badges:
+  - 无广告
+  - 透明背景
+  - 边框调节
+  highlights:
+  - icon: layout
+    title: 头像与标志
+    description: 头像可用圆形裁剪，制作标志时也可以选择方形画框。
+  - icon: palette
+    title: 描边颜色
+    description: 取一个醒目的对比色突出头像，或选接近标志的颜色弱化边缘。
+  - icon: image
+    title: 透明背景
+    description: 保留形状以外的透明区域，在深色和浅色底图上都能自然衔接。
+  - icon: sparkles
+    title: 无广告编辑
+    description: 在 Pro 版里连续试不同宽度和颜色，不受广告打断。
+  faqs:
+  - q: Pro 版编辑头像时有广告吗？
+    a: Google Play 的 Pro 版不含广告，可以连续调整头像的形状、边框和颜色。
+  - q: 标志要叠在深色和浅色背景上，怎么避免白角？
+    a: 裁好轮廓后保留透明背景，形状外的区域就能透出下方的底色。

@@ -1,0 +1,93 @@
+category: visual
+applicationCategory: EntertainmentApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2026-12-07'
+icon: /images/fluid-simulation/icon.webp
+accent: '#2c51cc'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-07'
+    package: com.vector123.hm.fluidsimulation
+    name:
+      zh: 流体漫游
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.fluidsimulation
+    privacy: https://vector123.com/legal/fluid-simulation-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.0
+screenshots:
+  en:
+  - src: /images/fluid-simulation/hm-1.webp
+    alt: Fluid trails under multiple fingers
+  - src: /images/fluid-simulation/hm-2.webp
+    alt: Thirteen color themes
+  - src: /images/fluid-simulation/hm-3.webp
+    alt: Mirror and multi-axis symmetry controls
+  - src: /images/fluid-simulation/hm-4.webp
+    alt: Breathing guide and ambient clock
+  - src: /images/fluid-simulation/hm-5.webp
+    alt: Saving the canvas as wallpaper
+  zh:
+  - src: /images/fluid-simulation/hm-1.webp
+    alt: 多指触摸产生的流体轨迹
+  - src: /images/fluid-simulation/hm-2.webp
+    alt: 十三套流体配色主题
+  - src: /images/fluid-simulation/hm-3.webp
+    alt: 镜像与多重对称调节
+  - src: /images/fluid-simulation/hm-4.webp
+    alt: 呼吸节拍引导与氛围时钟
+  - src: /images/fluid-simulation/hm-5.webp
+    alt: 将纯净画布保存为壁纸
+en:
+  name: Fluid Simulation
+  tagline: Paint with streams of moving color
+  description: Stir a pool of moving color with a fingertip. Change the speed and direction of a stroke to see trails meet, curl and disperse, then turn on mirror symmetry to build a pattern from a single gesture.
+  badges:
+  - Mirror mode
+  - Fluid motion
+  - Themes
+  highlights:
+  - icon: hand
+    title: Stir with touch
+    description: Make a small ripple or pull a ribbon of color across the screen.
+  - icon: palette
+    title: Neon or ink
+    description: Compare luminous streaks with the softer look of flowing ink.
+  - icon: sparkles
+    title: Swirl strength
+    description: Vary the swirl setting and repeat a gesture to see the curves change.
+  - icon: layout
+    title: Mirror drawing
+    description: Draw an arc on one side and watch the reflected stroke form alongside it.
+  faqs:
+  - q: How do I draw matching trails on both sides?
+    a: Enable mirror drawing and swipe on one side to see the stroke reflected on the other.
+  - q: How can I make the colors curl more?
+    a: Increase the swirl strength and repeat the same stroke to compare the shape of its trail.
+zh:
+  name: 流体漫游
+  tagline: 指尖拨动彩色流体，观察色彩流动与交融
+  description: 把屏幕当作一池会流动的颜料，轻轻一划就能带出彩色尾迹。试着改变滑动的方向和速度，看不同颜色相遇、卷成旋涡，再慢慢散开，或者打开镜像画出对称图案。
+  badges:
+  - 镜像绘制
+  - 流体互动
+  - 主题切换
+  highlights:
+  - icon: hand
+    title: 指尖搅动
+    description: 短划制造局部波动，长划把一缕颜色带到屏幕另一端。
+  - icon: palette
+    title: 霓虹与水墨
+    description: 切换主题，对比明亮光带和柔和墨迹的流动质感。
+  - icon: sparkles
+    title: 旋涡强度
+    description: 调节旋涡强度，观察同样的手势会卷出怎样的曲线。
+  - icon: layout
+    title: 镜像绘制
+    description: 从一侧划出弧线，让另一侧同步生成对应的轨迹。
+  faqs:
+  - q: 怎样让左右两边出现一样的流体轨迹？
+    a: 打开镜像绘制，在一侧滑动手指，另一侧会同步出现反射的线条。
+  - q: 想让颜色卷得更明显，该调整什么？
+    a: 试着增加旋涡强度，再用相同方向划一次，比较尾迹弯曲的程度。

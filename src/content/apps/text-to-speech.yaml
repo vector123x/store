@@ -1,0 +1,95 @@
+category: tools
+applicationCategory: MultimediaApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2022-11-08'
+icon: /images/text-to-speech/icon.webp
+accent: '#4a46e3'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.tts.texttospeech.readaloud
+    name:
+      en: 'Text to Speech: TTS'
+      zh: 文字转语音 - 朗读网页内容、文本转语音、文本转音频、读新闻
+    url: https://play.google.com/store/apps/details?id=com.vector123.tts.texttospeech.readaloud
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/text-to-speech.md
+    privacyLang: en
+    version: 1.6.6
+screenshots:
+  en:
+  - src: /images/text-to-speech/play-1.webp
+    alt: Text entry for speech playback
+  - src: /images/text-to-speech/play-2.webp
+    alt: News article narration
+  - src: /images/text-to-speech/play-3.webp
+    alt: Text and PDF document reading
+  - src: /images/text-to-speech/play-4.webp
+    alt: History of narrated links
+  - src: /images/text-to-speech/play-5.webp
+    alt: Entering a web address
+  zh:
+  - src: /images/text-to-speech/play-1.webp
+    alt: 输入文字进行朗读
+  - src: /images/text-to-speech/play-2.webp
+    alt: 新闻文章朗读
+  - src: /images/text-to-speech/play-3.webp
+    alt: 文本与 PDF 文件阅读
+  - src: /images/text-to-speech/play-4.webp
+    alt: 网页朗读历史
+  - src: /images/text-to-speech/play-5.webp
+    alt: 输入要朗读的网址
+en:
+  name: Text to Speech
+  tagline: Listen to text and web pages
+  description: Listen to typed text, a web article or a document on your phone. Hear how a draft flows when read aloud, then save the speech as an audio file to replay on your commute or share with someone else.
+  badges:
+  - Web articles
+  - PDF reading
+  - Audio export
+  highlights:
+  - icon: hand
+    title: Read a draft aloud
+    description: Type or paste a short draft to hear the rhythm between sentences.
+  - icon: target
+    title: Listen to an article
+    description: Enter a URL to extract the article text and hear it read aloud.
+  - icon: layout
+    title: Open local files
+    description: Load text from a file or PDF when you want to listen without copying paragraphs by hand.
+  - icon: zap
+    title: Keep the recording
+    description: Save synthesized speech as an audio file for replay or sharing.
+  faqs:
+  - q: Do I need to copy the whole page to hear an article?
+    a: Enter the article URL to extract the text for narration, or paste just the passage you want.
+  - q: Can I send the spoken version to someone else?
+    a: Save the generated speech as an audio file and share the file with them.
+zh:
+  name: 文字转语音
+  tagline: 输入文字或网页链接，提取内容并朗读
+  description: 把一段文字、一篇网页文章或手机里的文件交给语音朗读。可以先听一遍检查稿件是否顺口，也能把生成的声音保存为音频文件，留到通勤时听或分享给同伴。
+  badges:
+  - 网页朗读
+  - PDF 读取
+  - 音频导出
+  highlights:
+  - icon: hand
+    title: 输入文字朗读
+    description: 写入或粘贴一小段稿件，听一听句子的停顿和衔接。
+  - icon: target
+    title: 提取网页正文
+    description: 输入网页地址，提取文章内容后转成语音播放。
+  - icon: layout
+    title: 读取本地文件
+    description: 支持从文本文件或 PDF 读取内容，无需逐段复制。
+  - icon: zap
+    title: 保存音频
+    description: 把合成语音另存为音频文件，方便以后重听或发给朋友。
+  faqs:
+  - q: 想听一篇网页文章，要把整页复制过来吗？
+    a: 直接输入文章网址，让应用提取网页文字后朗读。也可以粘贴自己挑选的段落。
+  - q: 朗读结果能保存给别人听吗？
+    a: 可以把生成的语音保存为音频文件，再将文件分享给对方。

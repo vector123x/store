@@ -1,0 +1,92 @@
+category: life
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/table-seating/icon.webp
+accent: '#b46342'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.xiqianshouji
+    name:
+      zh: 饭局座次
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.xiqianshouji
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.4
+screenshots:
+  en:
+  - src: /images/table-seating/hm-1.webp
+    alt: Overhead seating chart for a square table
+  - src: /images/table-seating/hm-2.webp
+    alt: Spinning wheel for drawing lots
+  - src: /images/table-seating/hm-3.webp
+    alt: Drawing a fortune stick
+  - src: /images/table-seating/hm-4.webp
+    alt: Guide to the order of toasts
+  - src: /images/table-seating/hm-5.webp
+    alt: Article on Chinese yellow wine
+  zh:
+  - src: /images/table-seating/hm-1.webp
+    alt: 八仙桌八人座次俯视图
+  - src: /images/table-seating/hm-2.webp
+    alt: 抽签用的转盘
+  - src: /images/table-seating/hm-3.webp
+    alt: 摇签筒与签文
+  - src: /images/table-seating/hm-4.webp
+    alt: 敬酒顺序介绍
+  - src: /images/table-seating/hm-5.webp
+    alt: 黄酒文化文章
+en:
+  name: Table Seating Guide
+  tagline: Plan seating for a Chinese banquet
+  description: Check a seating diagram before a Chinese banquet and see how hosts and guests are commonly arranged. Browse polite ways to decline a drink, find a conversation starter or use a quick group activity to get people involved.
+  badges:
+  - Seat maps
+  - Polite replies
+  - Party wheel
+  highlights:
+  - icon: layout
+    title: Two table layouts
+    description: Compare round and square table diagrams to see how places relate.
+  - icon: hand
+    title: Hosting and toasts
+    description: Check positions for hosts and guests, then browse polite ways to decline a drink.
+  - icon: sparkles
+    title: Conversation ideas
+    description: Draw on short cultural anecdotes when a table conversation pauses.
+  - icon: target
+    title: Draw lots or spin
+    description: Draw lots or spin a wheel to pick the next person in a group activity.
+  faqs:
+  - q: Which layout should I use for a square banquet table?
+    a: Choose the square-table diagram to see customary host and guest positions. Follow local practice and the host’s arrangements.
+  - q: Are there examples for declining a drink?
+    a: Browse the polite refusals and conversation examples, then adapt the wording to the occasion.
+zh:
+  name: 饭局座次
+  tagline: 查看圆桌和八仙桌座次，参考饭局沟通用语
+  description: 赴宴前先看看圆桌或八仙桌的座次图，了解主宾和陪客通常坐在哪里。席间遇到劝酒、冷场或想找个话题时，也能翻看不同说法，或者用一次抽签带大家参与。
+  badges:
+  - 座次图解
+  - 圆场话术
+  - 聚会转盘
+  highlights:
+  - icon: layout
+    title: 两种桌型
+    description: 对照圆桌与八仙桌的示意图，了解常见席位之间的关系。
+  - icon: hand
+    title: 主宾与陪客
+    description: 查看主宾和陪客的位置，遇到劝酒时可以参考合适的回应。
+  - icon: sparkles
+    title: 席间闲谈
+    description: 从宴席文化和趣事里找个切入点，在话题停下来时接上几句。
+  - icon: target
+    title: 抽签和转盘
+    description: 用随机互动选出下一位参与者，给朋友聚会增添一点变化。
+  faqs:
+  - q: 宴席是八仙桌，应该看哪一张图？
+    a: 切换到八仙桌示意图，对照主宾、陪客等常见位置。实际安排以主人和当地习惯为准。
+  - q: 有人劝酒时能查到怎样回应吗？
+    a: 在挡酒和圆场话术里挑选与场合对应的说法，再按自己的语气表达。

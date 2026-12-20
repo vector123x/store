@@ -1,0 +1,103 @@
+category: visual
+visible: true
+featured: false
+order: 0
+publishedAt: '2022-10-06'
+icon: /images/round-photo-maker/icon.webp
+accent: '#8b5ef1'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.roundphotomaker
+    name:
+      en: Round Photo Maker
+      zh: 圆形记 - 圆形照片、方圆照片、方块照片、制作头像、圆形头像
+    url: https://play.google.com/store/apps/details?id=com.vector123.roundphotomaker
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/refs/heads/master/round-photo-marker-privacy-policy.md
+    privacyLang: en
+    version: 1.8.10
+  harmonyOS:
+    versionReleasedAt: '2026-12-07'
+    package: com.vector123.roundphoto.hm
+    name:
+      zh: 圆形记
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.roundphoto.hm
+    privacy: https://vector123.com/legal/round-photo-marker-privacy-policy_hm.html
+    privacyLang: zh-CN
+    version: 1.0.6
+screenshots:
+  en:
+  - src: /images/round-photo-maker/play-1.webp
+    alt: Circular crop of a photographer
+  - src: /images/round-photo-maker/play-2.webp
+    alt: Multicolor border around a portrait
+  - src: /images/round-photo-maker/play-3.webp
+    alt: Square crop with a beige frame
+  - src: /images/round-photo-maker/play-4.webp
+    alt: Asymmetric corners with a red outline
+  - src: /images/round-photo-maker/play-5.webp
+    alt: Border width slider for a pink flower
+  zh:
+  - src: /images/round-photo-maker/hm-1.webp
+    alt: 摄影人像圆形裁剪
+  - src: /images/round-photo-maker/hm-2.webp
+    alt: 为头像选择渐变边框
+  - src: /images/round-photo-maker/hm-3.webp
+    alt: 为头像添加表情装饰
+  - src: /images/round-photo-maker/hm-4.webp
+    alt: 透明背景导出选项
+  - src: /images/round-photo-maker/hm-5.webp
+    alt: 在本机制作圆形头像
+en:
+  name: Round Photo Maker
+  tagline: Crop a picture into a round avatar
+  description: Make a circular portrait, square crop or rounded icon from a photo. Add a colored rim, adjust how thick it looks and keep the corners transparent when placing the result on a new background.
+  badges:
+  - Circle crop
+  - Clear edges
+  - Border color
+  highlights:
+  - icon: image
+    title: Circular portraits
+    description: Frame a face inside the circle and remove the surrounding corners.
+  - icon: layout
+    title: Square and rounded shapes
+    description: Choose square edges or softened corners to suit the intended icon.
+  - icon: palette
+    title: Adjustable rims
+    description: Compare a thin outline with a wide ring in a color of your choice.
+  - icon: grid
+    title: Transparent background
+    description: Place a circular portrait on a new background without leaving a square around the face.
+  faqs:
+  - q: Will the square corners still show on a round portrait?
+    a: Use a circular crop with a transparent background. The final appearance also depends on how the destination app handles transparency.
+  - q: Can I make the colored ring around my avatar thinner?
+    a: Yes. Set the border width independently of its color, then pick a shade that complements the photo.
+zh:
+  name: 圆形记
+  tagline: 把照片裁成圆形或圆角头像，导出透明背景图片
+  description: 把普通方形照片裁成圆形头像、方形图片或圆角图标。给边缘加一圈自己喜欢的颜色，调好边框粗细，再保留透明的四角，放进聊天头像和个人资料里。
+  badges:
+  - 圆形裁剪
+  - 透明底
+  - 自选描边
+  highlights:
+  - icon: image
+    title: 圆形头像
+    description: 让人物面部落在圆形范围内，去掉原图四角多余的背景。
+  - icon: layout
+    title: 方形与圆角
+    description: 根据头像或图标的用途选择直角或柔和的圆角轮廓。
+  - icon: palette
+    title: 自定义边框
+    description: 同时调整边框的颜色和宽度，比较细线与宽色环的效果。
+  - icon: grid
+    title: 透明底图
+    description: 把圆形头像放到新背景上，四角不会带出原先的方形底色。
+  faqs:
+  - q: 做圆形头像后还能看见原图的四角吗？
+    a: 使用圆形裁剪并保留透明背景，圆形以外的部分会透明。展示效果也取决于接收图片的应用。
+  - q: 头像外面那圈颜色能调细一点吗？
+    a: 可以，边框宽度和颜色可以分别调整。先调到想要的粗细，再挑一个与头像相配的颜色。

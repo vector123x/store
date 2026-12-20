@@ -1,0 +1,93 @@
+category: efficiency
+applicationCategory: UtilitiesApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/days-since/icon.webp
+accent: '#3a7865'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-07'
+    package: com.vector123.hm.dayssince
+    name:
+      zh: 懒人周期记
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.dayssince
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/days-since/hm-1.webp
+    alt: Elapsed time since changing the sheets
+  - src: /images/days-since/hm-2.webp
+    alt: Adding a missed entry with a date and time
+  - src: /images/days-since/hm-3.webp
+    alt: Suggested interval for a recurring task
+  - src: /images/days-since/hm-4.webp
+    alt: Activity calendar
+  - src: /images/days-since/hm-5.webp
+    alt: CSV export and JSON backup
+  zh:
+  - src: /images/days-since/hm-1.webp
+    alt: 上次换床单后经过的天数
+  - src: /images/days-since/hm-2.webp
+    alt: 补记日期和时间
+  - src: /images/days-since/hm-3.webp
+    alt: 为换床单设置建议间隔
+  - src: /images/days-since/hm-4.webp
+    alt: 记录统计日历
+  - src: /images/days-since/hm-5.webp
+    alt: CSV 导出与 JSON 备份
+en:
+  name: Days Since
+  tagline: Check when you last did something
+  description: When did you last wash the car, change the sheets or water the plants? Log a completion to see the elapsed time. Set an interval for recurring chores, or simply keep the last date for things you do occasionally.
+  badges:
+  - Day counter
+  - Calendar
+  - Backdating
+  highlights:
+  - icon: clock
+    title: See what’s due
+    description: Set a suggested interval to see how many days remain or how far overdue a task is.
+  - icon: hand
+    title: Mark it done
+    description: Tap to update the last completion time and undo an accidental entry.
+  - icon: layout
+    title: Backdate an entry
+    description: Choose the actual date and time if you forgot to log something yesterday.
+  - icon: chart
+    title: Review the calendar
+    description: Filter the calendar by activity to see how often it happened this month.
+  faqs:
+  - q: Do irregular activities need a schedule?
+    a: No. Record the last completion to see elapsed time. Add an interval only if you want a due date.
+  - q: What if I forgot to log yesterday’s chore?
+    a: Backdate the entry to yesterday and optionally set the time. Undo an accidental entry for today.
+zh:
+  name: 懒人周期记
+  tagline: 记下上次做事的日期，自动计算间隔天数
+  description: 上一次洗车、换床单或者给绿植浇水是什么时候？每做完一件事就记下日期，打开应用便能看到距今多久。对有规律的家务，还可以设置间隔，看看接下来该做哪一件。
+  badges:
+  - 间隔计时
+  - 日历回顾
+  - 支持补记
+  highlights:
+  - icon: clock
+    title: 间隔一目了然
+    description: 设置建议间隔后，可查看剩余天数、今日到期和超期状态。
+  - icon: hand
+    title: 一键记下完成
+    description: 点一下“做了”更新最近时间，点错时可以撤销。
+  - icon: layout
+    title: 补记过去日期
+    description: 昨天做完却忘了登记，可以补选当天日期并填写具体时间。
+  - icon: chart
+    title: 日历回顾
+    description: 筛选一件事，翻看这个月做了几次、分别落在哪几天。
+  faqs:
+  - q: 不定期做的事也要设间隔吗？
+    a: 不用。只记录完成时间就能看到距今多久。需要查看哪天到期时，再设置建议间隔。
+  - q: 昨天做了家务却忘了登记怎么办？
+    a: 补记时选昨天的日期，也可以填写具体时间。误记成今天的记录可以撤销。

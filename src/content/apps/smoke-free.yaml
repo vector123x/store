@@ -1,0 +1,93 @@
+category: life
+applicationCategory: HealthApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/smoke-free/icon.webp
+accent: '#2da948'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-08'
+    package: com.vector123.hm.smokefree.ledger
+    name:
+      zh: 戒烟账本
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.smokefree.ledger
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.5
+screenshots:
+  en:
+  - src: /images/smoke-free/hm-1.webp
+    alt: Days without smoking
+  - src: /images/smoke-free/hm-2.webp
+    alt: Savings and expenses ledger
+  - src: /images/smoke-free/hm-3.webp
+    alt: Health milestone timeline
+  - src: /images/smoke-free/hm-4.webp
+    alt: Guide to quitting challenges
+  - src: /images/smoke-free/hm-5.webp
+    alt: Personal reasons to quit
+  zh:
+  - src: /images/smoke-free/hm-1.webp
+    alt: 戒烟天数与进度
+  - src: /images/smoke-free/hm-2.webp
+    alt: 节省金额与开支账本
+  - src: /images/smoke-free/hm-3.webp
+    alt: 身体变化里程碑
+  - src: /images/smoke-free/hm-4.webp
+    alt: 戒烟难点指南
+  - src: /images/smoke-free/hm-5.webp
+    alt: 个人戒烟理由列表
+en:
+  name: Smoke-Free Ledger
+  tagline: Keep a record of smoke-free days
+  description: See the time since you stopped smoking alongside estimated cigarettes skipped and money saved. Write down what made you decide to quit and come back to those reasons whenever you want a personal reminder.
+  badges:
+  - Quit timer
+  - Savings
+  - Reasons
+  highlights:
+  - icon: clock
+    title: Elapsed time
+    description: See how much time has passed since the start you entered.
+  - icon: chart
+    title: Cigarettes and cost
+    description: Review the number of cigarettes skipped alongside an estimate of how much money you have saved.
+  - icon: hand
+    title: Personal reasons
+    description: Keep a reminder in your own words about why you started.
+  - icon: layout
+    title: Reference guide
+    description: Browse the app’s reference material alongside your personal record.
+  faqs:
+  - q: Does the timer start on the installation date?
+    a: It uses the quit time you enter and shows the interval since then.
+  - q: Is the amount saved an actual bank balance?
+    a: It is an estimate based on cigarettes skipped, shown alongside the count for reference.
+zh:
+  name: 戒烟账本
+  tagline: 记录戒烟进度，回顾坚持不吸烟的日子
+  description: 从决定戒烟的那天开始，把已经过去的时间、少抽的支数和估算省下的钱放在一起看。还可以写下当初为什么想戒烟，在需要一点提醒时回来读一读。
+  badges:
+  - 戒烟计时
+  - 金额估算
+  - 理由记录
+  highlights:
+  - icon: clock
+    title: 戒烟计时
+    description: 从设定的起点持续计算时间，打开应用就能查看进度。
+  - icon: chart
+    title: 数量与金额
+    description: 同时查看少抽的香烟数量和估算节省的金额。
+  - icon: hand
+    title: 给自己写下理由
+    description: 把想戒烟的原因用自己的话记下来，给以后留一段提醒。
+  - icon: layout
+    title: 随手翻阅指南
+    description: 在记录之外也能翻看按主题整理的戒烟参考内容。
+  faqs:
+  - q: 计时从安装应用那天算起吗？
+    a: 计时以你设置的戒烟起点为准，打开应用就能看到从那时到现在的时长。
+  - q: 页面上的节省金额是实际存款吗？
+    a: 这是根据少抽的香烟数量折算的估计值，方便和支数一起回顾。

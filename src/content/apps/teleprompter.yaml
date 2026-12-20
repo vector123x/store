@@ -1,0 +1,93 @@
+category: efficiency
+applicationCategory: BusinessApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/teleprompter/icon.webp
+accent: '#6685ca'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.teleprompter
+    name:
+      zh: 镜头提词器
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.teleprompter
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.7
+screenshots:
+  en:
+  - src: /images/teleprompter/hm-1.webp
+    alt: Script from a Chinese poetry primer
+  - src: /images/teleprompter/hm-2.webp
+    alt: Script speed and font size
+  - src: /images/teleprompter/hm-3.webp
+    alt: Mirrored display settings
+  - src: /images/teleprompter/hm-4.webp
+    alt: Scrolling speed and countdown settings
+  - src: /images/teleprompter/hm-5.webp
+    alt: Importing a file or selecting a saved script
+  zh:
+  - src: /images/teleprompter/hm-1.webp
+    alt: 声律启蒙提词正文
+  - src: /images/teleprompter/hm-2.webp
+    alt: 提词速度与字号显示
+  - src: /images/teleprompter/hm-3.webp
+    alt: 镜像显示设置
+  - src: /images/teleprompter/hm-4.webp
+    alt: 滚动速度和倒计时设置
+  - src: /images/teleprompter/hm-5.webp
+    alt: 导入文件或选择已存提词
+en:
+  name: Camera Teleprompter
+  tagline: Read your script while facing the camera
+  description: Keep a script, lesson or speech outline near the camera and scroll it at your speaking pace. Set the type size before recording, then switch to a full-screen or mirrored view to suit your teleprompter setup.
+  badges:
+  - Auto-scroll
+  - Mirroring
+  - Script import
+  highlights:
+  - icon: layout
+    title: Manage scripts
+    description: Import an existing Markdown script or save a new draft under a name you will recognize later.
+  - icon: clock
+    title: Automatic scrolling
+    description: Adjust the scroll speed so the next line arrives as you speak.
+  - icon: hand
+    title: Readable text
+    description: Set the type size for the distance between you and the screen.
+  - icon: image
+    title: Mirror and full screen
+    description: Read directly in full screen or mirror the text for a reflective rig.
+  faqs:
+  - q: Do I have to retype a Markdown script?
+    a: Import the Markdown file, edit the copy or layout and save it under a recognizable name.
+  - q: Why is the text reversed in my teleprompter glass?
+    a: Use mirrored display so the reflection reads correctly. Return to normal full screen when reading directly from the phone.
+zh:
+  name: 镜头提词器
+  tagline: 录课和口播时看提词，演讲时随时查看要点
+  description: 把口播稿、课程讲义或演讲提纲放在镜头附近，按自己的语速自动滚动。录制前先调好字号和排版，使用提词设备时还能切换镜像显示，让视线更容易跟上下一句。
+  badges:
+  - 自动滚动
+  - 镜像显示
+  - 导入稿件
+  highlights:
+  - icon: layout
+    title: 稿件管理
+    description: 可直接导入 Markdown 文件，也能现场编辑稿件、命名并保存。
+  - icon: clock
+    title: 自动滚动
+    description: 按说话节奏调节滚动速度，让下一句在需要时进入视线。
+  - icon: hand
+    title: 字体与排版
+    description: 按自己和屏幕之间的距离调整文字大小，让每行容易辨认。
+  - icon: image
+    title: 镜像与全屏
+    description: 直接读稿时使用全屏，配合反射式提词设备时切换镜像。
+  faqs:
+  - q: 已经写好的 Markdown 稿件需要重新输入吗？
+    a: 可以直接导入 Markdown 文件，调整文字和排版后保存为方便识别的稿件。
+  - q: 通过提词器反射镜看字是反的，怎样调？
+    a: 切换到镜像显示，让文字经过反射后正向显示。直接看手机时切回普通全屏。

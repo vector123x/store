@@ -1,0 +1,95 @@
+category: tools
+applicationCategory: EntertainmentApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2023-08-03'
+icon: /images/led-showtime/icon.webp
+accent: '#91ad7c'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.ledshowtime
+    name:
+      en: LED Showtime - Text Scroller
+      zh: LED字幕秀：语音跑马灯显示屏、大字显示、手持弹幕、广告牌
+    url: https://play.google.com/store/apps/details?id=com.vector123.ledshowtime
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/led-showtime-privacy-policy.md
+    privacyLang: en
+    version: 1.3.3
+screenshots:
+  en:
+  - src: /images/led-showtime/play-1.webp
+    alt: Birthday message preview
+  - src: /images/led-showtime/play-2.webp
+    alt: Welcome sign
+  - src: /images/led-showtime/play-3.webp
+    alt: Congratulations message
+  - src: /images/led-showtime/play-4.webp
+    alt: Best wishes sign
+  - src: /images/led-showtime/play-5.webp
+    alt: Keep Going display
+  zh:
+  - src: /images/led-showtime/play-1.webp
+    alt: 生日祝福字幕
+  - src: /images/led-showtime/play-2.webp
+    alt: 欢迎标语
+  - src: /images/led-showtime/play-3.webp
+    alt: 祝贺字幕
+  - src: /images/led-showtime/play-4.webp
+    alt: 美好祝愿字幕
+  - src: /images/led-showtime/play-5.webp
+    alt: 继续加油英文标语
+en:
+  name: LED Showtime
+  tagline: Turn your screen into a scrolling sign
+  description: Turn a cheer, a name at arrivals or a party greeting into a full-screen scrolling sign. Set the lettering, color, speed and direction for the viewing distance, or have the phone read your message aloud.
+  badges:
+  - LED banner
+  - Voice playback
+  - Speed control
+  highlights:
+  - icon: layout
+    title: Full-screen sign
+    description: Use the screen as a handheld sign at a concert or display a message across a busy room.
+  - icon: palette
+    title: Lettering and color
+    description: Choose lettering and colors that stand out against the surroundings.
+  - icon: clock
+    title: Control the scroll
+    description: Slow down a long greeting or speed up a short chant.
+  - icon: zap
+    title: Read aloud
+    description: Play a spoken version of the scrolling message when sound is appropriate.
+  faqs:
+  - q: How do I make a sign easier to read across a crowd?
+    a: Go full screen, choose contrasting lettering and slow the scroll so viewers can finish the sentence.
+  - q: Can the phone read out the banner message?
+    a: Yes. Enable voice playback to hear the message shown on the sign.
+zh:
+  name: LED字幕秀
+  tagline: 语音输入字幕，在屏幕上滚动显示大字
+  description: 把一句应援词、接站名字或聚会祝福变成全屏滚动字幕。按观看距离挑选字体和颜色，调整文字经过屏幕的速度与方向，需要时还能让手机把这句话读出来。
+  badges:
+  - 全屏字幕
+  - 语音播报
+  - 滚动调速
+  highlights:
+  - icon: layout
+    title: 全屏手持牌
+    description: 在演唱会上当作手持应援牌，也能隔着人群展示一段文字。
+  - icon: palette
+    title: 字体与颜色
+    description: 搭配醒目的文字颜色和字形，让短句在现场背景中更容易辨认。
+  - icon: clock
+    title: 滚动方向与速度
+    description: 长句可以放慢一点，短促的应援口号则可以加快滚动。
+  - icon: zap
+    title: 语音播报
+    description: 让字幕配上语音，在适合播放声音的场合传达同一条消息。
+  faqs:
+  - q: 隔着人群看不清整句话，怎么调？
+    a: 用全屏显示，选与底色反差明显的字色，再放慢滚动速度，让对方有时间读完。
+  - q: 除了显示字幕，可以把这句话读出来吗？
+    a: 可以启用语音播报，让手机朗读正在展示的消息。

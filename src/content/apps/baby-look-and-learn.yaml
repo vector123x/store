@@ -1,0 +1,102 @@
+category: life
+applicationCategory: EducationalApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2026-11-21'
+icon: /images/baby-look-and-learn/icon.webp
+accent: '#46a1cc'
+platforms:
+  googlePlay:
+    usPrice: 1.99
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.lexue.babypicturelearning
+    name:
+      en: Baby Look & Learn
+      zh: 宝宝看图识物
+    url: https://play.google.com/store/apps/details?id=com.vector123.lexue.babypicturelearning
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/babypicturelearning-privacy-policy.md
+    privacyLang: en
+    version: 1.1.0
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.lexue.babypicturelearning
+    name:
+      zh: 宝宝看图识物
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.lexue.babypicturelearning
+    privacy: https://vector123.com/legal/baobao-kantu-shiwu-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.1.0
+screenshots:
+  en:
+  - src: /images/baby-look-and-learn/play-1.webp
+    alt: Learning themes on the start screen
+  - src: /images/baby-look-and-learn/play-2.webp
+    alt: Alphabet cards with an apple, ball, cat and dog
+  - src: /images/baby-look-and-learn/play-3.webp
+    alt: Apple flashcard with previous and next controls
+  - src: /images/baby-look-and-learn/play-4.webp
+    alt: Multiple-choice quiz with an orange
+  zh:
+  - src: /images/baby-look-and-learn/hm-1.webp
+    alt: 图画和声音启蒙主题首页
+  - src: /images/baby-look-and-learn/hm-2.webp
+    alt: 字母、数字、动物等十二个启蒙主题
+  - src: /images/baby-look-and-learn/hm-3.webp
+    alt: 带名称发音的动物图卡
+  - src: /images/baby-look-and-learn/hm-4.webp
+    alt: 从四季、职业到太阳系的认知内容
+  - src: /images/baby-look-and-learn/hm-5.webp
+    alt: 主题问答与答题反馈
+en:
+  name: Baby Look & Learn
+  tagline: Explore picture cards with sounds
+  description: Explore picture cards with a child, from familiar fruit and animals to the seasons and solar system. Let them guess what they see before playing the sound, then use a short quiz to revisit the pictures they remember.
+  badges:
+  - Audio cards
+  - 12 topics
+  - Sound quizzes
+  highlights:
+  - icon: grid
+    title: Twelve topics
+    description: Start with colors, shapes and body parts, then explore birds, jobs and planets.
+  - icon: image
+    title: Pictures before words
+    description: Examine the shape and color of a picture and talk about where you’ve seen it.
+  - icon: hand
+    title: Listen and repeat
+    description: Switch between animal sounds, spoken letters and numbers to vary a practice session.
+  - icon: target
+    title: Match the call
+    description: Play an animal call and pick the picture of the animal that made it.
+  faqs:
+  - q: Can a child play before learning to read?
+    a: Start with animal sounds and ask your child to point to the matching picture.
+  - q: What can we explore beyond animals?
+    a: Switch to letters, numbers, shapes, seasons, occupations or the solar system, among other topics.
+zh:
+  name: 宝宝看图识物
+  tagline: 看大图听读名称，听动物叫声做配对练习
+  description: 和孩子一起翻看有声图片卡，从身边的水果和动物一路认识到季节与太阳系。孩子可以先看图猜名字，再听读音、辨认声音，最后用小测验看看哪些已经记住。
+  badges:
+  - 有声图卡
+  - 12 个主题
+  - 听音配对
+  highlights:
+  - icon: grid
+    title: 12 个认知主题
+    description: 从颜色、形状和身体部位开始，逐步认识花鸟、职业和星球。
+  - icon: image
+    title: 大图认物
+    description: 先观察一张图的外形和颜色，让孩子说说自己在哪里见过它。
+  - icon: hand
+    title: 听音跟读
+    description: 听完动物叫声，还可以切换到字母和数字卡片跟读。
+  - icon: target
+    title: 动物声音配对
+    description: 播放动物叫声，再从图片中找出发出这个声音的动物。
+  faqs:
+  - q: 孩子还不认字，可以怎么玩？
+    a: 从动物图片开始，让孩子先听叫声，再从图中找出对应的动物。
+  - q: 除了动物还能学什么？
+    a: 图卡还涵盖字母、数字、形状、季节、职业和太阳系等主题，可以按兴趣切换。

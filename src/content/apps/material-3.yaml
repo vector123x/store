@@ -1,0 +1,93 @@
+category: tools
+applicationCategory: DeveloperApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/material-3/icon.webp
+accent: '#6852a5'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.md3demo
+    name:
+      zh: Material3组件演示
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.md3demo
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/material-3/hm-1.webp
+    alt: Material 3 component categories
+  - src: /images/material-3/hm-2.webp
+    alt: Common button examples
+  - src: /images/material-3/hm-3.webp
+    alt: Mail and chat notification badges
+  - src: /images/material-3/hm-4.webp
+    alt: Bottom navigation examples
+  - src: /images/material-3/hm-5.webp
+    alt: Checkbox options
+  zh:
+  - src: /images/material-3/hm-1.webp
+    alt: Material 3 组件分类
+  - src: /images/material-3/hm-2.webp
+    alt: 常用操作按钮示例
+  - src: /images/material-3/hm-3.webp
+    alt: 邮件和聊天角标
+  - src: /images/material-3/hm-4.webp
+    alt: 底部应用栏导航示例
+  - src: /images/material-3/hm-5.webp
+    alt: 复选框与选项示例
+en:
+  name: Material 3 Components
+  tagline: Browse Material 3 components in Flutter
+  description: Explore Material 3 through interactive Flutter examples. Generate a theme from a seed color, switch modes and compare how buttons, cards, text fields and typography change between design versions.
+  badges:
+  - Seed colors
+  - UI controls
+  - M2 vs M3
+  highlights:
+  - icon: palette
+    title: Color from a seed
+    description: Choose a starting color and inspect the light and dark palettes it produces.
+  - icon: grid
+    title: Interactive components
+    description: Try switches, dialogs, buttons and text fields in different states.
+  - icon: layout
+    title: Compare design versions
+    description: Compare Material 2 and 3 examples to see changes in typography, controls and elevation.
+  - icon: chart
+    title: Surface elevation
+    description: Inspect surface tints at different elevations to see how cards stand apart.
+  faqs:
+  - q: How can I compare Material 2 and 3 controls?
+    a: Switch versions on the same example and compare the button shape, typography and surface elevation.
+  - q: Can I preview both themes from the same seed color?
+    a: Choose a seed, switch between light and dark modes and inspect the palette and component examples.
+zh:
+  name: Material3组件演示
+  tagline: 浏览 Flutter 的 Material 3 组件，比较控件状态
+  description: 在可以操作的 Flutter 示例里研究 Material 3。用一颗种子色生成整套主题，再切换明暗模式或设计版本，看看按钮、卡片、输入框和文字层级如何跟着变化。
+  badges:
+  - 动态主题
+  - 组件演示
+  - 版本对比
+  highlights:
+  - icon: palette
+    title: 种子色生成主题
+    description: 选择一个起始色，查看生成的浅色与深色调色板。
+  - icon: grid
+    title: 控件示例
+    description: 试用按钮、开关、对话框和输入框，观察不同操作状态。
+  - icon: layout
+    title: 版本对照
+    description: 对照 Material 2 和 3 的示例，查看排版、控件与高程差异。
+  - icon: chart
+    title: 表面与高程
+    description: 在不同高程上查看表面着色，理解卡片与背景的层次关系。
+  faqs:
+  - q: 如何比较 Material 2 和 3 的控件差异？
+    a: 选中同一个控件示例，切换设计版本，再对照按钮形状、排版与表面高程。
+  - q: 能看同一个种子色生成的深浅主题吗？
+    a: 选择种子色后切换明暗模式，在调色板和组件示例里查看两套方案。

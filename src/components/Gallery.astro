@@ -1,0 +1,92 @@
+---
+import type { Locale } from '../lib/catalog';
+import sharp from 'sharp';
+interface Props { lang: Locale; name: string; images: {src: string; alt: string}[] }
+const {lang,name,images} = Astro.props;
+const zh = lang==='zh';
+const heading = zh?'界面预览':'Screenshots';
+const prev = zh?'上一张':'Previous screenshot';
+const next = zh?'下一张':'Next screenshot';
+const photos = await Promise.all(images.map(async ({src,alt})=>{
+  const {width,height}=await sharp('public'+src).metadata();
+  return {src,width,height,alt:name+' · '+alt};
+}));
+---
+<section class="wrap py-6 sm:py-10">
+  <div class="flex justify-between items-center mb-5">
+    <h2 class="section-heading !mb-0">{heading}</h2>
+    <div class="interactive hidden md:flex items-center gap-2">
+      <button type="button" class="round-btn" id="prev" aria-label={prev}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button type="button" class="round-btn" id="next" aria-label={next}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></button>
+    </div>
+  </div>
+  <div id="gallery" class="flex gap-3 sm:gap-5 overflow-x-auto snap-x snap-mandatory no-scrollbar pb-4 items-start">
+    {photos.map(({src,width,height,alt},i)=>
+      <button type="button" aria-haspopup="dialog" aria-controls="viewer" class="block shrink-0 snap-start rounded-2xl shadow-card overflow-hidden cursor-zoom-in focus-visible:-outline-offset-2" aria-label={alt}>
+        <img draggable="false" {src} {width} {height} {alt} loading={i < 2 ? 'eager':'lazy'} decoding="async"
+          class="w-auto max-w-[calc(100vw-3rem)] object-contain bg-surface dark:bg-darkcard"
+          style={'height:min('+(width>height ? 'calc((100vw - 3rem) * '+height/width+')' : '78vw')+', var(--shot-height))'}/>
+      </button>)}
+  </div>
+</section>
+<dialog id="viewer" aria-label={heading} class="m-auto bg-transparent text-white max-h-none max-w-none backdrop:bg-black/90 backdrop:backdrop-blur-lg">
+  <button id="close" class="fixed top-5 right-5 size-10 text-2xl bg-black/50 rounded-full" aria-label={zh?'关闭':'Close'} autofocus>×</button>
+  <img draggable="false" id="slide" alt="" class="max-w-[94vw] max-h-[78dvh] rounded-xl select-none" />
+  <div class="flex items-center justify-center gap-6 mt-4">
+    <button id="back" class="size-10 rounded-full bg-white/15" aria-label={prev}>←</button>
+    <span id="position" class="text-sm tabular-nums" aria-live="polite"></span>
+    <button id="forward" class="size-10 rounded-full bg-white/15" aria-label={next}>→</button>
+  </div>
+</dialog>
+<style>
+  #gallery { --shot-height:320px }
+  @media(min-width:1024px) { #gallery { --shot-height:360px } }
+</style>
+<script>
+  const row = document.querySelector<HTMLElement>('#gallery')!;
+  const viewer = document.querySelector<HTMLDialogElement>('#viewer')!;
+  const slide = document.querySelector<HTMLImageElement>('#slide')!;
+  const photos = [...row.querySelectorAll('img')];
+  const prev = document.querySelector<HTMLButtonElement>('#prev')!;
+  const next = document.querySelector<HTMLButtonElement>('#next')!;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  function controls(){
+    prev.disabled = row.scrollLeft < 2;
+    next.disabled = row.scrollLeft+row.clientWidth >= row.scrollWidth-2;
+  }
+  new ResizeObserver(controls).observe(row);
+  row.addEventListener('scroll', controls);
+  function move(step:number){
+    const edge = row.getBoundingClientRect().left;
+    const offsets = photos.map(p => p.getBoundingClientRect().left - edge);
+    const left = step > 0 ? offsets.find(x=>x>2) : offsets.reverse().find(x=>x< -2);
+    row.scrollBy({left, behavior: reduced.matches?'instant':'smooth'});
+  }
+  prev.onclick=()=>move(-1);
+  next.onclick=()=>move(1);
+  let index=0;
+  function show(i:number){
+    index = (i+photos.length)%photos.length;
+    slide.src=photos[index].src;
+    slide.alt=photos[index].alt;
+    document.querySelector('#position')!.textContent = (index+1)+' / '+photos.length;
+  }
+  row.querySelectorAll('button').forEach((button,i)=>button.onclick=()=>{
+    show(i);
+    viewer.showModal();
+  });
+  viewer.querySelector('#back')!.addEventListener('click',()=>show(index-1));
+  viewer.querySelector('#forward')!.addEventListener('click',()=>show(index+1));
+  viewer.querySelector('#close')!.addEventListener('click',()=>viewer.close());
+  viewer.onclick=e=>{ if(e.target===viewer) viewer.close() };
+  viewer.onkeydown=e=>{
+    if(e.key==='ArrowLeft') show(index-1);
+    if(e.key==='ArrowRight') show(index+1);
+  };
+  let start=0;
+  slide.ontouchstart=e=>{start=e.touches[0].clientX};
+  slide.ontouchend=e=>{
+    const dx=e.changedTouches[0].clientX-start;
+    if(Math.abs(dx)>45) show(index+(dx<0?1:-1));
+  };
+</script>

@@ -1,0 +1,95 @@
+category: visual
+applicationCategory: SecurityApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2021-01-08'
+icon: /images/security-watermark/icon.webp
+accent: '#56cebe'
+platforms:
+  googlePlay:
+    usPrice: 0.99
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.watermark
+    name:
+      en: "Add Watermark on Photos"
+      zh: 安全水印 - 离线证件加水印
+    url: https://play.google.com/store/apps/details?id=com.vector123.watermark
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/security_watermark-privacy-policy.md
+    privacyLang: en
+    version: 1.3.0
+screenshots:
+  en:
+  - src: /images/security-watermark/play-1.webp
+    alt: Watermark text on a tulip photo
+  - src: /images/security-watermark/play-2.webp
+    alt: Watermark color selection
+  - src: /images/security-watermark/play-3.webp
+    alt: Text size slider
+  - src: /images/security-watermark/play-4.webp
+    alt: Opacity adjustment
+  - src: /images/security-watermark/play-5.webp
+    alt: Vertical spacing between watermark rows
+  zh:
+  - src: /images/security-watermark/play-1.webp
+    alt: 郁金香照片上的水印文字
+  - src: /images/security-watermark/play-2.webp
+    alt: 水印颜色选择
+  - src: /images/security-watermark/play-3.webp
+    alt: 文字大小滑杆
+  - src: /images/security-watermark/play-4.webp
+    alt: 调整水印透明度
+  - src: /images/security-watermark/play-5.webp
+    alt: 调节水印行间距
+en:
+  name: Security Watermark
+  tagline: Watermark a photo before sharing it
+  description: Mark a document photo with the intended recipient, date and purpose before sharing a copy. Preview the repeating text, adjust the spacing and opacity and keep important details readable while working entirely on your device.
+  badges:
+  - Offline edit
+  - Text marks
+  - Opacity
+  highlights:
+  - icon: hand
+    title: State the purpose
+    description: Before sending a copy, add a watermark that states the recipient and intended use.
+  - icon: grid
+    title: Control the spacing
+    description: Set horizontal and vertical gaps separately to fit the document.
+  - icon: palette
+    title: Size, color and opacity
+    description: Tune the lettering against the paper color so key fields remain readable.
+  - icon: shield
+    title: Preview offline
+    description: Check coverage on your device before sharing the marked copy.
+  faqs:
+  - q: Do I have to upload a document to watermark it?
+    a: No. Choose the image, enter the intended use and preview the watermark on your device.
+  - q: What can I change if the watermark obscures a field?
+    a: Lower the opacity or reduce the type size. Adjust horizontal and vertical spacing and check the preview.
+zh:
+  name: 安全水印
+  tagline: 离线给证件照片加水印，注明允许使用的范围
+  description: 发送证件照片或资料副本前，在图片上写明接收方、日期和使用范围。文字水印可以重复铺在画面上，边预览边调整间距和透明度，让用途说明与原有内容都看得清。
+  badges:
+  - 离线编辑
+  - 用途水印
+  - 透明度调节
+  highlights:
+  - icon: hand
+    title: 自定用途文字
+    description: 发送证件副本前，用水印注明接收方与允许用途。
+  - icon: grid
+    title: 横纵间距
+    description: 分别调整水印行距和列距，按图片尺寸安排文字疏密。
+  - icon: palette
+    title: 字号与透明度
+    description: 对照原件底色调整字号、颜色和透明度，避免盖住关键字段。
+  - icon: shield
+    title: 离线预览
+    description: 在本机直接看到水印覆盖效果，确认位置后再分享副本。
+  faqs:
+  - q: 给证件副本加文字要上传原图吗？
+    a: 不需要。选图、输入用途文字和预览水印都在本机完成。
+  - q: 水印挡住重要字段时可以怎么改？
+    a: 调低透明度或缩小字号，分别调整水平和垂直间距，再从预览检查文字分布。

@@ -1,0 +1,93 @@
+category: life
+applicationCategory: HealthApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/breath-lab/icon.webp
+accent: '#2c7091'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.breathlab
+    name:
+      zh: 呼吸节奏练习
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.breathlab
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/breath-lab/hm-1.webp
+    alt: Start a breathing session
+  - src: /images/breath-lab/hm-2.webp
+    alt: First round with skip and stop controls
+  - src: /images/breath-lab/hm-3.webp
+    alt: Paused session with a resume button
+  - src: /images/breath-lab/hm-4.webp
+    alt: Breath hold timer
+  - src: /images/breath-lab/hm-5.webp
+    alt: Practice history chart
+  zh:
+  - src: /images/breath-lab/hm-1.webp
+    alt: 呼吸练习启动界面
+  - src: /images/breath-lab/hm-2.webp
+    alt: 第一轮练习与跳过按钮
+  - src: /images/breath-lab/hm-3.webp
+    alt: 暂停后的恢复练习按钮
+  - src: /images/breath-lab/hm-4.webp
+    alt: 屏息计时与结束屏息选项
+  - src: /images/breath-lab/hm-5.webp
+    alt: 按日期查看练习次数图表
+en:
+  name: BreathLab
+  tagline: Follow a guided breathing rhythm
+  description: Follow a breathing session with a moving circle, sound cues and a countdown for each stage. Set the recovery interval and sound level before starting so you can follow the rhythm without counting each beat yourself.
+  badges:
+  - Visual cues
+  - Audio beats
+  - Rest timer
+  highlights:
+  - icon: target
+    title: Visual rhythm
+    description: Follow the movement of the circle to keep pace without reading every number.
+  - icon: clock
+    title: Stage countdowns
+    description: Follow the on-screen countdown to see when each part of the breathing cycle changes.
+  - icon: hand
+    title: Audible cues
+    description: Listen for changes in the beat and adjust the volume to suit your surroundings.
+  - icon: layout
+    title: Recovery timing
+    description: Set the recovery interval between rounds to give each stage a clear beginning and end.
+  faqs:
+  - q: Do I have to watch the countdown the whole time?
+    a: Follow the animated circle or audio beat and check the timer when you want to see the time remaining.
+  - q: Can I change the recovery time between rounds?
+    a: Yes. Set the recovery interval separately and adjust the cue volume for your surroundings.
+zh:
+  name: 呼吸节奏练习
+  tagline: 自定呼吸节奏，跟随画面和声音练习
+  description: 用圆形动画、节拍和倒计时跟随一轮呼吸练习。不同阶段各有清晰的提示，可以看着屏幕掌握节奏，也可以调好提示音和恢复间隔，把注意力放回练习本身。
+  badges:
+  - 动画引导
+  - 声音节拍
+  - 恢复计时
+  highlights:
+  - icon: target
+    title: 动态圆环
+    description: 跟随圆形动画的变化观察节奏，减少在数字与动作间来回切换。
+  - icon: clock
+    title: 分段倒计时
+    description: 观察每个环节的倒计时，跟随提示切换呼吸阶段。
+  - icon: hand
+    title: 声音引导
+    description: 用节拍提示掌握变化，按周围环境调整声音大小。
+  - icon: layout
+    title: 恢复间隔
+    description: 单独设置回合之间的恢复时间，让每轮的起止更清晰。
+  faqs:
+  - q: 练习时要一直盯着倒计时吗？
+    a: 可以跟随圆环的变化或声音节拍，想知道本阶段还剩多久时再看数字。
+  - q: 回合之间的恢复时间可以改吗？
+    a: 可以单独设置恢复间隔，也能根据周围环境调整提示音量。

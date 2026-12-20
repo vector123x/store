@@ -1,0 +1,92 @@
+category: life
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/no-contact/icon.webp
+accent: '#afbbdb'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.no_contact
+    name:
+      zh: 分手断联
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.no_contact
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/no-contact/hm-1.webp
+    alt: Support for urges to reach out
+  - src: /images/no-contact/hm-2.webp
+    alt: Two-minute pause before contacting someone
+  - src: /images/no-contact/hm-3.webp
+    alt: Private unsent messages
+  - src: /images/no-contact/hm-4.webp
+    alt: Elapsed time and journal entries
+  - src: /images/no-contact/hm-5.webp
+    alt: Local storage without an account
+  zh:
+  - src: /images/no-contact/hm-1.webp
+    alt: 想联系对方时的自我安抚
+  - src: /images/no-contact/hm-2.webp
+    alt: 联系前暂停两分钟
+  - src: /images/no-contact/hm-3.webp
+    alt: 写下不发送的话
+  - src: /images/no-contact/hm-4.webp
+    alt: 断联计时与历次记录
+  - src: /images/no-contact/hm-5.webp
+    alt: 无需账号的本地保存说明
+en:
+  name: No Contact Journal
+  tagline: Keep a journal after a breakup
+  description: When you feel like reaching out, take two minutes to reread a reminder or write what you wish you could say. Keep a timeline of the choices you make and decide for yourself whether a conversation restarts the counter.
+  badges:
+  - Local notes
+  - Pause timer
+  - Timeline
+  highlights:
+  - icon: clock
+    title: A two-minute pause
+    description: Start a two-minute pause and put a message in the unsent notes section while you decide what to do.
+  - icon: layout
+    title: Different kinds of contact
+    description: Distinguish reaching out, hearing from the other person and practical matters.
+  - icon: chart
+    title: A personal timeline
+    description: Look back at times you waited, postponed a decision or made contact.
+  - icon: shield
+    title: Private writing
+    description: Keep notes and entries on your device without creating an account.
+  faqs:
+  - q: Does a practical conversation have to restart my counter?
+    a: You can mark it as a necessary interaction and decide whether to restart the counter while retaining your history.
+  - q: Will an unsent note reach the other person?
+    a: No. The text stays on your device. Use the two-minute timer if you want time to think.
+zh:
+  name: 分手断联
+  tagline: 记录断联时间，想联系时先停一停写下心情
+  description: 想给对方发消息时，可以先停两分钟，看看以前写给自己的提醒，或者把心里的话留在这里。应用会记录这段时间里你做过的选择，偶尔有联系时，是否重新计时由你决定。
+  badges:
+  - 本地保存
+  - 冷静倒计时
+  - 断联记录
+  highlights:
+  - icon: clock
+    title: 两分钟暂停
+    description: 开启两分钟冷静倒计时，把想说的话先写进“不发送的话”。
+  - icon: layout
+    title: 区分联系情形
+    description: 分别记下主动联系、对方来信和必要事务，保留事情的来由。
+  - icon: chart
+    title: 断联时间线
+    description: 回顾自己选择等待、暂缓决定或实际联系的时刻。
+  - icon: shield
+    title: 本地私密书写
+    description: 无需注册，写下的文字和记录离线保留在本机。
+  faqs:
+  - q: 因为必要事务联系了一次，计时一定会重置吗？
+    a: 可以单独标记必要事务，并由自己决定是否重新计时，历史记录仍可回看。
+  - q: 写进“不发送的话”会发给对方吗？
+    a: 不会。这些文字保留在本机，可以配合两分钟倒计时给自己一点思考时间。

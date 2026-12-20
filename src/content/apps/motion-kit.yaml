@@ -1,0 +1,93 @@
+category: visual
+applicationCategory: DesignApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/motion-kit/icon.webp
+accent: '#8e60f3'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.motionkit
+    name:
+      zh: UI动效库
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.motionkit
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/motion-kit/hm-1.webp
+    alt: Animation gallery
+  - src: /images/motion-kit/hm-2.webp
+    alt: Lighting angle control
+  - src: /images/motion-kit/hm-3.webp
+    alt: Decorative bulb animation
+  - src: /images/motion-kit/hm-4.webp
+    alt: Three-dimensional vinyl record
+  - src: /images/motion-kit/hm-5.webp
+    alt: Neon gradient card
+  zh:
+  - src: /images/motion-kit/hm-1.webp
+    alt: 动效示例列表
+  - src: /images/motion-kit/hm-2.webp
+    alt: 光效角度调节
+  - src: /images/motion-kit/hm-3.webp
+    alt: 装饰灯泡效果
+  - src: /images/motion-kit/hm-4.webp
+    alt: 立体黑胶唱片效果
+  - src: /images/motion-kit/hm-5.webp
+    alt: 霓虹渐变卡片
+en:
+  name: UI Motion Library
+  tagline: Explore interface animations
+  description: Study interface motion in action, from the instant a button responds to the way one screen gives way to another. Browse examples by interaction and watch how timing, direction and pauses shape the result.
+  badges:
+  - Live examples
+  - Tap feedback
+  - Transitions
+  highlights:
+  - icon: grid
+    title: Browse by interaction
+    description: Compare loading animations, button feedback and page transitions side by side in the library.
+  - icon: clock
+    title: Loading sequences
+    description: Watch how looping movements join together in different loading indicators.
+  - icon: hand
+    title: Button feedback
+    description: Study the movement between pressing a control and releasing it.
+  - icon: layout
+    title: Screen transitions
+    description: Follow incoming and outgoing content to see where the motion draws attention.
+  faqs:
+  - q: Where can I study how a button responds to a tap?
+    a: Watch the press and release in button examples and compare the timing for your control.
+  - q: Can I browse loading loops separately from transitions?
+    a: Yes. Browse by interaction type to compare repeated loading motion or how screens enter and leave.
+zh:
+  name: UI动效库
+  tagline: 浏览界面动效实例，为交互设计寻找灵感
+  description: 做一个加载提示或按钮反馈时，动起来的示例往往比静态截图更容易说明问题。按交互类型浏览动画，留意动作从哪里开始、怎样过渡、何时停下来，给自己的界面找参考。
+  badges:
+  - 动态预览
+  - 按钮反馈
+  - 页面过渡
+  highlights:
+  - icon: grid
+    title: 按交互分类
+    description: 从加载动画、按钮反馈到页面过渡，按类型查看实际动效。
+  - icon: clock
+    title: 加载节奏
+    description: 观察循环动作如何衔接，比较不同等待提示的节奏。
+  - icon: hand
+    title: 按钮反馈
+    description: 留意按下和松开之间的细节，寻找合适的触控反馈。
+  - icon: layout
+    title: 页面过渡
+    description: 跟随内容进入和离开画面的方向，观察视线如何转移。
+  faqs:
+  - q: 想研究按钮按下后的反馈，去哪里看？
+    a: 在按钮反馈类示例中观察按下与松开时的变化，比较哪种节奏适合当前控件。
+  - q: 加载动画与页面切换可以分别浏览吗？
+    a: 可以按动效类型浏览。加载示例适合观察循环衔接，页面过渡适合比较内容进出的方向。

@@ -1,0 +1,93 @@
+category: life
+applicationCategory: HealthApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/caffeine-log/icon.webp
+accent: '#98531a'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.caffeine.sleep.assistant
+    name:
+      zh: 咖啡摄入记
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.caffeine.sleep.assistant
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.3
+screenshots:
+  en:
+  - src: /images/caffeine-log/hm-1.webp
+    alt: Today’s caffeine total and drinks
+  - src: /images/caffeine-log/hm-2.webp
+    alt: Estimated caffeine remaining over time
+  - src: /images/caffeine-log/hm-3.webp
+    alt: Daily and weekly intake statistics
+  - src: /images/caffeine-log/hm-4.webp
+    alt: Monthly trend and frequent drinks
+  - src: /images/caffeine-log/hm-5.webp
+    alt: History of recorded beverages
+  zh:
+  - src: /images/caffeine-log/hm-1.webp
+    alt: 今日咖啡因摄入总量与饮品记录
+  - src: /images/caffeine-log/hm-2.webp
+    alt: 咖啡因残留变化和预测曲线
+  - src: /images/caffeine-log/hm-3.webp
+    alt: 今日与近七天摄入统计
+  - src: /images/caffeine-log/hm-4.webp
+    alt: 月度趋势与常喝饮品
+  - src: /images/caffeine-log/hm-5.webp
+    alt: 按时间查看饮品历史记录
+en:
+  name: Caffeine Log
+  tagline: Keep track of your caffeine intake
+  description: Keep coffee, tea and energy drinks in one timeline. Check an estimate of the caffeine remaining now and compare it with the projection for bedtime, especially on days when you have several drinks at different times.
+  badges:
+  - Drink library
+  - Intake log
+  - Estimates
+  highlights:
+  - icon: grid
+    title: Drink library
+    description: Choose a familiar drink without looking up its caffeine content each time.
+  - icon: clock
+    title: Log each cup
+    description: Give each serving its own time so a morning coffee and an afternoon refill stay distinct.
+  - icon: chart
+    title: Current estimate
+    description: See how the estimated amounts from different drinks add up over the day.
+  - icon: moon
+    title: Bedtime projection
+    description: Select a drink from the library and log the time. The bedtime estimate uses a caffeine half-life model.
+  faqs:
+  - q: Can I log tea and energy drinks too?
+    a: Yes. Choose the drink from the library and record the time of each serving separately.
+  - q: Is the bedtime figure a measurement?
+    a: It’s an estimate based on caffeine content, drink times and a half-life model. It cannot measure your personal metabolism.
+zh:
+  name: 咖啡摄入记
+  tagline: 记录每杯饮品，估算不同时段的咖啡因残留
+  description: 早上的咖啡、午后的茶和傍晚的能量饮料可以放在同一份记录里。按饮用时间查看咖啡因估算余量，也能看看到了计划入睡的时间，今天几杯饮品预计还会留下多少咖啡因。
+  badges:
+  - 饮品库
+  - 摄入记录
+  - 余量估算
+  highlights:
+  - icon: grid
+    title: 常见饮品库
+    description: 从常见饮品中挑选这一杯，省去每次查找咖啡因含量的步骤。
+  - icon: clock
+    title: 按杯记时
+    description: 把每次饮用的时间分开记录，区分早餐咖啡和下午加的一杯。
+  - icon: chart
+    title: 当前余量
+    description: 把当天多次摄入放在一起，查看随时间变化的估算结果。
+  - icon: moon
+    title: 睡前估算
+    description: 从饮品库中选择饮品并记录时间，根据半衰期模型估算睡前残留量。
+  faqs:
+  - q: 喝茶和能量饮料也能记吗？
+    a: 能。从饮品库选对应的饮料，每一杯按实际饮用时间分别记录。
+  - q: 睡前的咖啡因余量是实测值吗？
+    a: 这是根据饮品含量、饮用时间和半衰期模型计算的估计值，不能测出个人实际代谢速度。

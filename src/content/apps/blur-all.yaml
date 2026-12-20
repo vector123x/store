@@ -1,0 +1,90 @@
+category: visual
+visible: true
+featured: false
+order: 0
+publishedAt: '2024-05-15'
+icon: /images/blur-all/icon.webp
+accent: '#6f7dfd'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.blurall.shareblurredphotos
+    name:
+      en: Blur All-Share Blurred Photos
+      zh: 模糊全图 - 分享模糊照片
+    url: https://play.google.com/store/apps/details?id=com.vector123.blurall.shareblurredphotos
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/blurall-privacy-policy.md
+    privacyLang: en
+    version: 1.0.3
+screenshots:
+  en:
+  - src: /images/blur-all/play-1.webp
+    alt: Split view of the original and blurred sign
+  - src: /images/blur-all/play-2.webp
+    alt: Blue and yellow photo at high blur
+  - src: /images/blur-all/play-3.webp
+    alt: Blurred portrait against a turquoise background
+  - src: /images/blur-all/play-4.webp
+    alt: Warm orange blur with an intensity slider
+  zh:
+  - src: /images/blur-all/play-1.webp
+    alt: 警示牌原图和模糊效果分屏对照
+  - src: /images/blur-all/play-2.webp
+    alt: 蓝黄色照片的强模糊效果
+  - src: /images/blur-all/play-3.webp
+    alt: 青色背景的人像模糊预览
+  - src: /images/blur-all/play-4.webp
+    alt: 暖橙色照片与模糊强度滑杆
+en:
+  name: Blur All
+  tagline: Blur an entire photo before sharing
+  description: Turn a detailed photo into a soft background with full-frame Gaussian blur. Keep the broad colors and light of the original while softening busy textures for a profile picture, a text backdrop or a set of matching images.
+  badges:
+  - Full blur
+  - Gaussian blur
+  - Batch editing
+  highlights:
+  - icon: image
+    title: Edge-to-edge blur
+    description: Soften the entire frame in one step without tracing individual objects.
+  - icon: palette
+    title: Keep the palette
+    description: Use it when you want to share an overall color scheme without showing readable details.
+  - icon: sparkles
+    title: Frosted backgrounds
+    description: Turn streetlights or foliage into soft patches of color behind text.
+  - icon: grid
+    title: Process a batch
+    description: Select several photos together instead of opening each one separately.
+  faqs:
+  - q: Does the blur cover just the faces?
+    a: It softens the whole frame. To hide only selected faces, use a selective masking tool.
+  - q: Can I blur a collection of photos at once?
+    a: Yes. Select multiple images and apply the blur in a batch to make a set of backgrounds.
+zh:
+  name: 模糊全图
+  tagline: 一次模糊整张图片，分享前隐藏画面细节
+  description: 给整张照片加上柔和的高斯模糊，保留明暗和大块色彩，让细小纹理退到背景里。适合制作朦胧头像、文字底图，或者把一组照片处理成风格统一的背景素材。
+  badges:
+  - 整图模糊
+  - 高斯效果
+  - 批量处理
+  highlights:
+  - icon: image
+    title: 全图柔化
+    description: 一次处理整个画面，不必沿着物体边缘逐块涂抹。
+  - icon: palette
+    title: 保留整体色调
+    description: 只想展示画面色调时，可以先模糊全图，避免直接露出细节。
+  - icon: sparkles
+    title: 磨砂玻璃效果
+    description: 把街灯、树影等复杂背景化成柔和色块，给前景文字留出空间。
+  - icon: grid
+    title: 批量模糊
+    description: 一次选取多张图片，减少逐张打开和重复处理的步骤。
+  faqs:
+  - q: 模糊效果会覆盖照片的哪些地方？
+    a: 高斯模糊会覆盖整张照片。若只想遮住合照里的某几张脸，需要使用局部打码工具。
+  - q: 有一组照片需要做成背景，必须逐张处理吗？
+    a: 不用，可以一次选中多张照片，批量生成柔化背景。

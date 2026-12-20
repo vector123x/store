@@ -1,0 +1,92 @@
+category: puzzle
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/turtle-soup/icon.webp
+accent: '#519691'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.turtlesouppuzzles
+    name:
+      zh: 海龟汤谜题
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.turtlesouppuzzles
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.1
+screenshots:
+  en:
+  - src: /images/turtle-soup/hm-1.webp
+    alt: Story riddle introduction
+  - src: /images/turtle-soup/hm-2.webp
+    alt: Group play with a host
+  - src: /images/turtle-soup/hm-3.webp
+    alt: Preset questions and three hint levels
+  - src: /images/turtle-soup/hm-4.webp
+    alt: Stories by genre
+  - src: /images/turtle-soup/hm-5.webp
+    alt: Revealed explanation of the mystery
+  zh:
+  - src: /images/turtle-soup/hm-1.webp
+    alt: 情境谜题题面
+  - src: /images/turtle-soup/hm-2.webp
+    alt: 聚会主持与猜谜玩法
+  - src: /images/turtle-soup/hm-3.webp
+    alt: 预设问题与三级提示
+  - src: /images/turtle-soup/hm-4.webp
+    alt: 按类型浏览故事
+  - src: /images/turtle-soup/hm-5.webp
+    alt: 揭晓谜底与故事真相
+en:
+  name: Turtle Soup Mysteries
+  tagline: Solve lateral thinking mysteries
+  description: Read a puzzling scene and look for inconsistencies in what happened, when and to whom. Investigate on your own or ask questions with friends. Reveal the hidden story when you’re ready to compare it with your theory.
+  badges:
+  - Solo puzzles
+  - Group play
+  - Clues
+  highlights:
+  - icon: grid
+    title: Pick a mystery
+    description: Choose a twist, mystery or comic puzzle at a difficulty that suits you.
+  - icon: target
+    title: Investigate solo
+    description: Use prepared questions to connect details that seem to contradict one another.
+  - icon: hand
+    title: Play with friends
+    description: Choose a mystery or an everyday story with a twist. Take turns asking questions to narrow down the answer.
+  - icon: check
+    title: Hints in stages
+    description: Reveal a clue at a time without giving away the entire solution.
+  faqs:
+  - q: How do I play a mystery without a host?
+    a: Read the setup, investigate using prepared questions and connect the clues before revealing the solution.
+  - q: Can I get a clue without seeing the ending?
+    a: Open one hint at a time and continue reasoning before you choose to reveal the full story.
+zh:
+  name: 海龟汤谜题
+  tagline: 从离奇情节推理真相，支持单人和多人解谜
+  description: 先读一段看似说不通的故事，从人物、时间和动作里找出矛盾。一个人玩时可以逐个调查疑点，和朋友玩时就轮流发问，等推理成形后再揭晓汤底，看看漏了哪条线索。
+  badges:
+  - 单人推理
+  - 多人问答
+  - 分级提示
+  highlights:
+  - icon: grid
+    title: 故事与难度
+    description: 在日常反转、悬疑和趣味脑洞中选题，按经验挑选难度。
+  - icon: target
+    title: 单人调查
+    description: 从预设问题入手，逐步确认看似矛盾的细节之间有什么联系。
+  - icon: hand
+    title: 多人推理
+    description: 从日常反转或悬疑故事开始，和朋友轮流发问，一点点缩小答案范围。
+  - icon: check
+    title: 分级提示
+    description: 卡住时先看一层提示，保留自己推理出完整结局的机会。
+  faqs:
+  - q: 没有朋友当主持人，一个人怎么玩？
+    a: 读完汤面后从预设调查问题里找线索，把人物、时间和事件串起来，最后再揭晓汤底。
+  - q: 想要一点提示但不想看到结局怎么办？
+    a: 按级别逐步打开提示，得到新线索后可以先继续推理，把完整答案留到最后。

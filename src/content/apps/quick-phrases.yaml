@@ -1,0 +1,93 @@
+category: efficiency
+applicationCategory: CommunicationApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/quick-phrases/icon.webp
+accent: '#348cec'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.quick_phrases
+    name:
+      zh: 话术模板
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.quick_phrases
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/quick-phrases/hm-1.webp
+    alt: Recently used replies
+  - src: /images/quick-phrases/hm-2.webp
+    alt: Favorite delivery message
+  - src: /images/quick-phrases/hm-3.webp
+    alt: Personal phrase list
+  - src: /images/quick-phrases/hm-4.webp
+    alt: Read-only delivery template
+  - src: /images/quick-phrases/hm-5.webp
+    alt: Editing a reply title and body
+  zh:
+  - src: /images/quick-phrases/hm-1.webp
+    alt: 最近使用的话术
+  - src: /images/quick-phrases/hm-2.webp
+    alt: 收藏的快递到站通知
+  - src: /images/quick-phrases/hm-3.webp
+    alt: 个人话术列表
+  - src: /images/quick-phrases/hm-4.webp
+    alt: 只读的快递通知模板
+  - src: /images/quick-phrases/hm-5.webp
+    alt: 编辑话术标题和正文
+en:
+  name: Quick Phrases
+  tagline: Save replies you use every day
+  description: Build an offline collection of messages you send repeatedly. Organize delivery notices, customer replies and call scripts by situation. Find a phrase, copy it and adapt the details for the person you’re talking to.
+  badges:
+  - Offline replies
+  - Pinned text
+  - Import
+  highlights:
+  - icon: grid
+    title: Browse situations
+    description: Browse categories for deliveries, customer service and polite replies.
+  - icon: target
+    title: Find a recent reply
+    description: Search for a phrase or open recently used replies to find a message you sent earlier.
+  - icon: check
+    title: Favorites and pins
+    description: Pin your most frequent messages near the top for quick copying.
+  - icon: layout
+    title: Import your own library
+    description: Edit personal templates and transfer a collection using TXT or CSV.
+  faqs:
+  - q: How do I find a pickup notice I send every day?
+    a: Pin it in Favorites, search for a few words or copy it again from recent replies.
+  - q: Can I import existing customer service replies in bulk?
+    a: Import personal phrases from TXT or CSV, then edit, categorize or reorder them.
+zh:
+  name: 话术模板
+  tagline: 离线整理高频回复，一键复制常用话术
+  description: 把经常重复发送的消息整理成随手可查的话术库。送件通知、客服回复和电话沟通可以分门别类保存，需要时搜一句、复制出来，再按对方的实际情况修改发送。
+  badges:
+  - 离线话术
+  - 收藏置顶
+  - 批量导入
+  highlights:
+  - icon: grid
+    title: 按场景分类
+    description: 从快递、外卖、客服和礼貌表达等分类找到相应话术。
+  - icon: target
+    title: 搜索与最近使用
+    description: 通过搜索或最近使用记录，找到上一次用过的回复。
+  - icon: check
+    title: 收藏与置顶
+    description: 把最常用的几句话固定在前面，忙碌时直接复制。
+  - icon: layout
+    title: 自建与迁移
+    description: 编辑自己的话术，使用 TXT 或 CSV 批量导入导出。
+  faqs:
+  - q: 每天都要发的取件通知如何最快找到？
+    a: 把常用通知加入收藏并置顶。也可以搜索其中几个字，或从最近使用里重新复制。
+  - q: 已经整理好的客服回复可以批量导入吗？
+    a: 可以通过 TXT 或 CSV 导入个人话术，再按分类整理、编辑或拖动排序。

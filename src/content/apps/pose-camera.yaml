@@ -1,0 +1,103 @@
+category: visual
+visible: true
+featured: true
+order: 1
+publishedAt: '2026-06-20'
+icon: /images/pose-camera/icon.webp
+accent: '#6685ca'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.posecamera
+    name:
+      en: 'Pose Camera: Posing Guide'
+      zh: Pose摆拍相机
+    url: https://play.google.com/store/apps/details?id=com.vector123.posecamera
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/refs/heads/master/posecamera-privacy-policy.md
+    privacyLang: en
+    version: 1.2.2
+  harmonyOS:
+    versionReleasedAt: '2026-12-08'
+    package: com.vector123.hm.posecamera
+    name:
+      zh: Pose摆拍相机
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.posecamera
+    privacy: https://vector123.com/legal/photo-poses-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.2.3
+screenshots:
+  en:
+  - src: /images/pose-camera/play-1.webp
+    alt: Pose outline over the camera preview
+  - src: /images/pose-camera/play-2.webp
+    alt: Library of pose ideas by group size
+  - src: /images/pose-camera/play-3.webp
+    alt: Step-by-step posing instructions
+  - src: /images/pose-camera/play-4.webp
+    alt: Photography guide to the exposure triangle
+  - src: /images/pose-camera/play-5.webp
+    alt: Saved poses and a shooting plan
+  zh:
+  - src: /images/pose-camera/hm-1.webp
+    alt: 实时取景画面叠加姿势轮廓
+  - src: /images/pose-camera/hm-2.webp
+    alt: 自拍、双人及多人姿势库
+  - src: /images/pose-camera/hm-3.webp
+    alt: 分步摆姿说明与动作提示
+  - src: /images/pose-camera/hm-4.webp
+    alt: 曝光等摄影技巧文章
+  - src: /images/pose-camera/hm-5.webp
+    alt: 收藏姿势与拍摄计划列表
+en:
+  name: Pose Camera
+  tagline: Follow pose outlines while taking photos
+  description: Find a pose for a selfie, travel portrait, couple or group shot, then bring its outline into the camera view. Follow the cues for where to stand, how to angle your shoulders and what to do with your hands. Set a timer when you’re ready to step into the frame.
+  badges:
+  - Pose guides
+  - Self-timer
+  - Grid lines
+  highlights:
+  - icon: grid
+    title: Find a pose by scene
+    description: Browse solo, couple and group templates or search by pose name and tags such as natural or travel.
+  - icon: hand
+    title: Line up with the outline
+    description: Resize the guide and adjust its opacity so you can see both the reference and your own posture.
+  - icon: clock
+    title: Compose a self-portrait
+    description: Use grid lines to frame the shot, mirror the view to check direction and set a countdown to get into position.
+  - icon: image
+    title: Tips for the shot
+    description: Search tips on composition, lighting, exposure and focus, then save useful notes for your next shoot.
+  faqs:
+  - q: How can I see myself more clearly behind the pose guide?
+    a: Lower the outline opacity and resize the guide to match your framing. Check your shoulders and hands against it.
+  - q: How can I get into position for a solo travel photo?
+    a: Pick a solo or travel pose, use the grid to choose a spot and start the countdown. Mirror the preview if that makes the pose easier to follow.
+zh:
+  name: Pose摆拍相机
+  tagline: 对照轮廓调整拍照姿势，参考自拍、情侣和合照动作
+  description: 站到镜头前，不知道手放哪里、身体往哪边转？先从自拍、旅行人像、情侣照和多人合影中挑一个姿势，再把半透明轮廓叠到取景画面上。对照动作提示调整站位、手势和角度，准备好后用倒计时拍下这一张。
+  badges:
+  - 姿势轮廓
+  - 倒计时自拍
+  - 构图辅助
+  highlights:
+  - icon: grid
+    title: 按场景和风格找姿势
+    description: 按拍摄人数浏览模板，或搜索“自然”“旅行”等标签，找到适合现场的动作。
+  - icon: hand
+    title: 半透明轮廓对照
+    description: 调整轮廓大小和透明度，让参考动作与画面中的人物重叠，方便逐处调整姿态。
+  - icon: clock
+    title: 自拍辅助工具
+    description: 借助网格线安排人物位置，切换镜像确认动作方向，再用倒计时留出就位时间。
+  - icon: image
+    title: 随身摄影技巧
+    description: 查找构图、用光、曝光与对焦技巧，把常看的内容收藏起来，外拍时离线翻阅。
+  faqs:
+  - q: 参考轮廓挡住了人物，怎样调整？
+    a: 把轮廓调淡，再缩放到与取景画面中的人物接近。对照肩膀和手的位置逐步调整动作。
+  - q: 一个人旅行，怎样给自己留出摆姿势的时间？
+    a: 先选单人或旅行模板，用网格线确定站位，再开启倒计时。方向不顺手时可以切换镜像。

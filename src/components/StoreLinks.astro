@@ -1,0 +1,26 @@
+---
+import { stores, type Product, type Locale } from '../lib/catalog';
+import { downloadLink } from '../lib/download';
+import Platform from './Platform.astro';
+interface Props {product: Product; lang: Locale; compact?: boolean}
+const {product, lang, compact} = Astro.props;
+const sources = stores(product);
+const price = product.data.platforms.googlePlay?.usPrice;
+const usLabel = price === undefined ? undefined : (lang==='zh'?'美区 · ':'US · ')+
+  (price === 0 ? (lang==='zh'?'免费下载':'Free download') : '$'+price.toFixed(2));
+---
+{(compact ? sources.slice(0, 1) : sources).map(s=>
+  <a {...downloadLink(s, product.id, lang, compact ? 'sticky' : 'detail', Astro.site!.hostname)}
+    target="_blank" rel="noopener noreferrer" class:list={[
+    'inline-flex justify-center items-center whitespace-nowrap transition-all',
+    compact ? 'gap-1.5 h-9 px-3.5 rounded-full text-xs font-semibold active:scale-95' : 'rounded-xl active:scale-[0.98] border sm:justify-start gap-3 h-[54px] px-5 sm:min-w-[204px] shadow-sm',
+    s.key==='googlePlay' ? compact ? 'bg-[#111111] dark:bg-white text-white dark:text-[#111111] shadow-sm' : 'bg-[#111113] hover:bg-[#222225] dark:bg-[#1C1C22] text-white border-transparent dark:border-white/20' : 'border bg-white hover:bg-surface dark:bg-darkcard text-ink dark:text-white border-black/15 dark:border-white/15'
+  ]}>
+    <Platform store={s.key} large={!compact} />
+    {compact ? s.label :
+      <span class="flex flex-col text-left leading-none">
+        <span class="text-[10px] uppercase tracking-wider opacity-75 font-medium">{s.key==='googlePlay' ? usLabel ?? (lang==='zh'?'下载自':'Get it on') : lang==='zh'?'下载自':'Available on'}</span>
+        <span class="text-[15px] font-semibold mt-1 tracking-tight">{s.label}</span>
+      </span>}
+  </a>
+)}

@@ -1,0 +1,95 @@
+category: visual
+applicationCategory: DesktopEnhancementApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2023-03-06'
+icon: /images/square-photo-widget/icon.webp
+accent: '#6d7cfd'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.photowidget.squarephotowidget
+    name:
+      en: Square Photo Widget
+      zh: 照片小组件 - 方形相框照片小部件 & 桌面照片墙小组件
+    url: https://play.google.com/store/apps/details?id=com.vector123.photowidget.squarephotowidget
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/square-photo-widget.md
+    privacyLang: en
+    version: 1.0.16
+screenshots:
+  en:
+  - src: /images/square-photo-widget/play-1.webp
+    alt: Headscarf portrait on the home screen
+  - src: /images/square-photo-widget/play-2.webp
+    alt: Editing the portrait frame
+  - src: /images/square-photo-widget/play-3.webp
+    alt: Square sun hat photo widget
+  - src: /images/square-photo-widget/play-4.webp
+    alt: Round portrait widget with a gradient ring
+  - src: /images/square-photo-widget/play-5.webp
+    alt: Adjusting the circular border
+  zh:
+  - src: /images/square-photo-widget/play-1.webp
+    alt: 桌面上的头巾人像组件
+  - src: /images/square-photo-widget/play-2.webp
+    alt: 编辑人像相框
+  - src: /images/square-photo-widget/play-3.webp
+    alt: 方形草帽人像组件
+  - src: /images/square-photo-widget/play-4.webp
+    alt: 渐变圆框头像组件
+  - src: /images/square-photo-widget/play-5.webp
+    alt: 调整圆形边框
+en:
+  name: Square Photo Widget
+  tagline: Put favorite photos on your home screen
+  description: Keep a family photo, pet portrait or favorite view on your home screen. Choose a widget shape to complement the composition and fit the picture among your usual icons so you see it each time you return home.
+  badges:
+  - Home photos
+  - Shapes
+  - Frames
+  highlights:
+  - icon: image
+    title: A favorite photo
+    description: Pick a photo you’d like to revisit as the content of a widget.
+  - icon: layout
+    title: A choice of shapes
+    description: Try different shapes to fit an individual portrait or a group shot into your layout.
+  - icon: target
+    title: Frame the subject
+    description: Try a close frame for a portrait or keep people at the edges visible in a group shot.
+  - icon: grid
+    title: Arrange the screen
+    description: Match nearby icon shapes or use a contrasting silhouette to draw the eye.
+  faqs:
+  - q: Can the widget show a different photo from my wallpaper?
+    a: Yes. Choose a picture for the widget while keeping your current wallpaper.
+  - q: What if the frame cuts off people at the sides?
+    a: Try a shape with more room near the side edges and check the outer faces in the group.
+zh:
+  name: 照片小组件
+  tagline: 选择相框形状，在桌面展示喜欢的照片
+  description: 把喜欢的合影、宠物照或旅行风景放到手机桌面。挑选适合照片构图的小组件形状，让照片和常用图标排在一起，每次回到主屏幕都能看见那段回忆。
+  badges:
+  - 桌面照片
+  - 多种形状
+  - 相框展示
+  highlights:
+  - icon: image
+    title: 相册照片上桌面
+    description: 从自己的照片中挑一张值得常看的画面，作为桌面组件的内容。
+  - icon: layout
+    title: 多种相框形状
+    description: 为单人照或合影挑选不同形状的相框，配合桌面布局。
+  - icon: target
+    title: 突出主体
+    description: 近景人像可以突出面部，合影则留意画面两侧的人物是否完整。
+  - icon: grid
+    title: 桌面搭配
+    description: 让相框轮廓呼应身边的图标，或选不同形状让照片更醒目。
+  faqs:
+  - q: 桌面上的照片可以和手机壁纸不同吗？
+    a: 可以，小组件单独选择一张照片放在桌面，保留原来的壁纸。
+  - q: 合影放进有造型的相框后，两边的人被遮住怎么办？
+    a: 换一个能容纳更多左右边缘的相框形状，先检查两侧人物是否完整。

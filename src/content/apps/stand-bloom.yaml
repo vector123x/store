@@ -1,0 +1,93 @@
+category: life
+applicationCategory: HealthApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2026-10-17'
+icon: /images/stand-bloom/icon.webp
+accent: '#93cba3'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-10-17'
+    package: com.vector123.hm.standbloom
+    name:
+      zh: 久坐提醒
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.standbloom
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.0
+screenshots:
+  en:
+  - src: /images/stand-bloom/hm-1.webp
+    alt: Scheduled reminders to stand up
+  - src: /images/stand-bloom/hm-2.webp
+    alt: Starting an activity break
+  - src: /images/stand-bloom/hm-3.webp
+    alt: Plant companion selection
+  - src: /images/stand-bloom/hm-4.webp
+    alt: Reminder interval and break length
+  - src: /images/stand-bloom/hm-5.webp
+    alt: Today’s break count and duration
+  zh:
+  - src: /images/stand-bloom/hm-1.webp
+    alt: 定时起身提醒
+  - src: /images/stand-bloom/hm-2.webp
+    alt: 开始活动休息
+  - src: /images/stand-bloom/hm-3.webp
+    alt: 挑选陪伴植物
+  - src: /images/stand-bloom/hm-4.webp
+    alt: 提醒间隔和休息时长设置
+  - src: /images/stand-bloom/hm-5.webp
+    alt: 今日休息次数与累计时长
+en:
+  name: StandBloom
+  tagline: Set reminders to move around
+  description: Set a reminder interval for time at your desk and let a little plant show how long you’ve been sitting. Its leaves droop as the session gets longer and perk up again when you take a movement break.
+  badges:
+  - Break alerts
+  - Desk plant
+  - Activity log
+  highlights:
+  - icon: clock
+    title: Set the interval
+    description: Time a reminder to fit the length of a lesson or work session.
+  - icon: sparkles
+    title: A changing plant
+    description: Glance at the leaves for a visual sense of elapsed sitting time.
+  - icon: hand
+    title: A cue to move
+    description: Use the alert as a cue for a short walk between tasks.
+  - icon: chart
+    title: Review your day
+    description: Look through sitting and activity records to spot long stretches at your desk.
+  faqs:
+  - q: Why is the little desk plant drooping?
+    a: The leaves reflect how long you’ve been sitting. They gradually perk up after a movement break.
+  - q: Can I fit reminders around my class schedule?
+    a: Set an interval that suits the lesson length and review the day’s sitting and activity records afterward.
+zh:
+  name: 久坐提醒
+  tagline: 设置久坐提醒，在学习或工作间隙起身活动
+  description: 工作或读书时容易一坐就是很久？设好提醒间隔，让一株桌面植物陪你留意时间。随着久坐时间变长，植物会慢慢打蔫，等你起身活动后，它又会逐渐恢复。
+  badges:
+  - 久坐提醒
+  - 桌面植物
+  - 活动记录
+  highlights:
+  - icon: clock
+    title: 自定提醒间隔
+    description: 根据一次学习或工作的长度安排提醒时间，给走动留出空档。
+  - icon: sparkles
+    title: 植物状态
+    description: 看叶片的状态就能感知已经坐了多久，不必反复查看数字。
+  - icon: hand
+    title: 起身活动
+    description: 收到提醒后站一会儿或走几步，把活动穿插在两段工作之间。
+  - icon: chart
+    title: 每日记录
+    description: 回看当天久坐与活动记录，找出容易连续坐很久的时间段。
+  faqs:
+  - q: 桌面植物为什么慢慢打蔫了？
+    a: 叶片状态反映持续久坐的时间，起身活动后植物会逐渐恢复。
+  - q: 提醒时间和我的课程安排冲突，能调吗？
+    a: 可以按一节课或一段工作的长度重新设置久坐提醒间隔，再从当天记录回顾安排。

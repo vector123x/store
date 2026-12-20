@@ -1,0 +1,95 @@
+category: visual
+applicationCategory: DesignApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2021-12-03'
+icon: /images/colorful-palette/icon.webp
+accent: '#1c8ceb'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.colorpalette
+    name:
+      en: Colorful Palette
+      zh: 五彩色板 - 调色板添加到照片 & 调色板生成器、色卡拼贴画
+    url: https://play.google.com/store/apps/details?id=com.vector123.colorpalette
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/colorful-palette-privacy-policy.md
+    privacyLang: en
+    version: 2.4.15
+screenshots:
+  en:
+  - src: /images/colorful-palette/play-1.webp
+    alt: Portrait above a strip of color swatches
+  - src: /images/colorful-palette/play-2.webp
+    alt: Portrait with vertical color bars
+  - src: /images/colorful-palette/play-3.webp
+    alt: Translucent squares over a portrait
+  - src: /images/colorful-palette/play-4.webp
+    alt: Horizontal swatches beside a headscarf
+  - src: /images/colorful-palette/play-5.webp
+    alt: Doorway photo with a hex color key
+  zh:
+  - src: /images/colorful-palette/play-1.webp
+    alt: 人像下方排列的横向色块
+  - src: /images/colorful-palette/play-2.webp
+    alt: 人像与竖向彩条组合
+  - src: /images/colorful-palette/play-3.webp
+    alt: 人像上叠加的半透明方形色块
+  - src: /images/colorful-palette/play-4.webp
+    alt: 头巾人像旁的水平色条
+  - src: /images/colorful-palette/play-5.webp
+    alt: 门廊照片右侧的色值列表
+en:
+  name: Colorful Palette
+  tagline: Extract a color palette from a photo
+  description: Extract prominent colors from a photo and arrange the swatches with the original image. Capture the mood of a trip or share a visual reference with someone planning the colors for your next shoot.
+  badges:
+  - Photo colors
+  - Swatches
+  - Collages
+  highlights:
+  - icon: image
+    title: Start with a photo
+    description: Choose a landscape or still life as the source for your palette.
+  - icon: palette
+    title: Find prominent tones
+    description: See the main tones of a busy image grouped into a row of swatches.
+  - icon: layout
+    title: Place the swatches
+    description: Pick a layout that places the extracted colors below or beside the original image.
+  - icon: hand
+    title: Share the reference
+    description: Send the image and swatches together so the source of each color stays visible.
+  faqs:
+  - q: Where do the swatch colors come from?
+    a: They come from prominent tones in the selected image. A new photo gives you a palette based on that shot.
+  - q: Can I share the photo and its palette together?
+    a: Yes. Place the swatches below or beside the photo and share the combined image.
+zh:
+  name: 五彩色板
+  tagline: 提取照片主色，将色卡与原图拼成一张图片
+  description: 从一张喜欢的照片里提取主色，把色卡和原图排成一张可以分享的图片。用旅行照记录一座城市的色调，或把几张参考图做成色板，方便和同伴讨论下一次拍摄的配色。
+  badges:
+  - 照片取色
+  - 色卡排版
+  - 拼图分享
+  highlights:
+  - icon: image
+    title: 从照片取色
+    description: 选择一张风景或静物照，用真实画面作为调色板的来源。
+  - icon: palette
+    title: 提取主色
+    description: 把散布在画面各处的主要颜色集中到一排色块里。
+  - icon: layout
+    title: 色卡排版
+    description: 选择色卡排版，将提取出的颜色放在原图下方或旁边。
+  - icon: hand
+    title: 分享配色参考
+    description: 把照片和对应色卡一起发出去，让对方看懂每种颜色来自哪里。
+  faqs:
+  - q: 色卡里的颜色从哪里来？
+    a: 应用从选中的照片里提取突出的颜色，换一张照片就会得到与新画面对应的色板。
+  - q: 能把原图和颜色样本一起发出去吗？
+    a: 可以。挑选色卡布局，把色块排到照片下方或旁边，再分享合成图。

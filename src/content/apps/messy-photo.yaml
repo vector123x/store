@@ -1,0 +1,90 @@
+category: visual
+visible: true
+featured: false
+order: 0
+publishedAt: '2022-12-16'
+icon: /images/messy-photo/icon.webp
+accent: '#cc5d83'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.messyphoto
+    name:
+      en: Messy Photo
+      zh: 凌乱照片
+    url: https://play.google.com/store/apps/details?id=com.vector123.messyphoto
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/messy-photo-privacy-policy.md
+    privacyLang: en
+    version: 1.1.1
+screenshots:
+  en:
+  - src: /images/messy-photo/play-1.webp
+    alt: White lines over a hillside town
+  - src: /images/messy-photo/play-2.webp
+    alt: Dark lines crossing pink blossoms
+  - src: /images/messy-photo/play-3.webp
+    alt: Geometric lines on red architecture
+  - src: /images/messy-photo/play-4.webp
+    alt: Green strokes over a dog in the grass
+  zh:
+  - src: /images/messy-photo/play-1.webp
+    alt: 白色线条切分山城照片
+  - src: /images/messy-photo/play-2.webp
+    alt: 粉色花枝上的深色线条
+  - src: /images/messy-photo/play-3.webp
+    alt: 红色建筑上的几何线条
+  - src: /images/messy-photo/play-4.webp
+    alt: 草地小狗照片上的绿色笔画
+en:
+  name: Messy Photo
+  tagline: Turn a photo into a line drawing experiment
+  description: Treat a photo as a canvas for overlapping lines. Begin with a simple still life, then try a busy street scene. See how random strokes break up familiar shapes and turn ordinary textures into an abstract composition.
+  badges:
+  - Line art
+  - Photo layers
+  - Abstract effects
+  highlights:
+  - icon: image
+    title: Start with an image
+    description: Use the existing colors of a familiar picture as the background.
+  - icon: sparkles
+    title: Random strokes
+    description: Let crossing lines divide the frame into unexpected shapes.
+  - icon: grid
+    title: Layer the lines
+    description: Experiment with dense lines on a simple image to see how the original shapes break apart.
+  - icon: target
+    title: Compare compositions
+    description: Compare the effect on open sky with the same treatment on a detailed street.
+  faqs:
+  - q: Which photo makes the line effect easiest to see?
+    a: Try an open sky or plain backdrop so the crossing strokes stand out.
+  - q: How can I make a familiar outline look abstract?
+    a: Layer more intersecting strokes over the image to break the outline into smaller shapes.
+zh:
+  name: 凌乱照片
+  tagline: 在原图上叠加线条，制作抽象照片效果
+  description: 把原本整齐的照片当成一张画布，让随机线条穿过色块和轮廓。可以从留白多的静物开始，再换一张纹理密集的街景，看看线条怎样改变画面里的节奏。
+  badges:
+  - 随机线条
+  - 照片叠画
+  - 抽象效果
+  highlights:
+  - icon: image
+    title: 照片作底
+    description: 用一张熟悉的照片做底图，保留原来的色彩作为线条的背景。
+  - icon: sparkles
+    title: 随机线条
+    description: 让线条沿意想不到的路径交叉，形成不规则的小块。
+  - icon: grid
+    title: 密集叠加
+    description: 在简洁的画面上叠加密集线条，观察原有轮廓被打散的效果。
+  - icon: target
+    title: 试验不同构图
+    description: 试着分别处理天空和街景，对照线条落在空白与细节处的差异。
+  faqs:
+  - q: 想第一次就看清线条变化，适合选什么照片？
+    a: 可以先选有大片天空或纯色背景的照片，交叉的线条在留白处更明显。
+  - q: 怎样让熟悉的轮廓变得更抽象？
+    a: 在原图上叠加更多交错线条，观察主体边缘被逐渐分割成小块的效果。

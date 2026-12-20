@@ -1,0 +1,93 @@
+category: visual
+applicationCategory: EntertainmentApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2026-12-15'
+icon: /images/kaleidoscope/icon.webp
+accent: '#6f7da1'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-15'
+    package: com.vector123.hm.kaleidorelax
+    name:
+      zh: 万花筒解压
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.kaleidorelax
+    privacy: https://vector123.com/legal/colliding-scopes-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.0
+screenshots:
+  en:
+  - src: /images/kaleidoscope/hm-1.webp
+    alt: Five optical reflection modes
+  - src: /images/kaleidoscope/hm-2.webp
+    alt: Symmetric drawing with luminous brushes
+  - src: /images/kaleidoscope/hm-3.webp
+    alt: Lock screen preview and 4K still export
+  - src: /images/kaleidoscope/hm-4.webp
+    alt: Full-screen breathing guide
+  - src: /images/kaleidoscope/hm-5.webp
+    alt: Camera reflections and color sampling
+  zh:
+  - src: /images/kaleidoscope/hm-1.webp
+    alt: 五种光学折射模式
+  - src: /images/kaleidoscope/hm-2.webp
+    alt: 发光笔刷对称绘画
+  - src: /images/kaleidoscope/hm-3.webp
+    alt: 锁屏预览和 4K 静图导出
+  - src: /images/kaleidoscope/hm-4.webp
+    alt: 全屏光影呼吸引导
+  - src: /images/kaleidoscope/hm-5.webp
+    alt: 镜头实景折射与采色
+en:
+  name: Kaleidoscope
+  tagline: Draw glowing symmetrical patterns
+  description: Move a fingertip to rearrange a field of reflected color. Explore shifting patterns, draw with symmetry or pause on a frame you like. Export a still as a 4K wallpaper or keep the motion in a seamless video loop.
+  badges:
+  - Offline art
+  - Symmetry
+  - 4K stills, no watermark
+  highlights:
+  - icon: grid
+    title: Five optical patterns
+    description: Compare prism, origami, tunnel, honeycomb and spherical reflections.
+  - icon: hand
+    title: Frame a pattern
+    description: Drag the center point, pinch to zoom or double-tap to pause a rotating pattern.
+  - icon: sparkles
+    title: Draw with light
+    description: Repeat a stroke across axes to build a luminous motif from a few curves.
+  - icon: image
+    title: Stills and loops
+    description: Save a frozen pattern in 4K or export its rotation as a seamless loop.
+  faqs:
+  - q: Can I draw and save a wallpaper without internet access?
+    a: Yes. Drawing, rendering and image export run locally without a login. Camera access is needed only for the live camera.
+  - q: Does 4K apply to videos, and are stills watermarked?
+    a: 4K refers to still images. Save a landscape 3840 × 2160 or portrait 2160 × 3840 JPG or PNG without a watermark. Looping video is a separate export option.
+zh:
+  name: 万花筒解压
+  tagline: 绘制发光对称图案，导出 4K 壁纸或循环视频
+  description: 让色彩在屏幕里反射、旋转，指尖轻轻移动，画面就会重新组合。可以拿它做对称绘画，也可以停在喜欢的一帧导出 4K 壁纸，或把连续变化的图案保存成循环短片。
+  badges:
+  - 离线创作
+  - 对称绘画
+  - 4K 静图无水印
+  highlights:
+  - icon: grid
+    title: 五种折射模式
+    description: 在棱镜、折纸、隧道、蜂巢和球镜之间切换，比较同一组颜色的排列。
+  - icon: hand
+    title: 取景与暂停
+    description: 拖动取样中心，双指缩放，双击就能暂停旋转中的图案。
+  - icon: sparkles
+    title: 对称发光画
+    description: 让笔画沿对称轴重复，几条弧线就能组成完整的发光纹样。
+  - icon: image
+    title: 静图和循环视频
+    description: 把定格的图案保存成 4K 图片，或将旋转过程导出为无缝循环视频。
+  faqs:
+  - q: 没有网络也能画图和保存壁纸吗？
+    a: 可以。绘制、渲染和静图导出都在设备上完成，无需登录。使用实时镜头时才需要相机权限。
+  - q: 4K 指的是静图还是视频，导出会加水印吗？
+    a: 4K 指静图。横屏可选 3840 × 2160，竖屏可选 2160 × 3840，保存为 JPG 或 PNG 时不加水印。循环视频是单独的导出选项。

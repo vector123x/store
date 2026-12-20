@@ -1,0 +1,90 @@
+category: visual
+visible: true
+featured: false
+order: 0
+publishedAt: '2022-12-27'
+icon: /images/photo-markup/icon.webp
+accent: '#1f6cb8'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.markup.drawonphoto.mosaicphoto.cropphoto
+    name:
+      en: Photo Markup Tool
+      zh: 照片标注工具 - 在照片上绘制、标注、添加文字 & 截图标记
+    url: https://play.google.com/store/apps/details?id=com.vector123.markup.drawonphoto.mosaicphoto.cropphoto
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/photo-markup-tool-privacy-policy.md
+    privacyLang: en
+    version: 1.0.4
+screenshots:
+  en:
+  - src: /images/photo-markup/play-1.webp
+    alt: Red arrows pointing at a squirrel
+  - src: /images/photo-markup/play-2.webp
+    alt: Hand-drawn circles around a bouquet and cup
+  - src: /images/photo-markup/play-3.webp
+    alt: Text label over pink blossoms
+  - src: /images/photo-markup/play-4.webp
+    alt: Pixelated cup in a photo
+  zh:
+  - src: /images/photo-markup/play-1.webp
+    alt: 红色箭头指向松鼠
+  - src: /images/photo-markup/play-2.webp
+    alt: 手绘圆圈标记花束与杯子
+  - src: /images/photo-markup/play-3.webp
+    alt: 花枝照片上的英文文字标注
+  - src: /images/photo-markup/play-4.webp
+    alt: 杯子局部的马赛克效果
+en:
+  name: Photo Markup Tool
+  tagline: Mark up a photo or screenshot
+  description: Explain a screenshot directly on the image. Circle an area, draw an arrow to the right control and add a few words about the next step. Cover distracting details with mosaic before sharing your instructions.
+  badges:
+  - Arrows
+  - Drawing
+  - Mosaic
+  highlights:
+  - icon: target
+    title: Show the next step
+    description: Point out the next button in a screenshot with an arrow and a short instruction.
+  - icon: hand
+    title: Draw freehand
+    description: Trace an irregular area or circle a small detail by hand.
+  - icon: layout
+    title: Add a caption
+    description: Place short instructions next to the part of the image they explain.
+  - icon: grid
+    title: Mosaic selected areas
+    description: Apply mosaic to a selected area while keeping the surrounding image intact.
+  faqs:
+  - q: How do I show someone where to tap next?
+    a: Draw an arrow toward the control and add a brief instruction beside it. Circle a larger area freehand.
+  - q: Can I mask just one line in a screenshot?
+    a: Apply mosaic to the chosen area so nearby instructions stay visible. Check the result before sending.
+zh:
+  name: 照片标注工具
+  tagline: 绘制指引并添加文字，用马赛克遮挡细节
+  description: 发一张操作截图时，可以直接在图上圈出位置、画箭头，再写下要做的下一步。照片里有不想展示的部分，也可以局部加上马赛克，让收图的人把注意力放在重点上。
+  badges:
+  - 箭头标注
+  - 手绘涂鸦
+  - 局部马赛克
+  highlights:
+  - icon: target
+    title: 箭头指引
+    description: 在截图上用箭头指向按钮，再写一句操作说明。
+  - icon: hand
+    title: 手绘圈画
+    description: 沿着不规则区域画线，圈出需要留意的细节。
+  - icon: layout
+    title: 文字说明
+    description: 在标记附近写上操作步骤，让说明和图里的位置对应起来。
+  - icon: grid
+    title: 局部马赛克
+    description: 给画面中的局部区域打码，让周围内容保持原样。
+  faqs:
+  - q: 怎样在截图上说明下一步点哪里？
+    a: 画一支箭头指向控件，再在附近加一行文字说明。需要强调范围时可以用手绘圈出。
+  - q: 只想打码截图里的某一行，可以吗？
+    a: 可以在指定区域涂上马赛克，周围步骤和说明仍然保留。发出前请检查遮挡效果。

@@ -1,0 +1,93 @@
+category: visual
+applicationCategory: DesktopEnhancementApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/pure-wallpaper/icon.webp
+accent: '#80a893'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-07'
+    package: com.vector123.wallpaper.hm
+    name:
+      zh: 纯纯壁纸
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.wallpaper.hm
+    privacy: https://vector123.com/legal/wall-genie-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/pure-wallpaper/hm-1.webp
+    alt: Muted emoji wallpaper
+  - src: /images/pure-wallpaper/hm-2.webp
+    alt: Flowing gradient wallpaper
+  - src: /images/pure-wallpaper/hm-3.webp
+    alt: Black and gold two-tone design
+  - src: /images/pure-wallpaper/hm-4.webp
+    alt: Minimal geometric stripes
+  - src: /images/pure-wallpaper/hm-5.webp
+    alt: Textured wallpaper preview
+  zh:
+  - src: /images/pure-wallpaper/hm-1.webp
+    alt: 莫兰迪色表情壁纸
+  - src: /images/pure-wallpaper/hm-2.webp
+    alt: 流光渐变壁纸
+  - src: /images/pure-wallpaper/hm-3.webp
+    alt: 黑金双色壁纸
+  - src: /images/pure-wallpaper/hm-4.webp
+    alt: 极简几何条纹
+  - src: /images/pure-wallpaper/hm-5.webp
+    alt: 细腻纹理壁纸预览
+en:
+  name: Pure Wallpaper
+  tagline: Design a wallpaper from a single color
+  description: Start with a favorite color and build a wallpaper around it. Keep a plain backdrop for a busy home screen or add a directional gradient, texture or scattered emoji for a more playful result.
+  badges:
+  - Gradients
+  - Textures
+  - Emoji patterns
+  highlights:
+  - icon: palette
+    title: Solid backgrounds
+    description: Choose one color as a quiet backdrop for icons and widgets.
+  - icon: layout
+    title: Directional gradients
+    description: Pick two complementary colors and adjust the gradient direction to suit your home screen.
+  - icon: grid
+    title: Subtle textures
+    description: Break up a broad area of color with a fine pattern.
+  - icon: sparkles
+    title: Emoji patterns
+    description: Scatter emoji across the background to turn a plain color into a pattern.
+  faqs:
+  - q: How do I make a plain wallpaper without a pattern?
+    a: Choose a solid background and leave off the decorations. Use two colors for a gradient if you want a transition.
+  - q: Do I have to pick new colors to change the gradient direction?
+    a: Keep the two colors and adjust the direction to preview how they spread across the screen.
+zh:
+  name: 纯纯壁纸
+  tagline: 选择纯色与纹理，用表情符号装点壁纸
+  description: 从一种喜欢的颜色开始，给手机做一张简洁的背景。想让图标更醒目时可以保留纯色，想多一点层次时就叠上渐变、纹理或散落的表情，用同一套色调试出不同风格。
+  badges:
+  - 渐变壁纸
+  - 纹理背景
+  - 表情图案
+  highlights:
+  - icon: palette
+    title: 纯色底图
+    description: 选一种底色，让桌面图标和组件有干净的背景。
+  - icon: layout
+    title: 渐变方向
+    description: 选择一对互补色，调整渐变方向，预览不同背景效果。
+  - icon: grid
+    title: 纹理层次
+    description: 给大面积颜色加上细微纹理，保留简洁的画面结构。
+  - icon: sparkles
+    title: 表情点缀
+    description: 用散落的表情把一张纯色底图变成有趣的图案壁纸。
+  faqs:
+  - q: 只想做一张没有图案的底图，怎么选？
+    a: 直接选纯色作为背景，保留单一底色即可。希望有明暗变化时再选两种颜色做渐变。
+  - q: 颜色合适但渐变方向不对，需要重新配色吗？
+    a: 保留两种颜色，单独调整渐变方向，预览色彩在屏幕上的分布。

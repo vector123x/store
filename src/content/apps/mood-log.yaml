@@ -1,0 +1,93 @@
+category: life
+applicationCategory: HealthApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/mood-log/icon.webp
+accent: '#64a7f7'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.moodscale
+    name:
+      zh: 心情记录
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.moodscale
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/mood-log/hm-1.webp
+    alt: Today’s mood summary
+  - src: /images/mood-log/hm-2.webp
+    alt: Mood, stress and tag inputs
+  - src: /images/mood-log/hm-3.webp
+    alt: Average mood over different periods
+  - src: /images/mood-log/hm-4.webp
+    alt: History with stress levels and tags
+  - src: /images/mood-log/hm-5.webp
+    alt: Mood fluctuations and stress statistics
+  zh:
+  - src: /images/mood-log/hm-1.webp
+    alt: 今日心情概览
+  - src: /images/mood-log/hm-2.webp
+    alt: 记录心情、压力与标签
+  - src: /images/mood-log/hm-3.webp
+    alt: 不同时间段的平均心情
+  - src: /images/mood-log/hm-4.webp
+    alt: 含压力和标签的历史记录
+  - src: /images/mood-log/hm-5.webp
+    alt: 情绪波动与压力统计
+en:
+  name: Mood Log
+  tagline: Keep a daily mood and stress diary
+  description: Give your mood a score, note your stress level and add a few words about the day if you like. The journal stays on your device. Review the week’s charts and use tags to revisit the moments behind them.
+  badges:
+  - Offline diary
+  - Stress log
+  - Reports
+  highlights:
+  - icon: chart
+    title: Mood and stress
+    description: Rate mood from one to five and log stress separately.
+  - icon: layout
+    title: Context for each day
+    description: Add your own tags for recurring situations and write down the details.
+  - icon: clock
+    title: Weekly review
+    description: Filter entries by tag and use the weekly report to review changes in mood and stress.
+  - icon: shield
+    title: Local journal and CSV
+    description: Keep entries offline without an account and export a CSV for your own review.
+  faqs:
+  - q: Can I record a good mood and high stress together?
+    a: Yes. Rate mood from one to five, record stress separately and add tags for the day’s context.
+  - q: How can I revisit just my work-related entries?
+    a: Tag work entries as you write them and filter by that tag later. You can also export a CSV.
+zh:
+  name: 心情记录
+  tagline: 离线记录心情和压力，为每天添加标签与备注
+  description: 给今天的心情打个分，记下压力大小，愿意多写时再补几句发生的事。日记离线保存在手机里，过一周可以按标签翻回当时的记录，对照心情曲线看看这几天的变化。
+  badges:
+  - 离线日记
+  - 压力记录
+  - 周报图表
+  highlights:
+  - icon: chart
+    title: 心情与压力分开记
+    description: 用 1 到 5 分记录心情，另外留下压力强度，保留两种感受的差别。
+  - icon: layout
+    title: 标签与备注
+    description: 用自定义标签标注场景，把想记住的细节写进备注。
+  - icon: clock
+    title: 每周回顾
+    description: 按标签筛选日记，通过周报查看心情起伏和压力分布。
+  - icon: shield
+    title: 本地记录与导出
+    description: 不登录也能离线记录，需要进一步整理时可以导出 CSV。
+  faqs:
+  - q: 心情不错但压力大，能分开记录吗？
+    a: 可以。心情按 1 到 5 分登记，压力强度单独填写，还可以加标签说明当天发生的事。
+  - q: 怎样只回看和工作有关的日记？
+    a: 记录时添加工作标签，回顾时按标签筛选。需要自行整理时还可以导出 CSV。

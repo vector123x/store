@@ -1,0 +1,93 @@
+category: life
+applicationCategory: ReferenceApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/three-kingdoms/icon.webp
+accent: '#a59875'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.threekingscharacters
+    name:
+      zh: 三国人物圈
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.threekingscharacters
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.1
+screenshots:
+  en:
+  - src: /images/three-kingdoms/hm-1.webp
+    alt: List of Three Kingdoms figures
+  - src: /images/three-kingdoms/hm-2.webp
+    alt: Profile of Sima Zhao
+  - src: /images/three-kingdoms/hm-3.webp
+    alt: Interactive family relationship graph
+  - src: /images/three-kingdoms/hm-4.webp
+    alt: Liu Bei and Lady Gan relationship details
+  - src: /images/three-kingdoms/hm-5.webp
+    alt: Saved character profiles
+  zh:
+  - src: /images/three-kingdoms/hm-1.webp
+    alt: 三国人物列表
+  - src: /images/three-kingdoms/hm-2.webp
+    alt: 司马昭人物资料
+  - src: /images/three-kingdoms/hm-3.webp
+    alt: 可缩放的人物关系图
+  - src: /images/three-kingdoms/hm-4.webp
+    alt: 刘备与甘夫人的关系详情
+  - src: /images/three-kingdoms/hm-5.webp
+    alt: 收藏的人物资料
+en:
+  name: Three Kingdoms Guide
+  tagline: Explore the people of the Three Kingdoms
+  description: Start with a name and follow family ties and alliances across the Three Kingdoms. Browse figures by faction, compare historical accounts with portrayals in the novel and keep personal notes on the connections you uncover.
+  badges:
+  - Family ties
+  - Source texts
+  - Notes
+  highlights:
+  - icon: grid
+    title: Browse by faction
+    description: Filter by faction to see who belonged to Wei, Shu or Wu before following personal connections.
+  - icon: hand
+    title: Explore connections
+    description: Pan and zoom the graph and follow nodes to relatives, spouses and leaders.
+  - icon: layout
+    title: History and fiction
+    description: Compare a figure’s portrayal in Records of the Three Kingdoms and Romance of the Three Kingdoms.
+  - icon: check
+    title: Save reading notes
+    description: Bookmark frequently visited figures and attach your own observations.
+  faqs:
+  - q: How can I follow family connections between two figures?
+    a: Open the relationship graph, zoom in on family links and tap a node to explore that person.
+  - q: Can I compare the historical account with the novel?
+    a: Read the historical and fictional profiles for the same figure and add differences you notice to your notes.
+zh:
+  name: 三国人物圈
+  tagline: 检索三国人物，查看人物关系并记录笔记
+  description: 从一个名字进入三国人物的家族与交往网络。沿关系图查找亲属和主从，切换到不同势力了解人物归属，还能对照史书与小说里的描写，记下自己的阅读发现。
+  badges:
+  - 关系图谱
+  - 史书对照
+  - 人物笔记
+  highlights:
+  - icon: grid
+    title: 势力与成员
+    description: 按魏、蜀、吴等势力查看成员，再沿着人物关系继续查找。
+  - icon: hand
+    title: 关系图谱
+    description: 拖动或缩放关系图，点选人物节点继续查看父子、夫妻与主从关系。
+  - icon: layout
+    title: 正史与演义
+    description: 对照《三国志》和《三国演义》两种视角，看同一人物的不同侧面。
+  - icon: check
+    title: 收藏与随笔
+    description: 收藏常查的人物，把阅读时发现的线索写在人物笔记中。
+  faqs:
+  - q: 想理清两位人物的亲属关系，从哪里看？
+    a: 打开人物关系图，拖动或缩放查看父子、夫妻等连线，点选节点可继续查阅相关人物。
+  - q: 怎样区分正史记载和小说描写？
+    a: 在同一人物下对照《三国志》与《三国演义》相关介绍，把发现的差异写进人物笔记。

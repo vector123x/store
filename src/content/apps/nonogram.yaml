@@ -1,0 +1,103 @@
+category: puzzle
+visible: true
+featured: true
+order: 5
+publishedAt: '2026-09-05'
+icon: /images/nonogram/icon.webp
+accent: '#213cd1'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.nonogrampuzzle
+    name:
+      en: 'Nonogram: Photo Puzzle'
+      zh: 数织逻辑解谜
+    url: https://play.google.com/store/apps/details?id=com.vector123.nonogrampuzzle
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/refs/heads/master/nonogram-photo-puzzle-privacy-policy.md
+    privacyLang: en
+    version: 1.0.5
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.nonogrampuzzle
+    name:
+      zh: 数织逻辑解谜
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.nonogrampuzzle
+    privacy: https://vector123.com/legal/nonogram-photo-puzzle-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.6
+screenshots:
+  en:
+  - src: /images/nonogram/play-1.webp
+    alt: Number clues and a partially filled grid
+  - src: /images/nonogram/play-2.webp
+    alt: Cropping an image for a puzzle
+  - src: /images/nonogram/play-3.webp
+    alt: Puzzle themes with a corgi design
+  - src: /images/nonogram/play-4.webp
+    alt: Custom puzzle drawing tools
+  - src: /images/nonogram/play-5.webp
+    alt: Fill, cross and hint controls
+  zh:
+  - src: /images/nonogram/hm-1.webp
+    alt: 数字线索和填格解谜界面
+  - src: /images/nonogram/hm-2.webp
+    alt: 导入照片生成数织谜题
+  - src: /images/nonogram/hm-3.webp
+    alt: 柯基毛毯等主题选择
+  - src: /images/nonogram/hm-4.webp
+    alt: 自绘彩色数织图案
+  - src: /images/nonogram/hm-5.webp
+    alt: 填色、打叉和提示工具
+en:
+  name: Nonogram
+  tagline: Reveal pixel art with number clues
+  description: Turn a familiar photo into a nonogram or start with a daily puzzle. Use clues along each row and column to fill squares and mark empty cells. A hidden pixel picture gradually appears as the clues fit together.
+  badges:
+  - Photo puzzles
+  - Grid logic
+  - Daily challenge
+  highlights:
+  - icon: grid
+    title: Read the clues
+    description: Use the lengths of filled runs to check where rows and columns agree.
+  - icon: image
+    title: Make a photo puzzle
+    description: Take a picture or choose one from your library and crop it on your device.
+  - icon: layout
+    title: Preview the grid
+    description: Adjust the grid when converting an image to control how much detail survives in the puzzle.
+  - icon: clock
+    title: Daily and themed boards
+    description: Try a fresh board each day or work through a themed collection.
+  faqs:
+  - q: How can I make my photo puzzle easier to recognize?
+    a: Crop out extra background, then adjust the grid size and compare previews to keep the subject recognizable.
+  - q: Do two numbers in one row form a single block?
+    a: Each number describes a separate filled run. Leave at least one empty square between runs and check the column clues for placement.
+zh:
+  name: 数织逻辑解谜
+  tagline: 根据数字线索填格，用照片制作专属数织谜题
+  description: 把一张熟悉的照片变成数织谜题，或从每日挑战和主题关卡开始。沿着行列两边的数字推理，给确定的格子填色、给空格打叉，一点点拼出藏在盘面里的像素画。
+  badges:
+  - 照片制题
+  - 数字推理
+  - 每日挑战
+  highlights:
+  - icon: grid
+    title: 行列数字推理
+    description: 数字表示连续色块的长度，交叉核对行和列来确定落点。
+  - icon: image
+    title: 照片生成谜题
+    description: 拍一张照片或从相册选择，在设备上裁出想保留的主体。
+  - icon: layout
+    title: 盘面大小预览
+    description: 照片转谜题时，调整盘面大小，观察哪些图像细节能保留下来。
+  - icon: clock
+    title: 每日与主题挑战
+    description: 每天解一张新盘面，或按喜欢的主题继续收集图案。
+  faqs:
+  - q: 照片生成的谜题看不清主体，怎么调整？
+    a: 先裁掉周围多余的背景，让主体占据更多画面，再调整盘面大小，对照预览选择保留细节较好的版本。
+  - q: 同一行有两个数字，应该连着填吗？
+    a: 每个数字代表一段连续填色的格子。两段之间至少留一个空格，再用列线索判断具体位置。

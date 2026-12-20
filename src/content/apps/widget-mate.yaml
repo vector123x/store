@@ -1,0 +1,93 @@
+category: visual
+applicationCategory: DesktopEnhancementApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2026-12-15'
+icon: /images/widget-mate/icon.webp
+accent: '#ae8ed1'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-15'
+    package: com.vector123.hm.widgetmate
+    name:
+      zh: 小组件好搭
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.widgetmate
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.0
+screenshots:
+  en:
+  - src: /images/widget-mate/hm-1.webp
+    alt: Everyday home screen widgets
+  - src: /images/widget-mate/hm-2.webp
+    alt: Anniversary and countdown widgets
+  - src: /images/widget-mate/hm-3.webp
+    alt: Meal suggestions by category
+  - src: /images/widget-mate/hm-4.webp
+    alt: Fortune widget with themes
+  - src: /images/widget-mate/hm-5.webp
+    alt: Daily taps and cumulative count
+  zh:
+  - src: /images/widget-mate/hm-1.webp
+    alt: 文字和纪念日等桌面组件
+  - src: /images/widget-mate/hm-2.webp
+    alt: 纪念天数与倒计时组件
+  - src: /images/widget-mate/hm-3.webp
+    alt: 按类别推荐今日餐食
+  - src: /images/widget-mate/hm-4.webp
+    alt: 带主题的今日签文组件
+  - src: /images/widget-mate/hm-5.webp
+    alt: 今日敲击次数与累计记录
+en:
+  name: WidgetMate
+  tagline: Arrange personal home screen widgets
+  description: Build a home screen around favorite photos, important dates and a line of text. Count down to a trip, mark an anniversary or add a playful card, then coordinate the typography and backgrounds across widgets.
+  badges:
+  - Anniversaries
+  - Photos
+  - Countdowns
+  highlights:
+  - icon: image
+    title: Photos and words
+    description: Pair a favorite picture with a short message or an expressive emoji.
+  - icon: clock
+    title: Count down to a date
+    description: Create a countdown for a trip, birthday or exam and keep it beside your favorite photo.
+  - icon: sparkles
+    title: Playful widgets
+    description: Try a meal picker when lunch is undecided or add a wooden fish to tap.
+  - icon: palette
+    title: Coordinate the look
+    description: Coordinate fonts, colors, decorations and backgrounds across different cards.
+  faqs:
+  - q: How do I show a trip photo alongside the departure date?
+    a: Set a countdown for the departure date, then add a photo widget and place the two cards together.
+  - q: Can I make different widgets look like a matching set?
+    a: Coordinate fonts, colors, backgrounds and decorations across text, photo and anniversary cards.
+zh:
+  name: 小组件好搭
+  tagline: 在桌面搭配照片、倒计时和纪念日卡片
+  description: 把喜欢的照片、想记住的日子和一句话组合成手机桌面。用倒计时等一趟旅行，用纪念日卡片记录相伴的时间，再换上合适的字体和背景，让几张组件放在一起也有自己的风格。
+  badges:
+  - 纪念日卡片
+  - 桌面照片
+  - 倒计时
+  highlights:
+  - icon: image
+    title: 照片与文字
+    description: 挑选照片、写上短句，搭配表情做一张日常可见的小卡片。
+  - icon: clock
+    title: 重要日倒计时
+    description: 为旅行、生日或考试设置倒计时，和喜欢的照片一起放在桌面。
+  - icon: sparkles
+    title: 趣味互动
+    description: 拿不定午餐吃什么时试试“今天吃什么”，也能放一个敲木鱼组件。
+  - icon: palette
+    title: 统一桌面风格
+    description: 分别调整字体、颜色、背景与装饰，让不同功能的卡片相互呼应。
+  faqs:
+  - q: 怎么把旅行日期和照片一起放在桌面上？
+    a: 先给出发日期设一个倒计时，再添加照片组件，把两张卡片放到一起。
+  - q: 不同组件能搭成同一套风格吗？
+    a: 可以给文字、照片和纪念日卡片选择协调的字体、颜色、背景和装饰。

@@ -1,0 +1,93 @@
+category: life
+applicationCategory: EducationalApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/fruit-and-veg/icon.webp
+accent: '#b09425'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.lexue.babyfruitsvegetables
+    name:
+      zh: 宝宝果蔬认知
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.lexue.babyfruitsvegetables
+    privacy: https://vector123.com/legal/fruits-vegetables-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.1
+screenshots:
+  en:
+  - src: /images/fruit-and-veg/hm-1.webp
+    alt: Picture guide to fruit and vegetables
+  - src: /images/fruit-and-veg/hm-2.webp
+    alt: Swiping to cut an apple
+  - src: /images/fruit-and-veg/hm-3.webp
+    alt: Chinese and English audio options
+  - src: /images/fruit-and-veg/hm-4.webp
+    alt: Matching sliced and whole produce
+  - src: /images/fruit-and-veg/hm-5.webp
+    alt: Illustrated collection of sixty foods
+  zh:
+  - src: /images/fruit-and-veg/hm-1.webp
+    alt: 果蔬看图启蒙首页
+  - src: /images/fruit-and-veg/hm-2.webp
+    alt: 滑动切开苹果观察内部
+  - src: /images/fruit-and-veg/hm-3.webp
+    alt: 中英文名称和讲解切换
+  - src: /images/fruit-and-veg/hm-4.webp
+    alt: 果蔬切面和完整外形配对
+  - src: /images/fruit-and-veg/hm-5.webp
+    alt: 六十种常见果蔬图鉴
+en:
+  name: Fruit & Veg for Kids
+  tagline: Listen to the names of fruits and vegetables
+  description: What does a fruit look like inside? Let a child guess from the outside, swipe across the picture to reveal the cross section and listen to its name in two languages. Try spotting the same shapes at mealtime.
+  badges:
+  - Bilingual
+  - Cross sections
+  - Narration
+  highlights:
+  - icon: image
+    title: Start on the outside
+    description: Use color and outline to guess the fruit or vegetable.
+  - icon: hand
+    title: Swipe to reveal
+    description: Swipe the picture to reveal the flesh and seeds beneath the skin.
+  - icon: layout
+    title: Two languages
+    description: Compare the whole fruit with its cross section, then hear its name in English and Chinese.
+  - icon: sparkles
+    title: Spoken explanations
+    description: Play the narration and point to the parts it describes.
+  faqs:
+  - q: How can a child see inside a fruit?
+    a: Start with the whole picture, then swipe across it to reveal the flesh and seeds.
+  - q: Can we learn both names for the same vegetable?
+    a: Yes. Listen to the Chinese and English names alongside the same image, then use the narration to explore its parts.
+zh:
+  name: 宝宝果蔬认知
+  tagline: 听果蔬名称和讲解，划开图片看看内部结构
+  description: 一颗水果切开之后，里面是什么样的？让孩子先看整颗果蔬的样子，再用手指划开图片，观察果肉、籽和切面的形状。配上双语读音和讲解，把日常餐桌变成认知小游戏。
+  badges:
+  - 中英读音
+  - 切面观察
+  - 语音讲解
+  highlights:
+  - icon: image
+    title: 先看外形
+    description: 从完整图片里观察颜色和轮廓，猜猜这是哪一种果蔬。
+  - icon: hand
+    title: 划开看里面
+    description: 用手指划过图片，看看果皮下面藏着什么形状的果肉和籽。
+  - icon: layout
+    title: 双语认知
+    description: 把完整外观和内部切面对照起来，听一听中英文名称。
+  - icon: sparkles
+    title: 语音讲解
+    description: 点按讲解按钮，边听边在图上寻找提到的部位。
+  faqs:
+  - q: 怎样让孩子看到水果的里面？
+    a: 先看完整图片，再用手指划过果蔬，观察切面上的果肉和籽。
+  - q: 可以同时学中文名和英文名吗？
+    a: 可以对照同一张图片听两种语言的名称，再点讲解认识不同部位。

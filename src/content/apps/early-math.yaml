@@ -1,0 +1,93 @@
+category: puzzle
+applicationCategory: EducationalApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/early-math/icon.webp
+accent: '#76c5a3'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.earlylearn.kidsmathpractice
+    name:
+      zh: 幼儿数学练习
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.earlylearn.kidsmathpractice
+    privacy: https://vector123.com/legal/kidsmathpractice-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.1
+screenshots:
+  en:
+  - src: /images/early-math/hm-1.webp
+    alt: Counting, matching and sorting activities
+  - src: /images/early-math/hm-2.webp
+    alt: Eight early math topics
+  - src: /images/early-math/hm-3.webp
+    alt: Daily set of eight questions
+  - src: /images/early-math/hm-4.webp
+    alt: Retry prompt after an incorrect answer
+  - src: /images/early-math/hm-5.webp
+    alt: Parent view of the last seven days
+  zh:
+  - src: /images/early-math/hm-1.webp
+    alt: 点数、配对和排序练习
+  - src: /images/early-math/hm-2.webp
+    alt: 八个数学启蒙模块
+  - src: /images/early-math/hm-3.webp
+    alt: 每日八道互动题
+  - src: /images/early-math/hm-4.webp
+    alt: 答错后的重试提示
+  - src: /images/early-math/hm-5.webp
+    alt: 家长中心近七天练习记录
+en:
+  name: Early Math
+  tagline: Practice counting with pictures
+  description: Count the objects in a picture together and connect the quantity to a spoken and written number. Short activities move from tracing digits to comparing groups, spotting patterns and exploring simple changes in quantity.
+  badges:
+  - Tracing
+  - Counting
+  - Patterns
+  highlights:
+  - icon: hand
+    title: Hear and trace
+    description: Trace numbers from zero to ten, listen to each one and find the matching numeral.
+  - icon: grid
+    title: Match a quantity
+    description: Count the objects in a group and select the numeral that matches.
+  - icon: chart
+    title: Compare and order
+    description: Compare two groups and arrange numbers in order of size.
+  - icon: target
+    title: Notice a pattern
+    description: Look for repetition in a sequence and work out what comes next.
+  faqs:
+  - q: Which activity connects spoken numbers to quantities?
+    a: Try the matching activity. Count each object in the picture together, then select the corresponding digit.
+  - q: Which numbers can children practice tracing?
+    a: Listen to numbers from 0 to 10, find the matching numeral and follow the tracing guide.
+zh:
+  name: 幼儿数学练习
+  tagline: 看图点数配对，练习比较大小和数字排序
+  description: 从数一数画面上有几个物品开始，让孩子把读音、数字和数量联系起来。通过听读、描写、比较和排序，家长可以陪孩子一步步从认数字走到理解简单的增减。
+  badges:
+  - 数字描写
+  - 点数配对
+  - 图形规律
+  highlights:
+  - icon: hand
+    title: 听读与描写
+    description: 听一听 0 到 10 的读音，找到对应数字，再沿路线描写。
+  - icon: grid
+    title: 数量配对
+    description: 点数图中的物品，再选择表示相同数量的数字。
+  - icon: chart
+    title: 比多少与排顺序
+    description: 观察两组物品哪边更多，再把不同数字按大小排列。
+  - icon: target
+    title: 找规律
+    description: 看看前面的图案如何重复，推想下一个位置应该放什么。
+  faqs:
+  - q: 孩子会念数字，但还对不上数量，适合哪种练习？
+    a: 先选点数配对，让孩子逐个数出图里的物品，再点选对应的数字。
+  - q: 可以练习写哪些数字？
+    a: 可以听读 0 到 10，找到相应的数字后，跟着屏幕上的路线描写。

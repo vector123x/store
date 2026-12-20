@@ -1,0 +1,94 @@
+category: visual
+visible: true
+featured: false
+order: 0
+publishedAt: '2022-11-30'
+icon: /images/instant-filter/icon.webp
+accent: '#6685ca'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.film.retrophotoframe.vintagephoto
+    name:
+      en: Instant Filter Photo
+      zh: 拍立得滤镜照片 - 相纸照片、复古成像照片 & 宽画幅照片
+    url: https://play.google.com/store/apps/details?id=com.vector123.film.retrophotoframe.vintagephoto
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/retro-photo-frame-privacy-policy.md
+    privacyLang: en
+    version: 1.2.6
+screenshots:
+  en:
+  - src: /images/instant-filter/play-1.webp
+    alt: Straw hat portrait in a purple frame
+  - src: /images/instant-filter/play-2.webp
+    alt: Floral portrait with a dark border
+  - src: /images/instant-filter/play-3.webp
+    alt: Two people in a monochrome frame
+  - src: /images/instant-filter/play-4.webp
+    alt: Portrait with a wood grain border
+  - src: /images/instant-filter/play-5.webp
+    alt: Beach group photo in a black frame
+  zh:
+  - src: /images/instant-filter/play-1.webp
+    alt: 紫色边框中的草帽人像
+  - src: /images/instant-filter/play-2.webp
+    alt: 深色边框中的花丛人像
+  - src: /images/instant-filter/play-3.webp
+    alt: 黑白边框中的双人照
+  - src: /images/instant-filter/play-4.webp
+    alt: 木纹边框中的人像
+  - src: /images/instant-filter/play-5.webp
+    alt: 黑框中的海边合照
+en:
+  name: Instant Filter Photo
+  tagline: Frame photos like instant prints
+  description: Give a phone photo the look of a framed instant print. Choose a mini, square or wide format to suit the composition, then pair a black or white border with a filter that brings out the mood of the shot.
+  badges:
+  - Retro frames
+  - 3 formats
+  - Filters
+  highlights:
+  - icon: layout
+    title: Three print formats
+    description: Try Mini for a vertical portrait or Wide for a landscape.
+  - icon: palette
+    title: Black or white borders
+    description: Try a dark frame and a pale one on the same shot to see which brings out the subject.
+  - icon: sparkles
+    title: Vintage filters
+    description: Compare how different filters treat shadows and skin tones.
+  - icon: image
+    title: Square framing
+    description: Use a square opening to draw attention to a face or small object.
+  faqs:
+  - q: Which format suits a wide group shot?
+    a: Try Wide for more space on the sides. Mini suits upright shots and Square works well for centered subjects.
+  - q: Does a black or white frame change the photo to monochrome?
+    a: Black and white are border choices. Filters control the look of the photo itself.
+zh:
+  name: 拍立得滤镜照片
+  tagline: 组合相纸边框与复古滤镜，制作即时成像风格照片
+  description: 把手机里的照片做成一张带留白的复古相纸照。先根据人物或风景的构图挑选迷你、方形或宽幅画框，再搭配黑白边框与滤镜，看看哪种组合最像你想留下的那一刻。
+  badges:
+  - 复古相框
+  - 三种比例
+  - 照片滤镜
+  highlights:
+  - icon: layout
+    title: 三种相纸比例
+    description: 用迷你画框突出竖向构图，或用宽幅框容纳横向风景。
+  - icon: palette
+    title: 黑框与白框
+    description: 给同一张照片分别试试深浅相框，比较哪一种更突出主体。
+  - icon: sparkles
+    title: 复古滤镜
+    description: 给同一张原图套用不同滤镜，比较阴影和肤色的变化。
+  - icon: image
+    title: 方形构图
+    description: 用方形画框把视线收拢到中间的小物件或人物脸部。
+  faqs:
+  - q: 横向合影用哪种相框比较合适？
+    a: 先试宽幅相框，它能给左右两侧留出更多空间。竖构图可以试迷你，居中主体可以试方形。
+  - q: 黑白相框指的是黑白照片吗？
+    a: 黑白是边框的两种颜色。照片本身的色调可以另外用滤镜调整。

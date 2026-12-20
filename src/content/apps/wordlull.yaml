@@ -1,0 +1,103 @@
+category: life
+visible: true
+featured: false
+order: 0
+publishedAt: '2026-11-16'
+icon: /images/wordlull/icon.webp
+accent: '#4a51a9'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.sleepwords
+    name:
+      en: 'WordLull: Cognitive Shuffle'
+      zh: 助眠听词：随机词入眠、数羊与睡前放松
+    url: https://play.google.com/store/apps/details?id=com.vector123.sleepwords
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/sleep-ease-privacy-policy.md
+    privacyLang: en
+    version: 1.0.2
+  harmonyOS:
+    versionReleasedAt: '2026-11-18'
+    package: com.vector123.hm.sleepwords
+    name:
+      zh: 助眠听词
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.sleepwords
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.3
+screenshots:
+  en:
+  - src: /images/wordlull/play-1.webp
+    alt: Random word listening mode
+  - src: /images/wordlull/play-2.webp
+    alt: Distant mountain playback with a timer
+  - src: /images/wordlull/play-3.webp
+    alt: Counting sheep mode
+  - src: /images/wordlull/play-4.webp
+    alt: Spoken number sequence
+  - src: /images/wordlull/play-5.webp
+    alt: Reading pace, pauses and background sound
+  zh:
+  - src: /images/wordlull/hm-1.webp
+    alt: 随机词语助眠播放
+  - src: /images/wordlull/hm-2.webp
+    alt: 朗读速度和播放时长设置
+  - src: /images/wordlull/hm-3.webp
+    alt: 日常和自然等词语分类
+  - src: /images/wordlull/hm-4.webp
+    alt: 屏蔽与恢复词语
+  - src: /images/wordlull/hm-5.webp
+    alt: 朗读音色试听与选择
+en:
+  name: WordLull
+  tagline: Listen to unrelated words at bedtime
+  description: Listen to unrelated words at bedtime without following a plot or trying to remember a list. Picture each word and let it pass. Switch to counting sheep or numbers, set a comfortable pace and add a little rain behind the voice.
+  badges:
+  - Random words
+  - Counting
+  - Backgrounds
+  highlights:
+  - icon: moon
+    title: Three listening modes
+    description: Choose unrelated words, counting sheep or a simple sequence of numbers.
+  - icon: grid
+    title: Personal word mix
+    description: Mix word groups such as plants or food and hide individual words you would rather skip.
+  - icon: clock
+    title: Listening pace
+    description: Set a pace that leaves room to picture each word and reuse it next time.
+  - icon: chart
+    title: Separate sound levels
+    description: Balance rain, waves or fan noise against the voice, or listen to ambience alone.
+  faqs:
+  - q: Can I exclude one word from future sessions?
+    a: Block that word to skip it next time. You can also choose which word categories to include.
+  - q: Can I play the rain without a speaking voice?
+    a: Yes. Play ambient sounds alone or keep the voice and adjust the rain, waves or fan volume separately.
+zh:
+  name: 助眠听词
+  tagline: 睡前听随机词语，在数数和数羊之间切换
+  description: 睡前想听点东西，又不想费心跟着故事走？让手机隔一会儿读出一个互不相关的词，想象它的样子，再等下一个词出现。也可以切换到数羊或轻声数数，配上一层雨声慢慢听。
+  badges:
+  - 随机听词
+  - 数羊模式
+  - 独立背景音
+  highlights:
+  - icon: moon
+    title: 三种听读方式
+    description: 在随机词语、数羊和数字计数之间切换，选择今晚想听的节奏。
+  - icon: grid
+    title: 自选词组
+    description: 混合花草、食物等词组，屏蔽不想再次听到的词。
+  - icon: clock
+    title: 语速与间隔
+    description: 调整听词的节奏，给自己留出想象画面的时间，下次继续使用已保存的设置。
+  - icon: chart
+    title: 独立调节背景音
+    description: 单独调整雨声、海浪或风扇声的音量，也可以关掉人声只听环境音。
+  faqs:
+  - q: 睡前不想再听到某个词，能单独去掉吗？
+    a: 可以屏蔽这个词，之后播放时会跳过。也可以自己选择想听的词组类别。
+  - q: 只想听雨声，不想听人声，可以吗？
+    a: 可以单独播放环境音，也可以保留人声并独立调低雨声、海浪或风扇声的音量。

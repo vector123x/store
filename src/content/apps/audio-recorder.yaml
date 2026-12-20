@@ -1,0 +1,91 @@
+category: tools
+applicationCategory: MultimediaApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2022-12-31'
+icon: /images/audio-recorder/icon.webp
+accent: '#4b46e3'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.recorder
+    name:
+      en: Recorder - Audio recorder
+      zh: 简易录音机 - 语音备忘录，记录演讲、唱歌、商务会议和笔记
+    url: https://play.google.com/store/apps/details?id=com.vector123.recorder
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/recorder-privacy-policy.md
+    privacyLang: en
+    version: 1.0.1
+screenshots:
+  en:
+  - src: /images/audio-recorder/play-1.webp
+    alt: One-button recording screen
+  - src: /images/audio-recorder/play-2.webp
+    alt: Recording in progress
+  - src: /images/audio-recorder/play-3.webp
+    alt: Finished recording and file details
+  - src: /images/audio-recorder/play-4.webp
+    alt: Playback of a saved recording
+  zh:
+  - src: /images/audio-recorder/play-1.webp
+    alt: 一键开始录音
+  - src: /images/audio-recorder/play-2.webp
+    alt: 正在录制声音
+  - src: /images/audio-recorder/play-3.webp
+    alt: 录音完成后的文件信息
+  - src: /images/audio-recorder/play-4.webp
+    alt: 播放已保存的录音
+en:
+  name: Recorder
+  tagline: Capture a voice memo
+  description: Capture a lecture, a rehearsal or a passing idea with your phone’s microphone. Play it back when you have time to listen closely, fill in gaps in your notes or hear how a practice run sounded from start to finish.
+  badges:
+  - Voice memos
+  - Mic recording
+  - Playback
+  highlights:
+  - icon: zap
+    title: Spoken reminders
+    description: Record a short musical idea or save a spoken note when typing is inconvenient.
+  - icon: layout
+    title: Revisit a lesson
+    description: Listen again to a worked example while writing down the steps you missed.
+  - icon: check
+    title: Check the wording
+    description: With permission, record a discussion and check exact wording as you draft the minutes.
+  - icon: clock
+    title: Hear your delivery
+    description: Record a full reading and listen for rushed sentences or places to pause.
+  faqs:
+  - q: Why does the recorder ask for microphone access?
+    a: It captures sound through your phone’s microphone. Allow access while recording.
+  - q: How can I check my speaking pace?
+    a: Record a rehearsal, then play it back and listen for unclear words or missing pauses between sentences.
+zh:
+  name: 简易录音机
+  tagline: 录下语音备忘、讲座或会议，随时回放
+  description: 把手机当作随手可用的录音笔，在课堂上留住讲解，在排练时记录一段演奏。回放时可以重新听清当时的用词、语气和停顿，方便补写笔记或对照练习。
+  badges:
+  - 麦克风录音
+  - 语音备忘
+  - 录音回放
+  highlights:
+  - icon: zap
+    title: 语音备忘
+    description: 可以录下哼唱的旋律片段，也能在不便打字时保存口头备忘。
+  - icon: layout
+    title: 课堂笔记
+    description: 遇到来不及写下的推导，课后边听讲解边整理步骤。
+  - icon: check
+    title: 会议回顾
+    description: 在获准录音的会议中记下讨论，整理纪要时核对原话。
+  - icon: clock
+    title: 排练回听
+    description: 录下一次完整的朗读或演讲，听听哪里语速太快、哪里需要停顿。
+  faqs:
+  - q: 第一次录音为什么要开启麦克风权限？
+    a: 录音机通过手机麦克风采集声音。请允许应用在录音时使用麦克风。
+  - q: 怎样检查演讲时有没有说得太快？
+    a: 录下一段完整的试讲，回放时留意句子之间的停顿和听不清的词，再针对这些段落练习。

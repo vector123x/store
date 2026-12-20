@@ -1,0 +1,92 @@
+category: life
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/say-no/icon.webp
+accent: '#3e8888'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.say_no
+    name:
+      zh: 拒绝话术锦囊
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.say_no
+    privacy: https://vector123.com/legal/app-privacy-policy-clipboard.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/say-no/hm-1.webp
+    alt: Suggested replies to difficult requests
+  - src: /images/say-no/hm-2.webp
+    alt: Gentle, firm and brief alternatives
+  - src: /images/say-no/hm-3.webp
+    alt: Follow-up replies to persistent requests
+  - src: /images/say-no/hm-4.webp
+    alt: Work, friends and family topics
+  - src: /images/say-no/hm-5.webp
+    alt: Saved responses on the device
+  zh:
+  - src: /images/say-no/hm-1.webp
+    alt: 为难开口的请求寻找回复
+  - src: /images/say-no/hm-2.webp
+    alt: 委婉、坚定和简短表达
+  - src: /images/say-no/hm-3.webp
+    alt: 面对追问时的应对话术
+  - src: /images/say-no/hm-4.webp
+    alt: 职场、朋友和家庭等场景
+  - src: /images/say-no/hm-5.webp
+    alt: 本地收藏的常用回应
+en:
+  name: Ways to Say No
+  tagline: Find a polite way to say no
+  description: Find Chinese wording for a request you’d like to decline, from an extra shift to a loan or an invitation. Compare ways to say the same thing and adapt a reply to the relationship and the boundary you want to set.
+  badges:
+  - Three tones
+  - Work replies
+  - Social plans
+  highlights:
+  - icon: grid
+    title: 110 situations
+    description: Browse situations involving colleagues, friends, relatives and social plans.
+  - icon: layout
+    title: Compare three tones
+    description: Compare three tones for the same situation before choosing how direct you want to be.
+  - icon: hand
+    title: 990 sample replies
+    description: Read several phrasings and choose one that sounds like you.
+  - icon: target
+    title: Match the request
+    description: Compare how a work request and a social invitation call for different wording.
+  faqs:
+  - q: Where can I find wording to decline extra work?
+    a: Look for an overtime or extra-task scenario under workplace communication and adapt the Chinese examples to your availability.
+  - q: Can I compare a gentle refusal with a direct one?
+    a: Yes. Review the three tones for the situation and choose the firmness that fits the relationship.
+zh:
+  name: 拒绝话术锦囊
+  tagline: 按职场和社交情境，查找得体的拒绝表达
+  description: 面对临时加班、朋友借钱或不想参加的聚会，先找到相近的场景，再看看同一件事还能怎样说。根据双方关系和自己的意愿挑一句合适的中文表达，改成平时说话的口吻。
+  badges:
+  - 三种语气
+  - 职场应答
+  - 社交拒绝
+  highlights:
+  - icon: grid
+    title: 110 个日常场景
+    description: 按职场、朋友、家庭和社交等关系查找眼前遇到的问题。
+  - icon: layout
+    title: 三种语气
+    description: 同一情境可以对照三种语气，根据关系远近选择表达方式。
+  - icon: hand
+    title: 990 条话术
+    description: 对照多种说法，挑出符合自己表达习惯的句式。
+  - icon: target
+    title: 从具体请求入手
+    description: 区分拒绝一项额外工作和推掉一场邀约，参考各自的表达重点。
+  faqs:
+  - q: 不想接同事临时安排的工作，怎么找相关说法？
+    a: 在职场沟通中找临时加班或额外工作的情境，结合自己的时间安排改写示例。
+  - q: 同一个请求，能比较委婉和直接的回答吗？
+    a: 可以。打开场景后对照三种语气，根据关系远近和需要表达的界限选择。

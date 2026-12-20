@@ -1,0 +1,92 @@
+category: life
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/life-weeks/icon.webp
+accent: '#ecba76'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.lifeweeks
+    name:
+      zh: 人生周历
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.lifeweeks
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.1
+screenshots:
+  en:
+  - src: /images/life-weeks/hm-1.webp
+    alt: Life calendar in weeks
+  - src: /images/life-weeks/hm-2.webp
+    alt: Zoomed calendar dates
+  - src: /images/life-weeks/hm-3.webp
+    alt: Recording a milestone
+  - src: /images/life-weeks/hm-4.webp
+    alt: Choosing a poster style
+  - src: /images/life-weeks/hm-5.webp
+    alt: Local backup options
+  zh:
+  - src: /images/life-weeks/hm-1.webp
+    alt: 按周展示的人生日历
+  - src: /images/life-weeks/hm-2.webp
+    alt: 放大查看每周日期
+  - src: /images/life-weeks/hm-3.webp
+    alt: 记录重要人生时刻
+  - src: /images/life-weeks/hm-4.webp
+    alt: 选择周历海报样式
+  - src: /images/life-weeks/hm-5.webp
+    alt: 本地记录备份选项
+en:
+  name: Life in Weeks
+  tagline: See your life one week at a time
+  description: Turn the time since your birth into a calendar with one square per week. Mark a graduation, a trip or a first job and see where each event falls in relation to the others and to the present week.
+  badges:
+  - Weekly grid
+  - Progress
+  - Milestones
+  highlights:
+  - icon: grid
+    title: One square per week
+    description: Generate a grid from your birth date with past, present and future weeks.
+  - icon: target
+    title: Locate this week
+    description: Check the elapsed week count and locate the current square.
+  - icon: sparkles
+    title: Mark milestones
+    description: Place a move, journey or memorable meeting in its week.
+  - icon: clock
+    title: Time between events
+    description: Use the week grid to see how far apart two milestones are and where they fall in a year.
+  faqs:
+  - q: Where does the first square on the grid start?
+    a: The grid starts from the birth date you enter. Each square represents a week and the current week is marked.
+  - q: How do I compare graduation with my first day at work?
+    a: Add each milestone on its date and compare the number of weeks between the two markers.
+zh:
+  name: 人生周历
+  tagline: 用一格代表一周，在周历上标记重要时刻
+  description: 从出生日期开始，把走过的时间画成一张一周一格的日历。标上毕业、旅行、相遇或第一份工作的日期，你就能在同一张图里看见这些经历发生在哪一周，彼此隔了多远。
+  badges:
+  - 一周一格
+  - 人生进度
+  - 里程碑
+  highlights:
+  - icon: grid
+    title: 一周一格
+    description: 输入出生日期生成周历，让过去、当下和未来落在同一张图上。
+  - icon: target
+    title: 找到本周
+    description: 查看已经走过的周数，找到当前这一格在整张周历里的位置。
+  - icon: sparkles
+    title: 标注人生时刻
+    description: 把一次搬家、一段新旅程或重要相遇放到对应的周次。
+  - icon: clock
+    title: 衡量时间跨度
+    description: 把两个重要时刻放到周历上，一眼看出相隔多少周。
+  faqs:
+  - q: 周历的第一个格子从什么时候算起？
+    a: 按输入的出生日期生成，每格代表一周，可以查看已走过的周数和当前所在周。
+  - q: 怎样看出毕业和参加工作隔了多久？
+    a: 把两件事各自的日期标在周历上，对照标记之间相隔的周数。

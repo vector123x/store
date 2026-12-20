@@ -1,0 +1,93 @@
+category: puzzle
+applicationCategory: EducationalApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/probability-sense/icon.webp
+accent: '#3a60ef'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.satori.probabilitysense
+    name:
+      zh: 概率计算
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.satori.probabilitysense
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/probability-sense/hm-1.webp
+    alt: Estimating the chance of an instant reply
+  - src: /images/probability-sense/hm-2.webp
+    alt: Estimate compared with the answer
+  - src: /images/probability-sense/hm-3.webp
+    alt: Key to the two probability markers
+  - src: /images/probability-sense/hm-4.webp
+    alt: Relationship scenario question
+  - src: /images/probability-sense/hm-5.webp
+    alt: Handbook of estimation biases
+  zh:
+  - src: /images/probability-sense/hm-1.webp
+    alt: 估计消息被秒回的概率
+  - src: /images/probability-sense/hm-2.webp
+    alt: 个人估计与答案的偏差
+  - src: /images/probability-sense/hm-3.webp
+    alt: 概率刻度上两条竖线的含义
+  - src: /images/probability-sense/hm-4.webp
+    alt: 恋爱场景概率题
+  - src: /images/probability-sense/hm-5.webp
+    alt: 判断偏差手册
+en:
+  name: Probability Sense
+  tagline: Put your intuition about chance to the test
+  description: Read a familiar situation and estimate how likely the outcome is. Compare your guess with the calculated probability and see whether you overlooked a base rate or gave too much weight to a striking number in the question.
+  badges:
+  - Estimation
+  - Slider quiz
+  - Bias insights
+  highlights:
+  - icon: layout
+    title: Everyday scenarios
+    description: Start with an ordinary decision and consider how likely the outcome seems.
+  - icon: hand
+    title: Make a prediction
+    description: Use a slider to estimate the chance of an everyday event before revealing the answer.
+  - icon: chart
+    title: Compare the odds
+    description: Compare your estimate with the answer on a 0–100% scale to see which way you missed.
+  - icon: target
+    title: A short explanation
+    description: See how anchoring or the gambler’s fallacy can affect a particular guess.
+  faqs:
+  - q: Can I answer before working out a formula?
+    a: Yes. Read the scenario and pick an estimate from 0% to 100% before revealing the calculated probability.
+  - q: What can I learn from a guess that’s far off?
+    a: The explanation points out a possible influence on the estimate, such as ignoring a base rate or anchoring on an initial number.
+zh:
+  name: 概率计算
+  tagline: 先猜事件发生的机会，再对照概率计算结果
+  description: 一道生活情境题，一次凭直觉的判断。拖动滑块给出你认为的可能性，再对照计算结果，看看是忽略了基础比例，还是被题目里某个醒目的数字带偏了。
+  badges:
+  - 概率估计
+  - 滑块答题
+  - 偏差解析
+  highlights:
+  - icon: layout
+    title: 生活情境题
+    description: 从日常选择出发，先想一想事情发生的可能性。
+  - icon: hand
+    title: 滑动估计
+    description: 阅读生活情境，用滑块选出心里的概率，再揭晓答案。
+  - icon: chart
+    title: 对照偏差
+    description: 在 0% 到 100% 的范围内对照估计值和答案，看自己高估还是低估。
+  - icon: target
+    title: 一句话解析
+    description: 结合题目看清锚定效应、赌徒谬误等常见判断误区。
+  faqs:
+  - q: 不知道公式也能先做题吗？
+    a: 可以，先读情境，用滑块在 0% 到 100% 之间选一个估计值，提交后再看计算结果。
+  - q: 猜得差很多时能看到原因吗？
+    a: 揭晓后会给出简短解释，指出题目里可能影响判断的因素，例如忽略基础比例或受到初始数字影响。

@@ -1,0 +1,92 @@
+category: tools
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/fancy-text/icon.webp
+accent: '#f7c731'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.fancyfont.emoji.symbols.fontgenerator.hm
+    name:
+      zh: 艺术字生成
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.fancyfont.emoji.symbols.fontgenerator.hm
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/fancy-text/hm-1.webp
+    alt: Smiley emoji grid
+  - src: /images/fancy-text/hm-2.webp
+    alt: Font previews for letters and numbers
+  - src: /images/fancy-text/hm-3.webp
+    alt: Text emoticons by category
+  - src: /images/fancy-text/hm-4.webp
+    alt: Weather symbols
+  - src: /images/fancy-text/hm-5.webp
+    alt: Decorated birthday greetings
+  zh:
+  - src: /images/fancy-text/hm-1.webp
+    alt: 笑脸表情网格
+  - src: /images/fancy-text/hm-2.webp
+    alt: 字母和数字的花式字体预览
+  - src: /images/fancy-text/hm-3.webp
+    alt: 按类别浏览颜文字
+  - src: /images/fancy-text/hm-4.webp
+    alt: 天气符号列表
+  - src: /images/fancy-text/hm-5.webp
+    alt: 生日祝福装饰文字
+en:
+  name: Fancy Text Generator
+  tagline: Turn plain text into decorative lettering
+  description: Type a short message and dress it up with stylized letters, symbols and kaomoji. Copy a playful reply into a chat or combine an ornamental frame with a name for your social profile.
+  badges:
+  - Fancy text
+  - Symbol search
+  - Kaomoji
+  highlights:
+  - icon: sparkles
+    title: Stylized letters
+    description: Preview different lettering styles on the same phrase.
+  - icon: target
+    title: Find symbols
+    description: Search for symbols such as arrows, stars and borders, then paste them around your text.
+  - icon: hand
+    title: Kaomoji replies
+    description: Pick a text face that fits the tone of your reply.
+  - icon: layout
+    title: Copy and paste
+    description: Paste the characters into a nickname, bio or message.
+  faqs:
+  - q: How do I frame a nickname with symbols?
+    a: Style the name first, then search for stars or borders and paste them on either side.
+  - q: Can I use a text face on its own?
+    a: Choose a kaomoji and paste it into an existing message without restyling the words.
+zh:
+  name: 艺术字生成
+  tagline: 输入文字生成花体字，复制特殊符号和颜文字
+  description: 输入想发的文字，挑一个喜欢的花体，再配上箭头、边框或颜文字。可以给聊天消息加一点语气，也能把昵称和短签名装饰好，复制到常用的聊天或社交应用。
+  badges:
+  - 花体转换
+  - 符号搜索
+  - 颜文字
+  highlights:
+  - icon: sparkles
+    title: 花体文字
+    description: 输入同一段短句，看看不同字形给它带来的视觉变化。
+  - icon: target
+    title: 装饰符号搜索
+    description: 搜索箭头、星号和装饰边框，复制后组合成自己喜欢的样式。
+  - icon: hand
+    title: 颜文字表达
+    description: 挑一个适合当前语气的表情，放在回复的开头或结尾。
+  - icon: layout
+    title: 复制到别处
+    description: 把选好的字符复制出来，粘贴到昵称、签名或消息里。
+  faqs:
+  - q: 如何给昵称两边加装饰？
+    a: 先生成喜欢的花体，再搜索星号或边框符号，把它们复制到昵称两侧。
+  - q: 只需要一个颜文字，也要先输入文字吗？
+    a: 可以直接挑选颜文字，复制后粘贴到已有的聊天消息中。

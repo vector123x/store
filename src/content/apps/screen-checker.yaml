@@ -1,0 +1,94 @@
+category: tools
+visible: true
+featured: false
+order: 0
+publishedAt: '2020-03-26'
+icon: /images/screen-checker/icon.webp
+accent: '#2c72fd'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.screenchecker
+    name:
+      en: 'Screen Checker: Keep Screen On'
+      zh: 屏幕检查器：LCD/OLED烧屏亮点坏点检测器 & 保持亮屏
+    url: https://play.google.com/store/apps/details?id=com.vector123.screenchecker
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/screen-checker-privacy-policy.md
+    privacyLang: en
+    version: 1.3.2
+screenshots:
+  en:
+  - src: /images/screen-checker/play-1.webp
+    alt: Start screen with keep-awake switch
+  - src: /images/screen-checker/play-2.webp
+    alt: Solid red test screen
+  - src: /images/screen-checker/play-3.webp
+    alt: Solid green test screen
+  - src: /images/screen-checker/play-4.webp
+    alt: Solid blue test screen
+  - src: /images/screen-checker/play-5.webp
+    alt: Solid yellow test screen
+  zh:
+  - src: /images/screen-checker/play-1.webp
+    alt: 开始检测与保持屏幕常亮选项
+  - src: /images/screen-checker/play-2.webp
+    alt: 纯红色检测画面
+  - src: /images/screen-checker/play-3.webp
+    alt: 纯绿色检测画面
+  - src: /images/screen-checker/play-4.webp
+    alt: 纯蓝色检测画面
+  - src: /images/screen-checker/play-5.webp
+    alt: 纯黄色检测画面
+en:
+  name: Screen Checker
+  tagline: Check a display for stuck or dead pixels
+  description: Fill an LCD or OLED display with solid colors and inspect it for bright spots, dark pixels or lingering shapes. Keep the display awake while you move through the backgrounds and examine the edges and corners at your own pace.
+  badges:
+  - Pixel test
+  - Solid colors
+  - Keep awake
+  highlights:
+  - icon: layout
+    title: Full-screen colors
+    description: Use a uniform field to spot irregularities that text or pictures might hide.
+  - icon: target
+    title: Look for stuck pixels
+    description: Display solid colors one at a time to spot pixels that do not change with the background.
+  - icon: image
+    title: Check for image retention
+    description: Look for outlines of a previous status bar or icon on an even background.
+  - icon: clock
+    title: Keep the screen awake
+    description: Keep the display on while inspecting one section at a time.
+  faqs:
+  - q: How can I spot a pixel that isn’t changing?
+    a: Cycle through the full-screen colors and watch for a point that stays bright, dark or fixed on one color.
+  - q: Can the app repair image retention?
+    a: It provides uniform backgrounds for visual inspection. It does not repair the display.
+zh:
+  name: 屏幕检查器
+  tagline: 切换全屏纯色，检查 LCD 或 OLED 屏幕坏点与亮点
+  description: 让 LCD 或 OLED 屏幕铺满单一颜色，逐张切换背景，观察有没有始终不变的亮点、暗点或残留图案。检查时可让屏幕保持点亮，留出足够时间仔细查看边缘与角落。
+  badges:
+  - 全屏纯色
+  - 像素检查
+  - 保持亮屏
+  highlights:
+  - icon: layout
+    title: 全屏色块
+    description: 去掉日常界面里的文字和图案，让细小的显示差异更明显。
+  - icon: target
+    title: 像素点检查
+    description: 依次查看不同纯色背景，寻找没有随背景改变的像素点。
+  - icon: image
+    title: 残影观察
+    description: 在均匀底色上观察是否还能看到之前图标或状态栏的轮廓。
+  - icon: clock
+    title: 保持亮屏
+    description: 逐个区域查看时保持画面常亮，减少自动锁屏带来的中断。
+  faqs:
+  - q: 怎么辨认不随背景变化的像素？
+    a: 依次切换不同全屏纯色，观察同一个位置是否一直发亮、变暗或停留在一种颜色。
+  - q: 能用它修复屏幕残影吗？
+    a: 这款工具提供纯色背景帮助观察残影和异常像素，没有屏幕修复功能。

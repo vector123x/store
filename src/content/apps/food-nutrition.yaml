@@ -1,0 +1,93 @@
+category: tools
+applicationCategory: ReferenceApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/food-nutrition/icon.webp
+accent: '#45974a'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.nutrition.calculator
+    name:
+      zh: 食物营养查询
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.nutrition.calculator
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/food-nutrition/hm-1.webp
+    alt: Food library by category
+  - src: /images/food-nutrition/hm-2.webp
+    alt: Selected foods and nutrients per 100 grams
+  - src: /images/food-nutrition/hm-3.webp
+    alt: Meal energy total
+  - src: /images/food-nutrition/hm-4.webp
+    alt: Energy, protein and vitamin C breakdown
+  - src: /images/food-nutrition/hm-5.webp
+    alt: Comparing two foods by weight
+  zh:
+  - src: /images/food-nutrition/hm-1.webp
+    alt: 按类别搜索食物库
+  - src: /images/food-nutrition/hm-2.webp
+    alt: 已选食物每百克营养数据
+  - src: /images/food-nutrition/hm-3.webp
+    alt: 一餐总热量
+  - src: /images/food-nutrition/hm-4.webp
+    alt: 能量、蛋白质和维生素 C 分析
+  - src: /images/food-nutrition/hm-5.webp
+    alt: 按克重对比两种食物
+en:
+  name: Food Nutrition Guide
+  tagline: Look up nutrients in everyday foods
+  description: Look up a food and calculate the nutrients in the portion you have in mind. Compare two ingredients at the same weight to see where their energy, protein and other values differ.
+  badges:
+  - Portions
+  - Food lookup
+  - Comparison
+  highlights:
+  - icon: target
+    title: Look up a food
+    description: Open an ingredient to see its nutrient values in one place.
+  - icon: chart
+    title: Calculate a portion
+    description: Enter the weight in grams to scale the figures to one serving.
+  - icon: layout
+    title: Side-by-side comparison
+    description: Compare two foods at the same weight to see differences in energy, protein and other nutrients.
+  - icon: grid
+    title: Read the breakdown
+    description: Read the rows individually to see which values differ most.
+  faqs:
+  - q: How do I check the values for half a serving?
+    a: Open the food entry and enter the weight you actually ate in grams to scale the reference values.
+  - q: How do I compare protein without portion size skewing the result?
+    a: Use the same weight for both foods and read the protein row. You can compare energy and other nutrients the same way.
+zh:
+  name: 食物营养查询
+  tagline: 查询和对比食材营养，按食用分量计算
+  description: 查一种食物含有哪些营养成分，再把参考数值换算成实际吃的分量。想比较两种食材时，可以统一重量，逐项查看能量、蛋白质等数值的差别。
+  badges:
+  - 按克换算
+  - 食材检索
+  - 营养对比
+  highlights:
+  - icon: target
+    title: 食材查询
+    description: 从食材名称进入详情，集中查看这项食物的营养数据。
+  - icon: chart
+    title: 按克重换算
+    description: 输入实际分量，把参考数据换算成这一份的数值。
+  - icon: layout
+    title: 并排对比
+    description: 按相同克重并排比较两种食物的能量、蛋白质和其他营养成分。
+  - icon: grid
+    title: 逐项查看
+    description: 分别查看能量和各项营养成分，找出两种食物差异较大的地方。
+  faqs:
+  - q: 只吃了半份，怎样查看这一份的营养数据？
+    a: 打开食材详情，输入实际食用的克重，应用会按这个分量换算参考数据。
+  - q: 比较两种食物的蛋白质时怎样排除分量差异？
+    a: 把两种食物的重量设成一样，再对照蛋白质一栏。能量和其他成分也可以逐行比较。

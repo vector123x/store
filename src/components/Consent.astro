@@ -1,0 +1,37 @@
+---
+import { prefix, type Locale } from '../lib/catalog';
+interface Props { lang: Locale; settings?: boolean }
+const {lang, settings} = Astro.props;
+const zh = lang === 'zh';
+const label = zh ? '统计 Cookie' : 'Analytics cookies';
+---
+<section hidden id="analytics-consent" aria-label={label} data-settings={settings || undefined}
+  class:list={[settings ? 'mt-8' : 'notice sticky z-20 self-end mx-3 mb-3 sm:mx-6 sm:mb-6 max-w-sm bg-white dark:bg-darkcard border border-black/8 dark:border-white/12 rounded-2xl p-4 shadow-float']}>
+  {settings ? <>
+    <h2 class="font-semibold text-lg">{label}</h2>
+    <p class="mt-2 muted" role="status">
+      <span data-state="unset">{zh?'尚未选择，统计已关闭。':'Analytics is off until you choose.'}</span>
+      <span hidden data-state="granted">{zh?'已允许统计，可随时拒绝。':'Analytics is on. You can decline at any time.'}</span>
+      <span hidden data-state="denied">{zh?'已拒绝统计。':'Analytics is off.'}</span>
+    </p>
+  </> : <p class="text-sm leading-relaxed">
+    {zh?'允许 Google Analytics 用 Cookie 统计访问和下载点击吗？拒绝不影响下载。':'Allow Google Analytics cookies to measure page views and download clicks? Downloads work either way.'}
+    {' '}<a class="inline-block whitespace-nowrap underline muted" href={prefix(lang)+'privacy/'}>{zh?'隐私政策':'Privacy policy'}</a>
+  </p>}
+  <div class="flex mt-3 gap-2 max-w-sm">
+    {(['denied','granted'] as const).map((value,i) =>
+      <button data-choice={value} type="button" class="flex-1 rounded-full bg-black/5 dark:bg-white/10 px-3 py-2 text-sm font-medium hover:bg-black/10 dark:hover:bg-white/15">
+        {zh ? ['拒绝','允许'][i] : ['Decline','Allow'][i]}
+      </button>)}
+  </div>
+</section>
+<style>
+  .notice { bottom: max(0.75rem, env(safe-area-inset-bottom)); }
+  @media (width < 48rem) {
+    /* Keep the original store buttons clear until the compact download bar takes over. */
+    :global(body:has(#sticky[hidden])) .notice { position: static; }
+    :global(body:has(#sticky:not([hidden]))) .notice {
+      bottom: calc(4.5rem + max(0.75rem, env(safe-area-inset-bottom)));
+    }
+  }
+</style>

@@ -1,0 +1,104 @@
+---
+import { catalog, pathFor, labels, prefix, categoryPath, type Locale, type Category } from '../lib/catalog';
+import Site from '../layouts/Site.astro';
+import Card from './Card.astro';
+
+interface Props { lang: Locale; category?: Category }
+const { lang, category } = Astro.props;
+const zh = lang === 'zh';
+const all = await catalog();
+const products = category ? all.filter(app=>app.data.category===category) : all;
+const available = new Set(all.map(app=>app.data.category));
+const filters = (Object.keys(labels[lang]) as (Category|'all')[]).filter(id=>id==='all'||available.has(id));
+const path = categoryPath(category ?? 'all');
+const copy = {
+  tools: ['实用工具', '查找录音、扫码、单位换算、屏幕检测和通讯录管理工具。', 'Everyday tools', 'Record audio, scan QR codes, convert units, check your screen or organize contacts.'],
+  visual: ['摄影与视觉创作', '探索摆拍参考、照片边框、配色、数字填色和桌面组件。', 'Photography and design', 'Explore pose guides, photo borders, color palettes, coloring books and home screen widgets.'],
+  efficiency: ['效率应用', '查找表格公式、PDF 工具、专注计时器和任务管理应用。', 'Productivity apps', 'Look up formulas, work with PDFs, time a focus session or organize your tasks.'],
+  puzzle: ['益智解谜', '试试数织、滑块拼图和成语连字，也可以和朋友同屏对战。', 'Puzzles and games', 'Try nonograms, sliding puzzles, word games and challenges for two players.'],
+  life: ['生活应用', '探索睡眠记录、饮水提醒、饮食图鉴和自然科普应用。', 'Lifestyle apps', 'Browse sleep and hydration trackers, food guides and illustrated nature collections.']
+} as const;
+const heading = category ? copy[category][zh?0:2] : (zh?'把实用应用做简单':'Useful Apps, Made Simple');
+const intro = category ? copy[category][zh?1:3] : (zh?'精选效率工具、创意画室与益智解谜，适配 Android 与 HarmonyOS。':'Clean utilities, creative apps, and puzzles built for Android & HarmonyOS.');
+const title = category ? heading+' | Vector123' : zh ? 'Vector123 应用' : 'Vector123 Apps';
+const description = category ? heading+(zh?'。':' · ')+intro : zh ? '探索 Vector123 的 Android 与 HarmonyOS 应用。查看照片编辑、实用工具、效率应用与益智游戏的截图，前往 Google Play 或华为应用市场下载。' : 'Explore Vector123 apps for Android and HarmonyOS. Browse photo editors, everyday tools and puzzles with screenshots and links to Google Play and AppGallery.';
+const schema = [{ '@type': 'ItemList', name: title, numberOfItems: products.length,
+  itemListElement: products.map((app, i) => ({ '@type':'ListItem', position:i+1, name:app.data[lang].name, url:new URL(pathFor(lang,app.id),Astro.site) }))
+}];
+const placeholder = zh ? '搜索应用名称或功能…' : 'Search apps or features…';
+---
+<Site {lang} {path} {title} {description} {schema}>
+  <section class="wrap pt-24 sm:pt-28 pb-6 animate-view">
+    <div class="text-left sm:text-center max-w-4xl sm:mx-auto">
+      <h1 class="text-[clamp(1.85rem,3.6vw,3rem)] font-bold tracking-tight leading-[1.15]">{heading}</h1>
+      <p class="mt-2.5 sm:mt-4 max-w-2xl sm:mx-auto text-sm sm:text-[17px] muted leading-relaxed">{intro}</p>
+    </div>
+    <div class="mt-7 sm:mt-10 flex flex-col lg:flex-row items-stretch lg:items-center lg:justify-between gap-4">
+      <div class="flex items-center gap-2 overflow-x-auto no-scrollbar -mx-4 px-4 sm:mx-0 sm:px-0 py-1" role="group" aria-label={zh?'分类':'Category'}>
+        {filters.map(id =>
+          <a href={prefix(lang)+categoryPath(id)} data-filter={id} aria-current={id===(category??'all')?'page':undefined} class="inline-flex items-center min-h-[38px] px-4 rounded-full text-[13px] font-medium whitespace-nowrap transition-colors bg-surface dark:bg-darkcard muted border border-transparent hover:border-black/15 dark:hover:border-white/15">{labels[lang][id]}</a>)}
+      </div>
+      <div class="interactive relative w-full lg:w-72 h-10 shrink-0">
+        <svg class="size-4 muted absolute left-3 top-1/2 -translate-y-1/2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><path d="m17 17 4 4"/></svg>
+        <input type="search" autocomplete="off" spellcheck="false" placeholder={placeholder} aria-label={placeholder} class="w-full h-10 px-9 rounded-xl bg-surface dark:bg-darkcard border border-black/6 dark:border-white/8 text-sm" />
+        <button type="button" id="clear" hidden aria-label={zh?'清除搜索':'Clear search'} class="absolute right-2 top-2 size-6 rounded-full muted hover:bg-black/10 dark:hover:bg-white/10">×</button>
+      </div>
+    </div>
+    <p id="match-count" role="status" class="sr-only"></p>
+    <div id="apps" class="mt-7 sm:mt-10 border-t border-black/6 dark:border-white/8 md:border-0 md:grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+      {products.map((product,index) => <Card {product} {index} {lang}/>)}
+    </div>
+    <div id="empty" hidden class="text-center panel py-16">
+      <p class="text-sm muted">{zh?'没有找到匹配的应用':'No matching apps found.'}</p>
+      <a href={prefix(lang)} class="inline-flex items-center mt-4 h-10 px-5 rounded-xl bg-ink text-white dark:bg-white dark:text-ink text-xs font-semibold">{zh?'查看全部应用':'Show all apps'}</a>
+    </div>
+  </section>
+</Site>
+<style>
+  [data-filter][aria-current=page] {background:var(--color-ink);color:white}
+  :global(.dark) [data-filter][aria-current=page] {background:white;color:var(--color-ink)}
+</style>
+<script>
+  const input = document.querySelector('input[type=search]') as HTMLInputElement;
+  const filters = [...document.querySelectorAll<HTMLAnchorElement>('[data-filter]')];
+  const normalize = (value:string) => value.normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();
+  const cards = [...document.querySelectorAll<HTMLElement>('#apps a')].map(el=>({
+    el, search: normalize(el.dataset.search!)
+  }));
+  const clear = document.querySelector<HTMLButtonElement>('#clear')!;
+  const empty = document.querySelector<HTMLElement>('#empty')!;
+  const count = document.querySelector<HTMLElement>('#match-count')!;
+  const language = document.querySelector<HTMLAnchorElement>('[data-language]:not([aria-current])')!;
+  function update() {
+    const term = normalize(input.value);
+    let matches = 0;
+    for (const {el, search} of cards) {
+      el.hidden = !search.includes(term);
+      if (!el.hidden) matches++;
+    }
+    clear.hidden = input.value.length===0;
+    empty.hidden = matches>0;
+    count.textContent = document.documentElement.lang==='en' ? matches+(matches===1?' app':' apps') : matches+' 款应用';
+    const hash = term ? '#'+new URLSearchParams({q:input.value}).toString() : '';
+    if (location.hash!==hash) history.replaceState(history.state,'',location.pathname+location.search+hash);
+    for (const link of [...filters, language]) link.hash = hash;
+  }
+
+  function load() {
+    const params = new URLSearchParams(location.hash.slice(1));
+    input.value = params.get('q') ?? '';
+    // Existing shared links may still have a category in the fragment.
+    const legacy = filters.find(link=>link.dataset.filter===params.get('category'));
+    if (legacy && legacy.pathname!==location.pathname) {
+      params.delete('category');
+      location.replace(legacy.pathname+(params.has('q')?'#'+new URLSearchParams({q:input.value}):''));
+      return;
+    }
+    update();
+  }
+  clear.onclick=()=>{input.value='';update();input.focus()};
+  input.oninput=update;
+  addEventListener('hashchange',load);
+  addEventListener('pageshow',event=>{if(event.persisted)load()});
+  load();
+</script>

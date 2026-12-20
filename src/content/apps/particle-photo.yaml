@@ -1,0 +1,92 @@
+category: visual
+visible: true
+featured: false
+order: 0
+publishedAt: '2026-12-17'
+icon: /images/particle-photo/icon.webp
+accent: '#e3bf7d'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-17'
+    package: com.vector123.hm.particlefx
+    name:
+      zh: 粒子照片特效
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.particlefx
+    privacy: https://vector123.com/legal/particle-studio-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.0
+screenshots:
+  en:
+  - src: /images/particle-photo/hm-1.webp
+    alt: Photo transformed into particles
+  - src: /images/particle-photo/hm-2.webp
+    alt: Separating a corgi from the background
+  - src: /images/particle-photo/hm-3.webp
+    alt: Particle colors on a jellyfish
+  - src: /images/particle-photo/hm-4.webp
+    alt: Different particle styles for a photo
+  - src: /images/particle-photo/hm-5.webp
+    alt: Framed gallery poster
+  zh:
+  - src: /images/particle-photo/hm-1.webp
+    alt: 照片转为粒子效果
+  - src: /images/particle-photo/hm-2.webp
+    alt: 从背景中分离柯基主体
+  - src: /images/particle-photo/hm-3.webp
+    alt: 水母图案的粒子颜色调节
+  - src: /images/particle-photo/hm-4.webp
+    alt: 同一张照片的多种粒子风格
+  - src: /images/particle-photo/hm-5.webp
+    alt: 美术馆风格装裱海报
+en:
+  name: Particle Photo Effects
+  tagline: Turn a subject into flowing particles
+  description: Turn a portrait, pet photo or landscape into moving particles. Isolate the subject or keep the whole frame, then sweep a finger through the image to see the points scatter and spring back before saving a wallpaper or animation.
+  badges:
+  - Local cutout
+  - Particles
+  - Animation
+  highlights:
+  - icon: image
+    title: Subject or full frame
+    description: Use on-device cutout for a silhouette or include the scenery in full-frame mode.
+  - icon: sparkles
+    title: Three particle styles
+    description: Compare drifting sand, elastic point clouds and scanning waves on the same photo.
+  - icon: hand
+    title: Touch the particles
+    description: Push points aside with a swipe and watch them rebound.
+  - icon: layout
+    title: Still and moving images
+    description: Try the same cutout as a still background and as a moving stream of particles.
+  faqs:
+  - q: How can I keep the sky in a landscape effect?
+    a: Use the full-frame option to sample the whole picture. Switch to subject cutout for an isolated person or pet.
+  - q: Which effect makes particles spring back after a swipe?
+    a: Choose the interactive force field and release your finger. For a drifting edge effect, try the sand particles.
+zh:
+  name: 粒子照片特效
+  tagline: 抠出照片主体制作粒子特效，导出壁纸或动图
+  description: 从相册挑一张人像、宠物照或风景照，把原来的色彩化成会流动的粒子。可以只留下主体，也可以保留整幅画面，滑动手指拨开粒子，再把喜欢的效果做成壁纸或动图。
+  badges:
+  - 本机抠图
+  - 粒子互动
+  - 动图导出
+  highlights:
+  - icon: image
+    title: 主体与全图
+    description: 在设备上识别主体轮廓，切换全图模式就能把背景也纳入效果。
+  - icon: sparkles
+    title: 三种粒子效果
+    description: 试试流沙拖尾、弹性点云和扫描波形，对照同一张照片的不同质感。
+  - icon: hand
+    title: 指尖力场
+    description: 手指划过时拨动粒子，松开后观察它们如何回弹。
+  - icon: layout
+    title: 静态与动态导出
+    description: 同一个抠图主体可以做成静态背景，也可以变成流动的粒子动图。
+  faqs:
+  - q: 用风景照时怎样保留天空和背景？
+    a: 切换到保留全图，让整幅画面参与采样。想单独突出人物或宠物时再选智能抠主体。
+  - q: 哪种效果能让粒子被手指拨开后弹回来？
+    a: 选择交互力场，滑动手指拨动点云再松开。想要沿边缘飘散的效果可以试流沙粒子。

@@ -1,0 +1,90 @@
+category: tools
+visible: true
+featured: false
+order: 0
+publishedAt: '2022-11-18'
+icon: /images/glyphzy/icon.webp
+accent: '#f7c731'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.emoji.fancyfont.fashiontext.kaomoji
+    name:
+      en: 'Glyphzy: Nickname font & Emoji'
+      zh: 新潮文字 - 昵称字体符号、Emoji & 颜文字
+    url: https://play.google.com/store/apps/details?id=com.vector123.emoji.fancyfont.fashiontext.kaomoji
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/emoji.md
+    privacyLang: en
+    version: 1.0.4
+screenshots:
+  en:
+  - src: /images/glyphzy/play-1.webp
+    alt: Decorative lettering samples
+  - src: /images/glyphzy/play-2.webp
+    alt: Emoji search by keyword
+  - src: /images/glyphzy/play-3.webp
+    alt: Text faces made of symbols
+  - src: /images/glyphzy/play-4.webp
+    alt: Weather and zodiac symbols
+  zh:
+  - src: /images/glyphzy/play-1.webp
+    alt: 花式字母效果预览
+  - src: /images/glyphzy/play-2.webp
+    alt: 按关键词搜索表情
+  - src: /images/glyphzy/play-3.webp
+    alt: 用符号组成的颜文字
+  - src: /images/glyphzy/play-4.webp
+    alt: 天气和星座符号
+en:
+  name: Glyphzy
+  tagline: Style a nickname with decorative text
+  description: Give a game nickname, caption or social bio its own lettering. Preview your words in different styles, search for an emoji and finish the line with a symbol or kaomoji before copying it into place.
+  badges:
+  - Nicknames
+  - Emoji search
+  - Symbols
+  highlights:
+  - icon: sparkles
+    title: Preview a nickname
+    description: Try several styles for the same name before copying one into a game or social profile.
+  - icon: target
+    title: Emoji search
+    description: Find an emoji that conveys the idea behind your caption.
+  - icon: grid
+    title: Decorative characters
+    description: Separate a name from a tagline or frame a short heading with symbols.
+  - icon: hand
+    title: Text faces
+    description: Add a text face to change how a short reply reads.
+  faqs:
+  - q: Must I retype a name to try different lettering?
+    a: Enter the nickname once, compare styles and copy your choice into the game.
+  - q: How can I decorate a short bio?
+    a: Separate the name and tagline with symbols, add an emoji or text face and copy the result to your profile.
+zh:
+  name: 新潮文字
+  tagline: 组合花体字、表情和颜文字，复制个性昵称
+  description: 为游戏昵称、个人简介和配图文字挑选一套有辨识度的字形。输入文字后浏览不同样式，搜索合适的表情，再用符号或颜文字补上语气，复制到需要的地方。
+  badges:
+  - 昵称预览
+  - 表情搜索
+  - 特殊字符
+  highlights:
+  - icon: sparkles
+    title: 昵称预览
+    description: 比较同一个昵称的不同样式，复制到游戏或社交资料中。
+  - icon: target
+    title: 表情搜索
+    description: 按想表达的内容寻找表情，给一句话加上直观的提示。
+  - icon: grid
+    title: 特殊字符
+    description: 选用符号分隔昵称和签名，或给短标题加一圈装饰。
+  - icon: hand
+    title: 颜文字搭配
+    description: 用字符组成的表情点缀聊天回复，让同一句话带上不同语气。
+  faqs:
+  - q: 想试几种游戏昵称，是否需要反复输入？
+    a: 输入一次昵称就能对照不同字形，选好后复制到游戏的昵称栏。
+  - q: 个人简介里的装饰图案怎么组合？
+    a: 先用符号分隔名字和签名，再搜索合适的 Emoji 或加上颜文字，复制到个人资料中。

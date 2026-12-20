@@ -1,0 +1,99 @@
+category: puzzle
+visible: true
+featured: false
+order: 0
+publishedAt: '2026-11-28'
+icon: /images/idiom-link/icon.webp
+accent: '#4680cc'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.idiomlink
+    name:
+      en: 'IdiomLink: Chinese Word Puzzle'
+      zh: 成语连字闯关
+    url: https://play.google.com/store/apps/details?id=com.vector123.idiomlink
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/idiomlink-privacy-policy.md
+    privacyLang: en
+    version: 1.0.1
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.idiomlink
+    name:
+      zh: 成语连字闯关
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.idiomlink
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.1
+screenshots:
+  en:
+  - src: /images/idiom-link/play-1.webp
+    alt: Chapter one level two with three idioms
+  - src: /images/idiom-link/play-2.webp
+    alt: First puzzle showing the character order
+  - src: /images/idiom-link/play-3.webp
+    alt: Timed daily puzzle with five idioms
+  zh:
+  - src: /images/idiom-link/hm-1.webp
+    alt: 连接四字成语并消除方块
+  - src: /images/idiom-link/hm-2.webp
+    alt: 三级提示和撤销操作
+  - src: /images/idiom-link/hm-3.webp
+    alt: 章节与三百关选择界面
+  - src: /images/idiom-link/hm-4.webp
+    alt: 每日一题连字挑战
+  - src: /images/idiom-link/hm-5.webp
+    alt: 保存或分享通关海报
+en:
+  name: IdiomLink
+  tagline: Connect four characters to form a Chinese idiom
+  description: Trace four adjacent characters to form a Chinese idiom. Each match changes the board and brings previously separated tiles together. Clear the grid, then revisit the idioms you discovered or save favorites for later.
+  badges:
+  - Idiom game
+  - Clues
+  - Daily puzzle
+  highlights:
+  - icon: hand
+    title: Trace a phrase
+    description: Start with the first character and slide through neighboring tiles in order.
+  - icon: grid
+    title: A shifting board
+    description: When you clear an idiom, tiles fall into the empty spaces. Look again for new combinations.
+  - icon: target
+    title: Hints and undo
+    description: Reveal just the first tile or the full path, then undo a move to try another route.
+  - icon: clock
+    title: Daily puzzle
+    description: Finish the daily board and save a result poster to compare with friends.
+  faqs:
+  - q: Why can’t I connect four characters I can see?
+    a: They must be adjacent in the right order. Clear a different idiom first and look for a new path as tiles fall.
+  - q: Can I get just the first character as a hint?
+    a: Yes. Start with a first-tile hint and reveal more of the route only if needed.
+zh:
+  name: 成语连字闯关
+  tagline: 在字阵中找出成语，滑动连接四个汉字闯关
+  description: 在方格里找到相邻的汉字，按正确顺序连成四字成语。每次消除都会改变棋盘，原本隔开的字也可能落到一起。一路清空关卡，还可以把碰到的成语收藏起来慢慢复习。
+  badges:
+  - 成语连线
+  - 分级提示
+  - 每日一题
+  highlights:
+  - icon: hand
+    title: 邻格连字
+    description: 从第一个字出发，沿相邻方块依次划出完整成语。
+  - icon: grid
+    title: 变化的棋盘
+    description: 消除四字成语后，上方方块会落下，留意新出现的组合。
+  - icon: target
+    title: 分级提示与撤销
+    description: 提示可以只给起点，也能显示完整路线，走错后可以撤回重试。
+  - icon: clock
+    title: 每日一题
+    description: 完成当天题目后，把结果保存为海报，和朋友比较解法。
+  faqs:
+  - q: 看到了四个字，为什么还是连不起来？
+    a: 要按成语的正确顺序连接相邻方块。先消除别的成语，等上方方块落下后可能形成新路径。
+  - q: 卡关时能不能只提示第一个字？
+    a: 可以，分级提示能从首个方块开始，仍然找不到时再查看更完整的路线。

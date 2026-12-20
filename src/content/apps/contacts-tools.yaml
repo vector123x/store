@@ -1,0 +1,99 @@
+category: tools
+visible: true
+featured: false
+order: 0
+publishedAt: '2019-06-06'
+icon: /images/contacts-tools/icon.webp
+accent: '#4c955f'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.vcard
+    name:
+      en: Contacts Tools - Excel to VCF
+      zh: 通讯录助手 - Excel转通讯录、备份通讯录、转移联系人
+    url: https://play.google.com/store/apps/details?id=com.vector123.vcard
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/vcard-privacy-policy.md
+    privacyLang: en
+    version: 2.0.1
+  harmonyOS:
+    versionReleasedAt: '2026-12-07'
+    package: com.vector123.vcard.hm
+    name:
+      zh: 通讯录工具
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.vcard.hm
+    privacy: https://vector123.com/legal/contacts-tools-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.7
+screenshots:
+  en:
+  - src: /images/contacts-tools/play-1.webp
+    alt: Spreadsheet contact import guide
+  - src: /images/contacts-tools/play-2.webp
+    alt: People selected for import
+  - src: /images/contacts-tools/play-3.webp
+    alt: Preview of a shared name prefix
+  - src: /images/contacts-tools/play-4.webp
+    alt: Selected contacts for export
+  zh:
+  - src: /images/contacts-tools/hm-1.webp
+    alt: 从 XLS 或 XLSX 表格导入联系人
+  - src: /images/contacts-tools/hm-2.webp
+    alt: 批量导入三位联系人
+  - src: /images/contacts-tools/hm-3.webp
+    alt: 为导入的姓名统一添加前缀
+  - src: /images/contacts-tools/hm-4.webp
+    alt: 备份到手机文件夹的联系人表格
+en:
+  name: Contacts Tools
+  tagline: Import contacts from a spreadsheet
+  description: Move names, phone numbers and email addresses between a spreadsheet and your phone’s address book. Import a class list or work directory in a batch, then export a copy of your existing contacts for later reference.
+  badges:
+  - Bulk import
+  - Excel backup
+  - Contacts
+  highlights:
+  - icon: grid
+    title: Spreadsheet support
+    description: Start with an XLS or XLSX file, or back up the contacts already on your phone to an Excel sheet.
+  - icon: layout
+    title: Contact fields
+    description: Keep a person’s name, number and email in one row for a clear directory.
+  - icon: zap
+    title: Import a roster
+    description: Bring in a list without creating every address book entry by hand.
+  - icon: check
+    title: Review an export
+    description: Review exported numbers on a computer before moving to another phone.
+  faqs:
+  - q: What spreadsheet format can I use for contacts?
+    a: Use an XLS or XLSX file with each person’s name, phone number and email on the same row.
+  - q: Can I keep a copy of my phone book before switching phones?
+    a: Export the contacts to Excel and open the sheet on a computer to check the names and numbers.
+zh:
+  name: 通讯录工具
+  tagline: 从 Excel 批量读取姓名、邮箱和号码，导入通讯录
+  description: 把 Excel 表格里的姓名、手机号和电子邮箱整理到手机通讯录。换手机、整理班级名单或更新工作联系人时，可以一次处理多条记录，也能把已有联系人导出成表格留存。
+  badges:
+  - 批量导入
+  - Excel 备份
+  - 联系人管理
+  highlights:
+  - icon: grid
+    title: Excel 文件支持
+    description: 支持 XLS 和 XLSX 表格，也能将手机中已有的联系人备份到 Excel。
+  - icon: layout
+    title: 多栏联系方式
+    description: 把同一人的姓名、号码和邮箱放在一行，方便按联系人整理。
+  - icon: zap
+    title: 批量导入
+    description: 一次导入一份名单，减少在手机上逐条新建联系人的操作。
+  - icon: check
+    title: 导出核对
+    description: 将已有通讯录导出后在电脑上查看，换机前先核对关键号码。
+  faqs:
+  - q: 整理联系人要用什么表格格式？
+    a: 可以使用 XLS 或 XLSX 文件。把同一人的姓名、电话号码和邮箱放在同一行。
+  - q: 换手机前能把现有号码留一份吗？
+    a: 可以，把手机通讯录导出为 Excel，在电脑上打开表格核对联系人和号码。

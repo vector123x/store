@@ -1,0 +1,92 @@
+category: puzzle
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/slide-puzzle/icon.webp
+accent: '#927156'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.puzzlegallery.slidepuzzle
+    name:
+      zh: 滑块拼图馆
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.puzzlegallery.slidepuzzle
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/slide-puzzle/hm-1.webp
+    alt: Landscape sliding puzzle
+  - src: /images/slide-puzzle/hm-2.webp
+    alt: Cropping a personal photo for a puzzle
+  - src: /images/slide-puzzle/hm-3.webp
+    alt: Moving an entire row of tiles
+  - src: /images/slide-puzzle/hm-4.webp
+    alt: Gallery of landscape puzzles
+  - src: /images/slide-puzzle/hm-5.webp
+    alt: Resuming a saved puzzle offline
+  zh:
+  - src: /images/slide-puzzle/hm-1.webp
+    alt: 风景滑块拼图
+  - src: /images/slide-puzzle/hm-2.webp
+    alt: 裁剪自己的照片制作拼图
+  - src: /images/slide-puzzle/hm-3.webp
+    alt: 一次推动整排滑块
+  - src: /images/slide-puzzle/hm-4.webp
+    alt: 风景拼图库
+  - src: /images/slide-puzzle/hm-5.webp
+    alt: 离线继续上次的拼图进度
+en:
+  name: Sliding Puzzle Gallery
+  tagline: Turn your photos into sliding puzzles
+  description: Slide tiles into the empty space to put a picture back together. Choose a themed image or turn a photo of a trip or pet into a board. Switch to numbered tiles when you want a different kind of puzzle.
+  badges:
+  - Offline play
+  - Own photos
+  - Number tiles
+  highlights:
+  - icon: image
+    title: Use a personal photo
+    description: Crop a picture from your album before the puzzle cuts it into movable tiles.
+  - icon: grid
+    title: Two board sizes
+    description: Start on a 3×3 grid or fit smaller pieces together on a 4×4 board.
+  - icon: sparkles
+    title: Themed pictures
+    description: Choose an included image and use edges and colors as clues.
+  - icon: check
+    title: Number puzzles
+    description: Move numbered tiles through the empty space until they fall into order.
+  faqs:
+  - q: Can I crop a photo before turning it into tiles?
+    a: Yes. Frame your subject first and choose a 3×3 or 4×4 grid. The photo is processed on your device.
+  - q: What can I play without using my own pictures?
+    a: Choose a built-in picture or try the numbered puzzle and slide the tiles back into order.
+zh:
+  name: 滑块拼图馆
+  tagline: 把自己的照片做成滑块拼图，挑战数字华容道
+  description: 留出一格空位，移动相邻方块，让打乱的图片慢慢恢复原样。可以挑一张主题图，也能把自己的旅行照或宠物照变成拼图。想换个思路时，就改玩按顺序排列数字的华容道。
+  badges:
+  - 离线拼图
+  - 自选照片
+  - 数字华容道
+  highlights:
+  - icon: image
+    title: 私人照片拼图
+    description: 从相册选一张熟悉的照片，裁剪取景后再生成可移动的拼块。
+  - icon: grid
+    title: 两种盘面
+    description: 从 3×3 开始熟悉移动规则，再用 4×4 挑战更细的图片碎片。
+  - icon: sparkles
+    title: 主题图库
+    description: 从内置图片中选一幅，利用颜色和边缘判断每块应在的位置。
+  - icon: check
+    title: 数字华容道
+    description: 把图像线索换成数字顺序，利用空格调整方块的先后位置。
+  faqs:
+  - q: 照片做成拼图前能自己选择保留的区域吗？
+    a: 选中相册照片后先裁剪，让主体留在取景框内，再选 3×3 或 4×4 盘面。照片在本机处理。
+  - q: 不想用照片时还有哪些玩法？
+    a: 可以直接使用主题图库，或选数字华容道，把打乱的数字方块按顺序复原。

@@ -1,0 +1,138 @@
+---
+import Site from '../layouts/Site.astro';
+import { catalog, categoryPath, labels, prefix, pathFor, stores, type Product, type Locale } from '../lib/catalog';
+import { icons } from '../lib/highlights';
+import Gallery from './Gallery.astro';
+import StoreLinks from './StoreLinks.astro';
+interface Props {product:Product; lang:Locale}
+const {product, lang}=Astro.props;
+const {data,id}=product;
+const zh=lang==='zh';
+const {name,tagline,description,badges,highlights,faqs}=data[lang];
+const category=labels[lang][data.category];
+const images=data.screenshots[lang];
+const sources=stores(product);
+const policies = sources.slice().sort((a,b)=>Number(b.privacyLang==='en')-Number(a.privacyLang==='en'))
+  .filter((s,i,all)=>all.findIndex(other=>other.privacy===s.privacy)===i);
+const play=data.platforms.googlePlay;
+const categoryUrl=prefix(lang)+categoryPath(data.category);
+const os=sources.map(s=>s.key==='googlePlay'?'Android':'HarmonyOS');
+const related=(await catalog()).filter(item=>item.id!==id && item.data.category===data.category).slice(0,3);
+const url=new URL(pathFor(lang,id),Astro.site);
+const home=new URL(prefix(lang),Astro.site);
+const sentences = description.split(/(?<=[.!?])\s+/);
+const meta = zh ? name+'：'+description
+  : name+' — '+(sentences[0].length < 65 ? sentences.slice(0, 2).join(' ') : sentences[0]);
+const schema=[
+  { '@type':'SoftwareApplication', name, url, description, operatingSystem:os,
+    softwareVersion:sources.length===1 ? sources[0].version ?? undefined : undefined,
+    applicationCategory: data.applicationCategory ?? {visual:'MultimediaApplication',tools:'UtilitiesApplication',efficiency:'UtilitiesApplication',puzzle:'GameApplication',life:'LifestyleApplication'}[data.category],
+    image:new URL(data.icon,Astro.site),screenshot:images.map(({src})=>new URL(src,Astro.site)),
+    offers:play?.usPrice === undefined ? undefined : {
+      '@type':'Offer', url:play.url, price:play.usPrice, priceCurrency:'USD', eligibleRegion:'US'
+    },
+    installUrl:sources.map(s=>s.url), author:{'@id':new URL('#organization',Astro.site)} },
+  { '@type':'BreadcrumbList', itemListElement:[
+    {'@type':'ListItem',position:1,name:zh?'首页':'Home',item:home},
+    {'@type':'ListItem',position:2,name:category,item:new URL(categoryUrl,home)},
+    {'@type':'ListItem',position:3,name,item:url}
+  ] },
+  { '@type':'FAQPage', mainEntity:faqs.map(({q,a})=>({
+    '@type':'Question', name:q, acceptedAnswer:{'@type':'Answer',text:a}
+  })) }
+];
+const rgb=data.accent.slice(1).match(/../g)!.map(h=>parseInt(h,16)).join(',');
+---
+<Site {lang} title={name+' – '+tagline+' | Vector123'} path={'apps/'+id+'/'} description={meta} image={data.icon} {schema} detail>
+  <article class="relative isolate animate-view" style={'--app-rgb:'+rgb}>
+    <div class="detail-ambient-glow pointer-events-none absolute top-0 inset-x-0 h-[520px] sm:h-[580px] -z-10"></div>
+    <nav aria-label={zh?'当前位置':'Breadcrumb'} class="wrap pt-20 text-xs muted flex items-center gap-2">
+      <a class="hover:underline" href={prefix(lang)}>{zh?'首页':'Home'}</a> /
+      <a class="hover:underline" href={categoryUrl}>{category}</a> /
+      <span class="truncate font-medium text-ink dark:text-white">{name}</span>
+    </nav>
+    <section class="wrap pt-7 pb-10 sm:py-12">
+      <div class="flex items-center gap-4 sm:gap-5">
+        <img draggable="false" src={data.icon} alt="" width="80" height="80" class="squircle-icon size-[72px] sm:size-20" />
+        <div><h1 class="text-2xl sm:text-4xl font-bold tracking-tight leading-tight">{name}</h1>
+        <p class="text-sm sm:text-base font-medium muted mt-1">{category}</p></div>
+      </div>
+      <p class="mt-5 text-[15px] sm:text-[17px] text-ink/85 dark:text-white/85 leading-relaxed max-w-2xl">{description}</p>
+      <div class="mt-4 flex flex-wrap items-center gap-2" data-feature-badges>
+        {badges.map(label=>(
+          <span class="px-3 py-1 rounded-full text-xs font-medium bg-black/4 dark:bg-white/8 text-ink/85 dark:text-white/85 border border-black/5 dark:border-white/8">{label}</span>
+        ))}
+      </div>
+      <div id="download" class="mt-7 grid grid-cols-1 sm:flex gap-3"><StoreLinks {product} {lang}/></div>
+    </section>
+    <Gallery {lang} {images} {name}/>
+    <section class="wrap py-8 sm:py-12">
+      <h2 class="section-heading">{zh?'核心亮点':'Key Highlights'}</h2>
+      <div class="grid md:grid-cols-2 gap-4 sm:gap-5">
+        {highlights.map(({icon, title, description: detail})=>(
+          <div class="panel p-5 sm:p-6">
+            <div class="size-10 flex items-center justify-center rounded-xl mb-3.5" style={{background:"rgba(var(--app-rgb),.14)",color:data.accent}}>
+              <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={icons[icon]} />
+            </div>
+            <h3 class="text-[15px] sm:text-base font-semibold">{title}</h3>
+            <p class="mt-1.5 muted leading-relaxed text-[13px] sm:text-sm">{detail}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+    <section class="wrap py-8 sm:py-10">
+      <h2 class="section-heading">{zh?'常见问题':'Frequently Asked Questions'}</h2>
+      <div class="space-y-2.5 max-w-3xl">
+        {faqs.map(({q,a})=>(
+          <details class="group panel bg-surface/75">
+            <summary class="px-5 py-4 cursor-pointer flex items-center justify-between text-sm font-semibold list-none">
+              <span>{q}</span>
+              <svg class="size-4 muted shrink-0 ml-3 group-open:rotate-180 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <p class="px-5 pb-4 text-[13px] sm:text-sm muted leading-relaxed">{a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+    <section class="wrap pt-8 pb-6">
+      <h2 class="text-lg sm:text-xl font-bold tracking-tight mb-5">{zh?'更多应用':'More Apps'}</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 sm:gap-5">
+        {related.map(other=>(
+          <a href={pathFor(lang,other.id)} class="flex items-center gap-3.5 p-4 rounded-2xl bg-white dark:bg-darkcard hover:bg-surface/70 dark:hover:bg-[#1C1C26] border border-black/6 dark:border-white/8 hover:border-black/12 dark:hover:border-white/16 transition-all">
+            <img draggable="false" class="squircle-icon size-12 shrink-0" src={other.data.icon} width="48" height="48" loading="lazy" alt="" />
+            <div class="min-w-0">
+              <div class="font-semibold text-sm truncate">{other.data[lang].name}</div>
+              <div class="text-xs muted truncate mt-0.5">{other.data[lang].tagline}</div>
+            </div>
+          </a>
+        ))}
+      </div>
+      <div class="mt-10 pt-6 border-t border-black/6 dark:border-white/8 flex flex-wrap items-center justify-between gap-3 text-xs muted">
+        <span>{name} · {zh?'本应用适用独立隐私政策。':'Standalone privacy policy applies to this app.'}</span>
+        {policies.map(policy=><a href={policy.privacy} hreflang={policy.privacyLang} target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center gap-1 hover:text-ink dark:hover:text-white transition-colors">
+          {policies.length===1 ? (zh?'应用独立隐私政策':'App Privacy Policy') :
+            (policy.key==='googlePlay'?'Android':'HarmonyOS')+(zh?' 隐私政策':' Privacy Policy')} ↗
+        </a>)}
+      </div>
+    </section>
+  </article>
+  <div hidden id="sticky" class="md:hidden fixed bottom-0 inset-x-0 z-30 pb-safe px-3.5 pt-2">
+    <div class="flex items-center justify-between gap-2 bg-white/95 dark:bg-darkcard/95 backdrop-blur-xl border border-black/8 dark:border-white/12 shadow-float rounded-2xl p-2.5">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <img draggable="false" width="36" height="36" alt="" class="squircle-icon size-9 shrink-0" src={data.icon} />
+        <div class="min-w-0">
+          <div class="text-[13px] font-semibold truncate">{name}</div>
+          <div class="text-[11px] muted truncate">{category}</div>
+        </div>
+      </div>
+      <StoreLinks {product} {lang} compact/>
+    </div>
+  </div>
+</Site>
+<script>
+  const bar=document.querySelector<HTMLElement>('#sticky')!;
+  new IntersectionObserver(([entry])=>{
+    bar.hidden=entry.boundingClientRect.bottom>0;
+  }).observe(document.querySelector('#download')!);
+</script>

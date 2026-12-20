@@ -1,0 +1,93 @@
+category: efficiency
+applicationCategory: BusinessApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/inspection-log/icon.webp
+accent: '#405e8f'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.inspectnote
+    name:
+      zh: 巡检记录宝
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.inspectnote
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.1
+screenshots:
+  en:
+  - src: /images/inspection-log/hm-1.webp
+    alt: Inspection categories
+  - src: /images/inspection-log/hm-2.webp
+    alt: Home acceptance report
+  - src: /images/inspection-log/hm-3.webp
+    alt: Required property and inspector fields
+  - src: /images/inspection-log/hm-4.webp
+    alt: Wall condition, photo and notes
+  - src: /images/inspection-log/hm-5.webp
+    alt: Inspection template library
+  zh:
+  - src: /images/inspection-log/hm-1.webp
+    alt: 设备和工地等巡检分类
+  - src: /images/inspection-log/hm-2.webp
+    alt: 房屋验收报告
+  - src: /images/inspection-log/hm-3.webp
+    alt: 房屋和验收人等必填项
+  - src: /images/inspection-log/hm-4.webp
+    alt: 墙面状态、照片与备注
+  - src: /images/inspection-log/hm-5.webp
+    alt: 房屋验收和商铺巡检等模板
+en:
+  name: Inspection Log
+  tagline: Document inspections with annotated photos
+  description: Work through a home handover or equipment inspection item by item. Photograph an issue, mark the exact spot and add notes on site. The findings come together in a report you can sign and share.
+  badges:
+  - Offline logs
+  - Photo markup
+  - PDF reports
+  highlights:
+  - icon: layout
+    title: Start from a template
+    description: Adapt a checklist to the site by adding or removing individual items.
+  - icon: check
+    title: Record each result
+    description: Mark an item as normal or flag an issue with an attached note.
+  - icon: image
+    title: Annotate evidence
+    description: Crop a photo and circle a defect so it’s easy to locate on a return visit.
+  - icon: hand
+    title: Sign and export
+    description: Sign the completed inspection and export it as a PDF or a single long image.
+  faqs:
+  - q: How can I flag the exact location of a crack?
+    a: Flag the checklist item, crop the site photo, circle the crack and attach a note.
+  - q: Can I share the signed inspection as one image?
+    a: Yes. Add a handwritten signature and export a long image, or use a PDF for filing.
+zh:
+  name: 巡检记录宝
+  tagline: 按模板逐项巡检，标注现场照片并生成报告
+  description: 从验房到设备巡检，拿着一份清单逐项检查，在问题所在的位置拍照、画圈、写备注。现场记录会汇总到报告里，结束时签上名字，就能把结果交给相关人员。
+  badges:
+  - 离线巡检
+  - 照片标注
+  - PDF 签名
+  highlights:
+  - icon: layout
+    title: 模板建单
+    description: 选择适合现场的模板，按实际情况增删检查项目。
+  - icon: check
+    title: 逐项标记
+    description: 给检查项标明正常或异常，并把情况写进对应备注。
+  - icon: image
+    title: 照片标注
+    description: 裁剪现场照片，圈出裂缝或瑕疵，方便复查时定位。
+  - icon: hand
+    title: 签名与交付
+    description: 验收后手写签名，将巡检结果导出为 PDF 或长图。
+  faqs:
+  - q: 验房时怎么标清墙面裂缝的位置？
+    a: 在对应检查项标记异常，拍照后裁剪并圈出裂缝，把现场情况写进备注。
+  - q: 现场签字后可以把结果发成一张图片吗？
+    a: 可以，手写签名后可导出长图，正式归档也可选择 PDF。

@@ -1,0 +1,93 @@
+category: visual
+applicationCategory: DesignApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/color-studio/icon.webp
+accent: '#6685ca'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.colorstudio
+    name:
+      zh: UI配色大师
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.colorstudio
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.1
+screenshots:
+  en:
+  - src: /images/color-studio/hm-1.webp
+    alt: Primary and secondary interface colors
+  - src: /images/color-studio/hm-2.webp
+    alt: Contrast of primary colors against the background
+  - src: /images/color-studio/hm-3.webp
+    alt: Secondary color contrast and AA result
+  - src: /images/color-studio/hm-4.webp
+    alt: HSLuv color picker
+  - src: /images/color-studio/hm-5.webp
+    alt: Saved colors with hex values
+  zh:
+  - src: /images/color-studio/hm-1.webp
+    alt: 界面主色和辅助色方案
+  - src: /images/color-studio/hm-2.webp
+    alt: 背景与主色对比度
+  - src: /images/color-studio/hm-3.webp
+    alt: 辅助色对比度和 AA 检测结果
+  - src: /images/color-studio/hm-4.webp
+    alt: HSLuv 颜色调节器
+  - src: /images/color-studio/hm-5.webp
+    alt: 标有十六进制色值的颜色库
+en:
+  name: UI Color Studio
+  tagline: Build a color palette for dark interfaces
+  description: Build an interface palette and see how it looks on actual components. Start with a template, switch between light and dark themes and adjust individual values while checking the relationship between foreground and background.
+  badges:
+  - Dark themes
+  - UI previews
+  - Contrast
+  highlights:
+  - icon: palette
+    title: Theme templates
+    description: Start with a preset or generate a random theme to explore a different direction.
+  - icon: moon
+    title: Light and dark
+    description: Switch modes to see how the same palette behaves on different surfaces.
+  - icon: chart
+    title: Contrast check
+    description: Check text contrast against the background before you use the palette in a design.
+  - icon: layout
+    title: Component previews
+    description: Preview Material components to see how colors separate controls from their surroundings.
+  faqs:
+  - q: How can I see my palette on a button?
+    a: Open the Material component preview to see controls, lettering and surfaces together.
+  - q: What can I check if text looks faint in dark mode?
+    a: Compare the foreground and background colors, adjust one of them and preview the dark theme again.
+zh:
+  name: UI配色大师
+  tagline: 为深色界面生成配色，搭配应用主题色
+  description: 为应用界面挑选一整套颜色，从主色、背景到深浅主题一起预览。可以先套用模板，再切换到实际组件上查看文字和表面的搭配，逐步调整颜色数值。
+  badges:
+  - 深浅主题
+  - 组件预览
+  - 对比度
+  highlights:
+  - icon: palette
+    title: 主题起点
+    description: 从预置方案开始，也可以生成随机配色来寻找新的组合。
+  - icon: moon
+    title: 深浅主题
+    description: 切换明暗模式，观察同一组颜色在不同表面上的变化。
+  - icon: chart
+    title: 对比度检查
+    description: 查看文字与背景色的对比度，再判断配色在深色界面中是否清晰。
+  - icon: layout
+    title: 组件预览
+    description: 把主题放到 Material 组件上，查看控件之间的颜色层次。
+  faqs:
+  - q: 生成配色后，怎么知道用在按钮上是什么样？
+    a: 打开 Material 组件预览，查看按钮、文字和背景实际搭在一起的效果。
+  - q: 深色界面里的文字不清楚，先查哪里？
+    a: 用颜色对比工具查看文字和底色的对比度，调整其中一种颜色后再切回深色预览。

@@ -1,0 +1,93 @@
+category: efficiency
+applicationCategory: BusinessApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/class-hours/icon.webp
+accent: '#3f8b73'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.classhours
+    name:
+      zh: 课时有数
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.classhours
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.1
+screenshots:
+  en:
+  - src: /images/class-hours/hm-1.webp
+    alt: Remaining piano lessons
+  - src: /images/class-hours/hm-2.webp
+    alt: Recording a completed lesson
+  - src: /images/class-hours/hm-3.webp
+    alt: Calendar of attendance and leave
+  - src: /images/class-hours/hm-4.webp
+    alt: Monthly changes to lesson balances
+  - src: /images/class-hours/hm-5.webp
+    alt: Local storage and CSV export settings
+  zh:
+  - src: /images/class-hours/hm-1.webp
+    alt: 钢琴课剩余课时
+  - src: /images/class-hours/hm-2.webp
+    alt: 登记一次上课并更新余额
+  - src: /images/class-hours/hm-3.webp
+    alt: 上课和请假日历
+  - src: /images/class-hours/hm-4.webp
+    alt: 按月查看课时变动
+  - src: /images/class-hours/hm-5.webp
+    alt: 本机保存与 CSV 导出设置
+en:
+  name: Lesson Tracker
+  tagline: Track prepaid lessons
+  description: Keep a separate lesson balance for each class. Record attendance, absences and top-ups as they happen, then review the history with a teacher before paying for another block of lessons.
+  badges:
+  - Class balance
+  - Make-up lessons
+  - Statements
+  highlights:
+  - icon: layout
+    title: Separate class balances
+    description: Track swimming and music separately to see how many sessions remain in each.
+  - icon: check
+    title: Attendance and renewals
+    description: Mark absences, make-up lessons and renewals separately so the balance reflects the classes actually taken.
+  - icon: clock
+    title: Monthly history
+    description: Browse entries grouped by month and check the notes for a particular lesson.
+  - icon: chart
+    title: Share a statement
+    description: Send a summary and dated entries to the teacher to resolve discrepancies.
+  faqs:
+  - q: How should I record a missed class and its make-up?
+    a: Log the absence and the replacement lesson separately so you can check which date used a paid session.
+  - q: How can I check the balance with a teacher before renewing?
+    a: Open the course records and use the sharing option in the actions menu to send a dated statement with notes.
+zh:
+  name: 课时有数
+  tagline: 记录兴趣班上课情况，随时查看剩余课时
+  description: 给每门兴趣班单独记一本课时账。上课、请假、补课和续费都能沿时间查回原始记录，家长可以随时查看剩余节数，在续课前和老师逐笔核对。
+  badges:
+  - 课时余额
+  - 请假补课
+  - 分享对账
+  highlights:
+  - icon: layout
+    title: 分课程管理
+    description: 把游泳、乐器等不同课程分开登记，查看每门课还能上几次。
+  - icon: check
+    title: 课时变动
+    description: 分别登记请假、补课与续课，按实际消耗核对课程余额。
+  - icon: clock
+    title: 按月查记录
+    description: 按月份浏览上课明细，回看某一天的记录和备注。
+  - icon: chart
+    title: 分享对账单
+    description: 把课程汇总和按日期排列的明细发给老师，方便双方核对差异。
+  faqs:
+  - q: 请假和补课应该怎样记？
+    a: 分别登记请假和实际补课的日期，核对余额时就能看出哪次课真正消耗了课时。
+  - q: 续课前怎样和老师核对课时？
+    a: 在该课程的记录列表打开“更多操作”，选择“分享对账单”，明细按日期排列并保留备注。

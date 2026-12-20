@@ -1,0 +1,93 @@
+category: life
+applicationCategory: ReferenceApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/fresh-produce/icon.webp
+accent: '#3dad47'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-21'
+    package: com.vector123.hm.maicaibikeng
+    name:
+      zh: 买菜挑鲜记
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.maicaibikeng
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.3
+screenshots:
+  en:
+  - src: /images/fresh-produce/hm-1.webp
+    alt: Fresh food search
+  - src: /images/fresh-produce/hm-2.webp
+    alt: Beef selection guide
+  - src: /images/fresh-produce/hm-3.webp
+    alt: Checking shrimp freshness
+  - src: /images/fresh-produce/hm-4.webp
+    alt: Choosing chicken by appearance and touch
+  - src: /images/fresh-produce/hm-5.webp
+    alt: Meat, seafood and produce categories
+  zh:
+  - src: /images/fresh-produce/hm-1.webp
+    alt: 生鲜食材搜索首页
+  - src: /images/fresh-produce/hm-2.webp
+    alt: 牛肉挑选口诀
+  - src: /images/fresh-produce/hm-3.webp
+    alt: 虾的新鲜度辨别方法
+  - src: /images/fresh-produce/hm-4.webp
+    alt: 根据外观和按压手感挑鸡肉
+  - src: /images/fresh-produce/hm-5.webp
+    alt: 肉类、水产和蔬果等分类
+en:
+  name: Fresh Produce Guide
+  tagline: Choose fresh ingredients at the market
+  description: Take a produce guide to the market. Find the ingredient in front of you, read what to look for and check common buying mistakes while comparing items, even at stalls with no mobile signal.
+  badges:
+  - Offline tips
+  - Food groups
+  - Buying guide
+  highlights:
+  - icon: grid
+    title: Browse by category
+    description: Narrow the list to vegetables, fruit, meat or seafood.
+  - icon: target
+    title: What to notice
+    description: Read the visual cues for the item you’re looking at.
+  - icon: check
+    title: Common pitfalls
+    description: Review common mix-ups before comparing items at the same stall.
+  - icon: zap
+    title: Offline reference
+    description: Consult the guide in an indoor market without relying on reception.
+  faqs:
+  - q: Can I use the guide at a market with no reception?
+    a: Yes. Browse meat, seafood, vegetables or fruit offline and open the ingredient you want.
+  - q: How do I compare different-looking pieces of the same fruit?
+    a: Open the fruit entry and compare its visual cues and common pitfalls with the items at the stall.
+zh:
+  name: 买菜挑鲜记
+  tagline: 买菜时查食材新鲜特征，避开常见选购误区
+  description: 到菜场后，按眼前的食材翻看挑选要点。买水果、蔬菜、肉类或水产时，可以先了解要观察的特征，再对照常见误区，没信号的摊位前也能查。
+  badges:
+  - 离线查阅
+  - 分类选购
+  - 挑选误区
+  highlights:
+  - icon: grid
+    title: 按品类浏览
+    description: 按蔬菜、水果、肉类和水产分类，缩小查找范围。
+  - icon: target
+    title: 挑选要点
+    description: 查看当前食材的外观和新鲜度特征，方便现场逐条对照。
+  - icon: check
+    title: 常见误区
+    description: 对照挑选时容易看错的地方，再比较同一摊位的几份食材。
+  - icon: zap
+    title: 离线参考
+    description: 把挑选指南带进室内市场，网络不稳定也能翻看。
+  faqs:
+  - q: 菜市场里没信号，能查挑选方法吗？
+    a: 可以离线浏览。先按肉类、水产、蔬菜或水果缩小范围，再打开具体食材。
+  - q: 同一种水果有几种外观，应该看哪里？
+    a: 查看该水果条目里的外观特征和常见误区，再对照摊位上的实物逐项观察。

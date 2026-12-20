@@ -1,0 +1,104 @@
+category: life
+applicationCategory: EducationalApplication
+visible: true
+featured: true
+order: 3
+publishedAt: '2026-12-01'
+icon: /images/deep-sea-simulator/icon.webp
+accent: '#266a8a'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.deepseasimulator
+    name:
+      en: Deep Sea Simulator
+      zh: 深海生物模拟器
+    url: https://play.google.com/store/apps/details?id=com.vector123.deepseasimulator
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/refs/heads/master/deep-sea-simulator-privacy-policy.md
+    privacyLang: en
+    version: 1.2.0
+  harmonyOS:
+    versionReleasedAt: '2026-12-15'
+    package: com.vector123.hm.deepseasimulator
+    name:
+      zh: 深海生物模拟器
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.deepseasimulator
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.1.0
+screenshots:
+  en:
+  - src: /images/deep-sea-simulator/play-1.webp
+    alt: Barreleye fish with a transparent forehead
+  - src: /images/deep-sea-simulator/play-2.webp
+    alt: Vampire squid in the twilight zone
+  - src: /images/deep-sea-simulator/play-3.webp
+    alt: Humpback anglerfish with a glowing lure
+  - src: /images/deep-sea-simulator/play-4.webp
+    alt: Silky jellyfish during a dive
+  - src: /images/deep-sea-simulator/play-5.webp
+    alt: Yaquina grenadier at 5,000 metres
+  zh:
+  - src: /images/deep-sea-simulator/hm-1.webp
+    alt: 暮光层里的吸血鬼乌贼
+  - src: /images/deep-sea-simulator/hm-2.webp
+    alt: 前额透明的桶眼鱼
+  - src: /images/deep-sea-simulator/hm-3.webp
+    alt: 用发光诱饵捕食的约氏黑鮟鱇
+  - src: /images/deep-sea-simulator/hm-4.webp
+    alt: 暮光层中舒展的丝绸水母
+  - src: /images/deep-sea-simulator/hm-5.webp
+    alt: 模拟下潜至五千米发现亚基纳鼠尾鳕
+en:
+  name: Deep Sea Simulator
+  tagline: Explore ocean life at different depths
+  description: Descend from the surface and meet the creatures that live at different depths. Pause to explore a species in the illustrated atlas, learn how it survives and turn a favorite discovery into a poster to keep or share.
+  badges:
+  - Offline dive
+  - Bookmarks
+  - Species atlas
+  highlights:
+  - icon: hand
+    title: Explore by depth
+    description: Drag to a particular depth to see which species live there. On Android, Auto Dive can take you from one encounter to the next.
+  - icon: target
+    title: Species profiles
+    description: Search by name and compare size, habitat depth and adaptations.
+  - icon: moon
+    title: An evolving soundscape
+    description: Hear the ocean change as you descend, even offline, or mute it for a quiet dive.
+  - icon: image
+    title: A record of your finds
+    description: Bookmark species on your device and make a poster to save or share.
+  faqs:
+  - q: Do I have to dive from the surface to find one species?
+    a: No. Search the atlas by name to see its size, depth range and adaptations.
+  - q: Does the ocean audio work offline?
+    a: Yes. The dive, atlas and soundscape work offline. You can mute the sound without interrupting your dive.
+zh:
+  name: 深海生物模拟器
+  tagline: 离线探索不同水深，观察深海生物
+  description: 拖动深度尺，从海面一路下潜，看看不同水层生活着哪些生物。遇见感兴趣的物种时可以停下来翻图鉴，了解它的体型、栖息环境和生存方式，再把这次发现做成海报。
+  badges:
+  - 离线探索
+  - 物种收藏
+  - 物种图鉴
+  highlights:
+  - icon: hand
+    title: 按深度下潜
+    description: 拖动刻度，查看不同水层里的生物。Android 版还可以打开自动下潜，沿途逐一认识它们。
+  - icon: target
+    title: 深海物种图鉴
+    description: 按名称搜索生物，对照体型、栖息深度和适应环境的特征。
+  - icon: moon
+    title: 随深度变化的声景
+    description: 下潜时海洋环境音随深度变化，离线也能听，想安静时可以静音。
+  - icon: image
+    title: 收藏与海报
+    description: 收藏喜欢的物种，制作海报保存到相册，和朋友分享这次相遇。
+  faqs:
+  - q: 只想找一种深海生物，需要从海面重新下潜吗？
+    a: 不用，在图鉴按物种名搜索即可直接查看栖息深度、体型和生存特征。
+  - q: 没有网络时可以听到海洋环境音吗？
+    a: 可以。下潜、图鉴和环境音都能离线使用，想安静探索时可以随时静音。

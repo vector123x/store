@@ -1,0 +1,92 @@
+category: visual
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/face-masker/icon.webp
+accent: '#dcab43'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.facemasker
+    name:
+      zh: 合照人脸打码
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.facemasker
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/face-masker/hm-1.webp
+    alt: Face masking in a group photo
+  - src: /images/face-masker/hm-2.webp
+    alt: Manually marking missed faces
+  - src: /images/face-masker/hm-3.webp
+    alt: Five cover styles from blur to stickers
+  - src: /images/face-masker/hm-4.webp
+    alt: Batch results ready to save
+  - src: /images/face-masker/hm-5.webp
+    alt: Local processing and location removal
+  zh:
+  - src: /images/face-masker/hm-1.webp
+    alt: 合照中的人脸遮挡预览
+  - src: /images/face-masker/hm-2.webp
+    alt: 手动补选遗漏的人脸
+  - src: /images/face-masker/hm-3.webp
+    alt: 虚化和贴纸等五种遮脸效果
+  - src: /images/face-masker/hm-4.webp
+    alt: 批量处理后的待保存照片
+  - src: /images/face-masker/hm-5.webp
+    alt: 本机处理与移除位置信息说明
+en:
+  name: Group Photo Blur
+  tagline: Blur selected faces in a group photo
+  description: Review faces in a group photo before posting it. Detection runs on your device, and you choose who stays visible and who gets covered with blur or mosaic while keeping the surrounding scene intact.
+  badges:
+  - On-device
+  - Face selection
+  - Mosaic
+  highlights:
+  - icon: target
+    title: Face detection
+    description: Review detected faces, paying attention to bystanders near the edges.
+  - icon: grid
+    title: Group selection
+    description: You can mask a whole group at once or leave just one person visible. Processing stays on the device.
+  - icon: palette
+    title: Two masking styles
+    description: Choose a soft blur or a more conspicuous block mosaic.
+  - icon: image
+    title: Keep the setting
+    description: Mask selected faces while keeping the stage, background and other expressions in view.
+  faqs:
+  - q: How can I leave just my face visible in a group photo?
+    a: Check the detected faces and select everyone except yourself. Review the background for missed faces before sharing.
+  - q: Does masking require uploading the photo?
+    a: Detection and masking run on your device. Choose soft blur or a block mosaic.
+zh:
+  name: 合照人脸打码
+  tagline: 自动识别合照人脸，自选需要模糊或保留的面孔
+  description: 分享合照前，先看看画面里有哪些人需要遮挡。应用在本机找出人脸，你可以逐个决定谁保留、谁打码，再根据照片选择模糊或马赛克效果，保留周围的活动场景。
+  badges:
+  - 本机处理
+  - 人脸多选
+  - 马赛克
+  highlights:
+  - icon: target
+    title: 自动找脸
+    description: 先检查应用识别出的人脸，尤其留意合照边缘和背景中的路人。
+  - icon: grid
+    title: 多人选择
+    description: 可以批量遮挡多人，也能单独保留一个人。照片在本机处理。
+  - icon: palette
+    title: 模糊与马赛克
+    description: 需要柔和过渡时选模糊，想突出遮挡区域时改用块状马赛克。
+  - icon: image
+    title: 留住现场
+    description: 只处理选中的人脸，保留舞台、背景和其他人物的表情。
+  faqs:
+  - q: 一张合照里只想保留自己的脸，怎么做？
+    a: 先检查识别到的人脸，选中需要遮挡的其他人，留下自己的脸。分享前再检查背景有无遗漏。
+  - q: 打码时照片要上传到服务器吗？
+    a: 人脸识别和遮挡都在本机完成，可以选用柔和模糊或块状马赛克。

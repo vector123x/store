@@ -1,0 +1,104 @@
+category: life
+applicationCategory: HealthApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2026-10-31'
+icon: /images/restjot/icon.webp
+accent: '#71a7d0'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.sleeptracker
+    name:
+      en: 'RestJot: Sleep Diary & Tracker'
+      zh: 睡眠记录：睡眠日记与作息分析
+    url: https://play.google.com/store/apps/details?id=com.vector123.sleeptracker
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/restjot-privacy-policy.md
+    privacyLang: en
+    version: 1.2.1
+  harmonyOS:
+    versionReleasedAt: '2026-12-08'
+    package: com.vector123.hm.sleep_tracker
+    name:
+      zh: 睡眠记录
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.sleep_tracker
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.2.1
+screenshots:
+  en:
+  - src: /images/restjot/play-1.webp
+    alt: Sleep and wake times
+  - src: /images/restjot/play-2.webp
+    alt: Trends in sleep duration, bedtime and ratings
+  - src: /images/restjot/play-3.webp
+    alt: Sleep rating and notes
+  - src: /images/restjot/play-4.webp
+    alt: Pro reports for seven and thirty days
+  - src: /images/restjot/play-5.webp
+    alt: Seven-day goal tracking
+  zh:
+  - src: /images/restjot/hm-1.webp
+    alt: 入睡与起床时间记录
+  - src: /images/restjot/hm-2.webp
+    alt: 近七天睡眠趋势
+  - src: /images/restjot/hm-3.webp
+    alt: 睡眠评分和感受标记
+  - src: /images/restjot/hm-4.webp
+    alt: 专业版周月睡眠总结
+  - src: /images/restjot/hm-5.webp
+    alt: 从一个目标开始调整作息
+en:
+  name: RestJot
+  tagline: Log sleep times and naps
+  description: Keep a manual sleep journal for nights and naps. Start an entry at bedtime or add it in the morning, rate how you felt and tag details such as coffee or exercise. Review your recorded schedule and ratings over time.
+  badges:
+  - Sleep diary
+  - Nap log
+  - Charts
+  highlights:
+  - icon: moon
+    title: Nights and naps
+    description: Record main sleep and daytime naps separately with their own start and end times.
+  - icon: layout
+    title: Add context later
+    description: Add a missed entry later and use tags to compare nights with different routines.
+  - icon: chart
+    title: Sleep charts
+    description: Review separate charts for duration, bedtime and your own ratings.
+  - icon: target
+    title: Duration goals
+    description: Choose a duration goal and compare it with the records you entered.
+  faqs:
+  - q: Can I add last night if I forgot to start a record?
+    a: Yes. Enter bedtime and wake time afterward or correct them in history. The charts use the times you record.
+  - q: How do I keep naps separate from nighttime sleep?
+    a: Log a nap separately from main sleep, with its own times, optional rating and tags.
+zh:
+  name: 睡眠记录
+  tagline: 记录夜间睡眠与小睡，评价睡眠质量并查看趋势
+  description: 手动记下每晚的入睡和起床时间，把午睡单独记录。醒来后给这一觉打个分，添上咖啡、运动或压力等标签，再从一段时间的图表里回看作息和主观感受的变化。
+  badges:
+  - 手动睡眠日记
+  - 小睡记录
+  - 作息图表
+  highlights:
+  - icon: moon
+    title: 夜间睡眠与小睡
+    description: 把主要睡眠和白天的小睡分开登记，保留各自的起止时间。
+  - icon: layout
+    title: 补记与标签
+    description: 可以补录睡眠，添加影响标签，比较不同作息下的睡眠情况。
+  - icon: chart
+    title: 作息图表
+    description: 分别查看睡眠时长、就寝时间和自评分数的走势。
+  - icon: target
+    title: 时长目标
+    description: 设定想达到的睡眠时长，对照已记录的数据查看进度。
+  faqs:
+  - q: 昨晚忘记开始记录，还能补上吗？
+    a: 可以手动填写入睡和起床时间，也能在历史记录里改正。应用按你录入的时间统计。
+  - q: 午休会和晚上的主睡眠混在一起吗？
+    a: 可以单独记录小睡和主睡眠，各自保留开始与结束时间，再按需要填写自评和标签。

@@ -1,0 +1,92 @@
+category: tools
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/wifi-qr/icon.webp
+accent: '#6685ca'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.wifiqrcode
+    name:
+      zh: WiFi二维码轻连
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.wifiqrcode
+    privacy: https://vector123.com/legal/wifi-qrcode-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/wifi-qr/hm-1.webp
+    alt: Turning Wi-Fi details into a QR code
+  - src: /images/wifi-qr/hm-2.webp
+    alt: Adding a network logo
+  - src: /images/wifi-qr/hm-3.webp
+    alt: Saved network list
+  - src: /images/wifi-qr/hm-4.webp
+    alt: Image and A4 PDF preview
+  - src: /images/wifi-qr/hm-5.webp
+    alt: Offline generation and local storage
+  zh:
+  - src: /images/wifi-qr/hm-1.webp
+    alt: 用无线网络信息生成二维码
+  - src: /images/wifi-qr/hm-2.webp
+    alt: 添加网络专属标志
+  - src: /images/wifi-qr/hm-3.webp
+    alt: 已保存的常用网络
+  - src: /images/wifi-qr/hm-4.webp
+    alt: 图片和 A4 文档分享预览
+  - src: /images/wifi-qr/hm-5.webp
+    alt: 离线生成与本地存储说明
+en:
+  name: WiFi QR Code
+  tagline: Share Wi-Fi access with a QR code
+  description: Turn guest network details into a Wi-Fi card visitors can scan on a compatible device. Share an image at home or preview a printable A4 PDF for a café counter, reception desk or guest room.
+  badges:
+  - A4 print
+  - Guest cards
+  - Custom logo
+  highlights:
+  - icon: grid
+    title: Network options
+    description: Enter the network details and choose WPA/WPA2, WEP, an open network or a hidden SSID.
+  - icon: image
+    title: Code or guest card
+    description: Export a standalone code or include the network name and scanning instructions.
+  - icon: sparkles
+    title: Add a logo
+    description: Choose an image from your gallery to identify the venue on the card.
+  - icon: layout
+    title: Preview an A4 PDF
+    description: Preview the printable page before placing a Wi-Fi card at a front desk or in a guest room.
+  faqs:
+  - q: What should I export for a guesthouse reception desk?
+    a: Preview the portrait A4 PDF and print it from a device that supports PDFs. For an individual guest you can share a card image.
+  - q: Can I make a code for a hidden or open network?
+    a: Select the hidden or open network option when creating the code. Connection support depends on the scanning device.
+zh:
+  name: WiFi二维码轻连
+  tagline: 将 WiFi 信息生成二维码，导出图片或 A4 提示卡
+  description: 把访客网络的名称和密码做成一张可扫码的 WiFi 提示卡。家里来客时可以直接分享图片，民宿、咖啡店或前台则能先预览排版，再导出 A4 PDF 打印摆放。
+  badges:
+  - A4 打印
+  - 访客提示卡
+  - 自定义标志
+  highlights:
+  - icon: grid
+    title: 多种网络设置
+    description: 填写网络名称与密码，按需选择 WPA/WPA2、WEP、无密码或隐藏网络。
+  - icon: image
+    title: 二维码与提示卡
+    description: 只导出高清二维码，或附上网络名称与扫码说明做成完整卡片。
+  - icon: sparkles
+    title: 自定义标志
+    description: 从相册选择店铺标志，给访客卡片加上容易识别的图案。
+  - icon: layout
+    title: A4 打印预览
+    description: 导出前先预览整张 A4 页面，打印后可放在前台或客房。
+  faqs:
+  - q: 想把访客 WiFi 放在民宿前台，导出哪种文件？
+    a: 选择 A4 纵向 PDF，预览整页后交给支持 PDF 的设备打印。只发给单个访客时也可以分享提示卡图片。
+  - q: 隐藏网络或没有密码的网络也能制码吗？
+    a: 生成时可以选择隐藏网络或无密码选项。扫码连接还取决于访客设备是否支持对应类型。

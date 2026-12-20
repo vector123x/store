@@ -1,0 +1,95 @@
+category: visual
+applicationCategory: DesktopEnhancementApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2025-02-03'
+icon: /images/widgetora/icon.webp
+accent: '#3a776f'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.pixmoji
+    name:
+      en: Widgetora:Emoji & Photo Widget
+      zh: Widgetora：表情小组件与桌面美化
+    url: https://play.google.com/store/apps/details?id=com.vector123.pixmoji
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/pixmoji-widgets-privacy-policy.md
+    privacyLang: en
+    version: 1.6.4
+screenshots:
+  en:
+  - src: /images/widgetora/play-1.webp
+    alt: Counters and date widgets
+  - src: /images/widgetora/play-2.webp
+    alt: Tilted portrait photo widget
+  - src: /images/widgetora/play-3.webp
+    alt: Quote and sticky note widgets
+  - src: /images/widgetora/play-4.webp
+    alt: Two puppies in a photo frame
+  - src: /images/widgetora/play-5.webp
+    alt: QR code on the home screen
+  zh:
+  - src: /images/widgetora/play-1.webp
+    alt: 桌面计数与日期组件
+  - src: /images/widgetora/play-2.webp
+    alt: 倾斜的人像照片组件
+  - src: /images/widgetora/play-3.webp
+    alt: 语录与便签组件
+  - src: /images/widgetora/play-4.webp
+    alt: 相框中的两只小狗
+  - src: /images/widgetora/play-5.webp
+    alt: 桌面二维码组件
+en:
+  name: Widgetora
+  tagline: Design an emoji or photo widget
+  description: Personalize your Android home screen with framed photos, emoji, notes and upcoming dates. Give a snapshot a retro frame, pick up colors from the picture and leave a small space for a reminder you want to see today.
+  badges:
+  - Retro frames
+  - Emoji avatars
+  - Notes
+  highlights:
+  - icon: sparkles
+    title: Emoji and avatars
+    description: Frame an emoji or personal avatar in a shape that suits your mood.
+  - icon: image
+    title: Retro photo frames
+    description: Combine vintage frames with colors sampled from a snapshot.
+  - icon: clock
+    title: Special dates
+    description: Put a countdown beside a favorite photo to keep an upcoming event in sight.
+  - icon: layout
+    title: Quotes and notes
+    description: Keep a favorite line or a quick note in view on the home screen.
+  faqs:
+  - q: How can I match a photo widget to my home screen?
+    a: Choose a snapshot, try a retro frame and use colors extracted from the photo to coordinate the look.
+  - q: Can I leave my own message beside a photo?
+    a: Add a sticky note with a personal reminder or place a quote card beside a countdown.
+zh:
+  name: Widgetora
+  tagline: 用表情和照片装饰桌面，添加倒计时小组件
+  description: 用照片、表情和便签布置 Android 主屏幕，把值得期待的日子也放到眼前。可以给一张照片套上复古相框，搭配从画面提取的颜色，再留出一格记录今天想做的事。
+  badges:
+  - 复古相框
+  - 表情头像
+  - 桌面便签
+  highlights:
+  - icon: sparkles
+    title: 表情与头像
+    description: 用不同形状的组件展示表情或个人头像，随心情换一换。
+  - icon: image
+    title: 复古相框
+    description: 搭配相框和照片取色，让桌面上的图片与壁纸色调更协调。
+  - icon: clock
+    title: 纪念日与倒数
+    description: 把活动倒计时放在照片旁边，在桌面上查看剩余天数。
+  - icon: layout
+    title: 每日短句和便签
+    description: 把喜欢的话或随手写下的备忘放在经常看到的位置。
+  faqs:
+  - q: 怎样让照片组件和桌面颜色更搭？
+    a: 选一张照片并试用复古相框，再利用照片取色调整整体色调。
+  - q: 除了照片，能不能在桌面留一句自己的话？
+    a: 可以添加便签写下自己的提醒，或放一张短句卡片，和倒计时组件搭配。

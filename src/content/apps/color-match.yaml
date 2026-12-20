@@ -1,0 +1,93 @@
+category: visual
+applicationCategory: DesignApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/color-match/icon.webp
+accent: '#dfa68e'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.colormatch
+    name:
+      zh: 配色有方
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.colormatch
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.5
+screenshots:
+  en:
+  - src: /images/color-match/hm-1.webp
+    alt: Color scheme inspiration
+  - src: /images/color-match/hm-2.webp
+    alt: Palettes for outfits, interiors and presentations
+  - src: /images/color-match/hm-3.webp
+    alt: Hex values and suggested color proportions
+  - src: /images/color-match/hm-4.webp
+    alt: Palette extracted from a picture
+  - src: /images/color-match/hm-5.webp
+    alt: Manual palette adjustment
+  zh:
+  - src: /images/color-match/hm-1.webp
+    alt: 配色灵感首页
+  - src: /images/color-match/hm-2.webp
+    alt: 穿搭、家居与演示文稿配色分类
+  - src: /images/color-match/hm-3.webp
+    alt: 色卡的十六进制色值与搭配比例
+  - src: /images/color-match/hm-4.webp
+    alt: 从图片提取色卡
+  - src: /images/color-match/hm-5.webp
+    alt: 手动调整颜色与比例
+en:
+  name: Color Combinations
+  tagline: Explore color combinations for everyday projects
+  description: Browse 300 color combinations for outfits, rooms, slides and other everyday projects. Choose a use first, then compare muted Morandi tones, traditional Chinese colors and creamy neutrals to see how the swatches work together.
+  badges:
+  - 300 palettes
+  - Use cases
+  - Chinese colors
+  highlights:
+  - icon: target
+    title: Start with a project
+    description: Search by use case to find a palette for a room, a poster or a notebook spread.
+  - icon: palette
+    title: Compare moods
+    description: Compare a muted palette with a festive one for the same poster.
+  - icon: grid
+    title: See colors together
+    description: View swatches side by side to choose a base and a smaller accent.
+  - icon: layout
+    title: From slides to outfits
+    description: Use the same light and dark pairing for a slide heading or a layered outfit.
+  faqs:
+  - q: How do I pick a background and accent for slides?
+    a: Browse slide palettes with distinct light and dark shades. Try a light base, dark text and a small accent.
+  - q: Which projects are covered besides outfits?
+    a: Browse room decor, posters, journals and holidays, or explore styles such as Morandi and creamy neutrals.
+zh:
+  name: 配色有方
+  tagline: 浏览莫兰迪和国风色卡，为穿搭或演示文稿选色
+  description: 挑选衣服、布置房间或者做一页演示文稿时，可以从 300 组配色里找参考。先按用途缩小范围，再比较莫兰迪、国风和奶油色等风格，看看几种颜色放在一起的效果。
+  badges:
+  - 300 组配色
+  - 场景选色
+  - 国风色卡
+  highlights:
+  - icon: target
+    title: 按场景找色
+    description: 按用途查找家居、海报封面或手帐配色，比较不同风格的色卡。
+  - icon: palette
+    title: 风格对照
+    description: 用低饱和色和明快节日色分别想象同一张海报的气氛。
+  - icon: grid
+    title: 成组色卡
+    description: 同时查看一组色块，先定大面积底色，再找点缀色。
+  - icon: layout
+    title: 从屏幕到日常
+    description: 把色卡里的深浅关系用在标题与底色，或照着搭配外套和内搭。
+  faqs:
+  - q: 做演示文稿时怎样选底色和强调色？
+    a: 先看 PPT 分类，选一组深浅有区别的色卡。试着用浅色铺底、深色排文字，少量点缀另一种颜色。
+  - q: 除了穿搭还能按哪些场景查找？
+    a: 可以按家居、海报、手帐和节日等用途浏览，也能按莫兰迪或奶油风等风格找配色。

@@ -1,0 +1,89 @@
+category: tools
+applicationCategory: HealthApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/bmi-calculator/icon.webp
+accent: '#94c4db'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.bmi
+    name:
+      zh: BMI轻测
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.bmi
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.1
+screenshots:
+  en:
+  - src: /images/bmi-calculator/hm-1.webp
+    alt: Age, height and weight inputs
+  - src: /images/bmi-calculator/hm-2.webp
+    alt: BMI result and weight range
+  - src: /images/bmi-calculator/hm-3.webp
+    alt: Weight classifications on the results screen
+  - src: /images/bmi-calculator/hm-4.webp
+    alt: Dated BMI measurements
+  zh:
+  - src: /images/bmi-calculator/hm-1.webp
+    alt: 年龄、身高与体重输入界面
+  - src: /images/bmi-calculator/hm-2.webp
+    alt: BMI 计算结果和体重范围
+  - src: /images/bmi-calculator/hm-3.webp
+    alt: 结果页中的体重分级表
+  - src: /images/bmi-calculator/hm-4.webp
+    alt: 按日期排列的 BMI 测量记录
+en:
+  name: BMI Calculator
+  tagline: Calculate body mass index
+  description: Enter your height and weight to calculate body mass index and see where the result falls on a reference chart. Use the units from your own records and read the range labels alongside the number.
+  badges:
+  - Unit options
+  - BMI calculator
+  - Range chart
+  highlights:
+  - icon: zap
+    title: Two measurements
+    description: Get the index from height and weight without working through the formula yourself.
+  - icon: layout
+    title: Flexible units
+    description: Switch between metric units and feet, inches and pounds without converting by hand.
+  - icon: chart
+    title: Reference ranges
+    description: Compare the result with the boundaries of each band on the chart.
+  - icon: target
+    title: Read the labels
+    description: Read the category beside the number to understand how the app groups results.
+  faqs:
+  - q: Do I need to convert feet and pounds first?
+    a: No. Enter feet and inches with pounds, or use centimeters and kilograms.
+  - q: Where can I see the range for my BMI?
+    a: Find your calculated value on the reference chart and read the category beside its range.
+zh:
+  name: BMI轻测
+  tagline: 输入身高体重，计算 BMI 并查看参考范围
+  description: 输入身高和体重，查看身体质量指数及其在参考表中的位置。身高和体重可以沿用手边记录的单位，算完也能对照数值区间，了解页面上分级标签的含义。
+  badges:
+  - 单位切换
+  - BMI 计算
+  - 区间对照
+  highlights:
+  - icon: zap
+    title: 两项输入
+    description: 填入身高与体重后直接查看计算结果，省去手动换算和列式。
+  - icon: layout
+    title: 公制与英制
+    description: 支持厘米、英尺和英寸，以及千克和磅，无需手动换算。
+  - icon: chart
+    title: 区间对照
+    description: 将结果和表内各档的上下限放在一起看，了解它靠近哪条分界线。
+  - icon: target
+    title: 分级说明
+    description: 结合数值对应的分类和说明，了解应用如何标注这一档结果。
+  faqs:
+  - q: 身高用英尺、体重用磅，要先换算吗？
+    a: 不用，选择英尺与英寸并用磅填写体重即可。也可以输入厘米和千克。
+  - q: 怎样看计算出的 BMI 落在哪个范围？
+    a: 把结果与参考表中各区间的上下限对照，查看应用标出的对应分类。

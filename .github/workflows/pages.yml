@@ -1,0 +1,65 @@
+name: Cloudflare Pages
+
+on:
+  push:
+    branches: [preview, main]
+    paths-ignore:
+      - '**/*.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: store-pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'vector123x/store' && (github.ref == 'refs/heads/preview' || github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: ${{ github.ref_name == 'main' && 'production' || 'preview' }}
+      url: ${{ github.ref_name == 'main' && 'https://store.vector123.com' || 'https://preview.vector123-store-live.pages.dev' }}
+    env:
+      CF_PAGES: '1'
+      CF_PAGES_BRANCH: ${{ github.ref_name }}
+      ASTRO_TELEMETRY_DISABLED: '1'
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - run: npm ci --no-audit --no-fund
+      - run: npm run check
+      - run: npm run build
+      - run: npm test
+      - name: Install Wrangler
+        run: npm install --prefix "$RUNNER_TEMP/pages-cli" --no-audit --no-fund wrangler@4.176.0
+      - name: Check destination and deploy
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        shell: bash
+        run: |
+          : "${CLOUDFLARE_ACCOUNT_ID:?Set the GitHub Actions account variable}"
+          : "${CLOUDFLARE_API_TOKEN:?Set the GitHub Actions deployment secret}"
+          # Reject re-runs of an obsolete commit and changes to the Pages target.
+          test "$(git ls-remote --exit-code origin "$GITHUB_REF" | cut -f1)" = "$GITHUB_SHA"
+          project=$(jq -er '.name | select(. == "vector123-store-live")' wrangler.jsonc)
+          curl --fail --silent --show-error \
+            -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+            "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/$project" |
+            jq -e --arg project "$project" '
+              .success and .result.name == $project and
+              .result.production_branch == "main" and
+              (.result.domains | index("store.vector123.com") != null)'
+          "$RUNNER_TEMP/pages-cli/node_modules/.bin/wrangler" pages deploy dist \
+            --project-name="$project" --branch="$CF_PAGES_BRANCH" --commit-hash="$GITHUB_SHA"
+      - name: Verify the published site
+        run: node scripts/check-deploy.mjs

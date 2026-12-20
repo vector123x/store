@@ -1,0 +1,93 @@
+category: efficiency
+applicationCategory: UtilitiesApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2026-04-19'
+icon: /images/today-tasks/icon.webp
+accent: '#4c91e3'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-04-19'
+    package: com.vector123.hm.todaytasks
+    name:
+      zh: 今日事ToDo
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.todaytasks
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.0
+screenshots:
+  en:
+  - src: /images/today-tasks/hm-1.webp
+    alt: Task list with meeting notes and email
+  - src: /images/today-tasks/hm-2.webp
+    alt: Today’s completed tasks
+  - src: /images/today-tasks/hm-3.webp
+    alt: Completion trends by day
+  - src: /images/today-tasks/hm-4.webp
+    alt: High-priority task breakdown
+  - src: /images/today-tasks/hm-5.webp
+    alt: Data backup and restore options
+  zh:
+  - src: /images/today-tasks/hm-1.webp
+    alt: 整理会议记录和回复邮件等任务
+  - src: /images/today-tasks/hm-2.webp
+    alt: 今日已完成事项统计
+  - src: /images/today-tasks/hm-3.webp
+    alt: 每日任务趋势
+  - src: /images/today-tasks/hm-4.webp
+    alt: 高优先级事项完成情况
+  - src: /images/today-tasks/hm-5.webp
+    alt: 数据备份与恢复选项
+en:
+  name: Today ToDo
+  tagline: Organize today’s to-do list
+  description: List today’s tasks, mark their priorities and check them off as you go. See what’s still open at the end of the day, then compare daily completions across the past week and review the highest-priority work.
+  badges:
+  - Priorities
+  - Daily progress
+  - Weekly trends
+  highlights:
+  - icon: zap
+    title: Capture a task
+    description: Add an item as it comes to mind and tick it off when finished.
+  - icon: target
+    title: Three priority levels
+    description: Mark tasks high, medium or low and review how high-priority items went.
+  - icon: chart
+    title: Daily and weekly charts
+    description: See today’s completion ratio in a pie chart and seven days of counts on a line graph.
+  - icon: moon
+    title: Light and dark modes
+    description: Use the light theme at your desk and switch to dark mode when reviewing the list at night.
+  faqs:
+  - q: How do I flag an urgent task added during the day?
+    a: Add the task with high priority. Its progress is also included in the separate high-priority chart.
+  - q: How does today’s percentage differ from the weekly trend?
+    a: The pie chart shows today’s completed and open tasks. The line graph shows how many you finished each day over seven days.
+zh:
+  name: 今日事ToDo
+  tagline: 列出当天待办，勾选完成事项并查看剩余任务
+  description: 早上把今天要做的事列出来，按轻重缓急标上优先级，做完一项勾掉一项。晚上回看完成比例和还没处理的重点，再从一周的趋势里了解自己每天完成了多少事。
+  badges:
+  - 三级优先级
+  - 每日进度
+  - 每周趋势
+  highlights:
+  - icon: zap
+    title: 快速添加
+    description: 事情刚想到就记进今天的清单，完成后直接勾选。
+  - icon: target
+    title: 三级优先级
+    description: 用高、中、低标记任务，单独查看高优先级事项的完成表现。
+  - icon: chart
+    title: 每日与每周图表
+    description: 用饼图看今天的完成率，用折线图看近七天每天完成的数量。
+  - icon: moon
+    title: 深浅模式
+    description: 白天查看任务时使用浅色界面，夜间复盘时可切换为深色模式。
+  faqs:
+  - q: 临时多了一件急事，怎样避免淹没在清单里？
+    a: 快速添加任务并选择高优先级，回顾时还可以单独查看高优先级任务统计。
+  - q: 今天的完成率和一周趋势有什么区别？
+    a: 饼图显示今天已完成和未完成任务的比例，折线图显示近七天每日完成的数量。

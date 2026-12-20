@@ -1,0 +1,94 @@
+category: visual
+visible: true
+featured: false
+order: 0
+publishedAt: '2021-01-01'
+icon: /images/txt2img/icon.webp
+accent: '#f5d526'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.texttoimage.txt2img
+    name:
+      en: 'Txt2Img - Generate text cards '
+      zh: 秀字图说 - 文字转图片，生成壁纸和卡片、正方形文字图片，防
+    url: https://play.google.com/store/apps/details?id=com.vector123.texttoimage.txt2img
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/texttoimage-privacy-policy.md
+    privacyLang: en
+    version: 1.2.11
+screenshots:
+  en:
+  - src: /images/txt2img/play-1.webp
+    alt: Multicolored text on black
+  - src: /images/txt2img/play-2.webp
+    alt: Black text on a yellow background
+  - src: /images/txt2img/play-3.webp
+    alt: White greeting on a red card
+  - src: /images/txt2img/play-4.webp
+    alt: Repeating diagonal watermark
+  - src: /images/txt2img/play-5.webp
+    alt: Dots and lines over colored text
+  zh:
+  - src: /images/txt2img/zh-1.webp
+    alt: 黑底彩色文字图片
+  - src: /images/txt2img/zh-2.webp
+    alt: 黄色背景的文字壁纸
+  - src: /images/txt2img/zh-3.webp
+    alt: 红底白字祝福贺卡
+  - src: /images/txt2img/zh-4.webp
+    alt: 斜向重复的文字水印
+  - src: /images/txt2img/zh-5.webp
+    alt: 文字图片上的点线干扰效果
+en:
+  name: Txt2Img
+  tagline: Turn words into shareable images
+  description: Turn a line from the clipboard or an entire passage into an image. Choose the type, size and background for a quote card, greeting or phone wallpaper, or keep a longer text together in one scrollable picture.
+  badges:
+  - Long images
+  - Type styling
+  - Attribution
+  highlights:
+  - icon: hand
+    title: Write or paste
+    description: Write an original line or bring in a finished passage from the clipboard.
+  - icon: palette
+    title: Type and background
+    description: Try different fonts, sizes and color combinations for a readable image.
+  - icon: layout
+    title: Cards and long reads
+    description: Create a square quote card or keep a longer passage together in a single vertical image.
+  - icon: image
+    title: Add attribution
+    description: Add a source watermark before saving or sharing the image.
+  faqs:
+  - q: Can I keep a long passage in a single image?
+    a: Paste the passage into a tall layout and adjust the type size and background before saving.
+  - q: How do I credit the author on a quote card?
+    a: Add the author or source as watermark text and check its placement against the main copy before saving.
+zh:
+  name: 秀字图说
+  tagline: 把一段文字做成卡片、壁纸或长图
+  description: 把剪贴板里的一句话或一整篇文字排成图片。换字体、调字号和背景色，短句可以做成头像、贺卡或手机壁纸，较长的段落则可以排成方便连续阅读的长图。
+  badges:
+  - 文字长图
+  - 字体排版
+  - 来源水印
+  highlights:
+  - icon: hand
+    title: 输入与粘贴
+    description: 直接写下想法，或把已经整理好的文字从剪贴板贴入。
+  - icon: palette
+    title: 字体和底色
+    description: 调整字体、字号、文字色和背景色，比较标题与正文的清晰度。
+  - icon: layout
+    title: 短句与长文
+    description: 把短句排成方形卡片，或把长段文字放在一张竖图中。
+  - icon: image
+    title: 署名与分享
+    description: 给图片加上来源水印，保存到相册或分享给朋友。
+  faqs:
+  - q: 一整段文章能做成一张可滚动阅读的图片吗？
+    a: 可以把长文粘贴进来，使用竖向长图排版，按阅读需要调整字号和底色后保存。
+  - q: 分享语录卡时怎么注明出处？
+    a: 把作者或来源放进水印文字中，在保存图片前检查它和正文的位置。

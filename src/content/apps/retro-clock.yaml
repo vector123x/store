@@ -1,0 +1,94 @@
+category: tools
+visible: true
+featured: false
+order: 0
+publishedAt: '2023-01-21'
+icon: /images/retro-clock/icon.webp
+accent: '#4b47e3'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.retroclock.digitalclockforoldphones
+    name:
+      en: 'Retro Clock: Digital Clock'
+      zh: 复古时钟 - 准点语音报时、数字时钟、床头钟摆、旧手机时钟
+    url: https://play.google.com/store/apps/details?id=com.vector123.retroclock.digitalclockforoldphones
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/retro-clock-privacy-policy.md
+    privacyLang: en
+    version: 1.1.6
+screenshots:
+  en:
+  - src: /images/retro-clock/play-1.webp
+    alt: Dark clock with a green insect
+  - src: /images/retro-clock/play-2.webp
+    alt: Sage green clock with a cookie
+  - src: /images/retro-clock/play-3.webp
+    alt: Pale pink clock with a patio umbrella
+  - src: /images/retro-clock/play-4.webp
+    alt: Red clock with an ice cream cone
+  - src: /images/retro-clock/play-5.webp
+    alt: Purple clock with a cactus
+  zh:
+  - src: /images/retro-clock/play-1.webp
+    alt: 深色时钟与绿色昆虫图案
+  - src: /images/retro-clock/play-2.webp
+    alt: 绿色时钟与饼干图案
+  - src: /images/retro-clock/play-3.webp
+    alt: 粉色时钟与遮阳伞
+  - src: /images/retro-clock/play-4.webp
+    alt: 红色时钟与冰淇淋
+  - src: /images/retro-clock/play-5.webp
+    alt: 紫色时钟与仙人掌
+en:
+  name: Retro Clock
+  tagline: Turn a spare phone into a desk clock
+  description: Give an old phone a new job as a full-screen desk clock. Stand it upright or lay it sideways, pick a time format and add a traditional tick or spoken half-hour announcements if you like an audible cue.
+  badges:
+  - Voice alerts
+  - Portrait & landscape
+  - Digital clock
+  highlights:
+  - icon: layout
+    title: Portrait or landscape
+    description: Fit the clock to an upright stand or a wide shelf.
+  - icon: clock
+    title: Two time formats
+    description: Choose a 12-hour or 24-hour readout to match your routine.
+  - icon: zap
+    title: Half-hour announcements
+    description: Set an old phone on your desk and use spoken time reminders without picking it up.
+  - icon: sparkles
+    title: A familiar tick
+    description: Pair the digital face with the sound of a traditional ticking clock.
+  faqs:
+  - q: How often can the clock announce the time?
+    a: Spoken reminders run every half hour. You can also turn on a traditional ticking sound.
+  - q: Can I use a 24-hour clock in landscape mode?
+    a: Yes. The clock supports either orientation and lets you choose a 12-hour or 24-hour display.
+zh:
+  name: 复古时钟
+  tagline: 把旧手机变成桌面数字钟，按需开启语音报时
+  description: 给闲置手机找个新用途，把它变成一只全屏数字钟。横放在桌面或竖放在床头都能读到醒目的数字，还能按喜好打开传统时钟的滴答声和半小时语音报时。
+  badges:
+  - 半小时报时
+  - 横竖屏
+  - 数字时钟
+  highlights:
+  - icon: layout
+    title: 横竖屏显示
+    description: 根据支架方向摆放手机，数字钟随屏幕方向展示。
+  - icon: clock
+    title: 两种时间制
+    description: 按习惯切换 12 小时制和 24 小时制。
+  - icon: zap
+    title: 半小时语音报时
+    description: 将闲置手机放在桌面，听语音报时就能知道时间。
+  - icon: sparkles
+    title: 传统滴答声
+    description: 打开模拟时钟的滴答声，让数字显示也有秒针走动的节奏。
+  faqs:
+  - q: 不拿起手机，隔多久能听一次时间？
+    a: 打开语音报时后每半小时会播报一次。喜欢传统时钟声音时还可以开启滴答声。
+  - q: 旧手机只能横着放，还能用 24 小时制吗？
+    a: 可以，横屏和竖屏都能显示数字时间，12 小时制或 24 小时制可以另行选择。

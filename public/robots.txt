@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://store.vector123.com/sitemap-index.xml

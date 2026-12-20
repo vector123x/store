@@ -1,0 +1,37 @@
+---
+import { type Product, type Locale, labels, stores, pathFor } from '../lib/catalog';
+import Platform from './Platform.astro';
+interface Props { product: Product; lang: Locale; index: number }
+const { product, lang, index } = Astro.props;
+const {data, id} = product;
+const {name, tagline, badges} = data[lang];
+const sources = stores(product);
+// Index product content only. UI labels such as "View" are not search terms.
+const searchText = [...new Set([
+  labels.en[data.category], labels.zh[data.category],
+  ...sources.flatMap(s => [...Object.values(s.name),
+    s.key==='googlePlay' ? 'Android 安卓 Google Play' : 'HarmonyOS 鸿蒙 Huawei AppGallery 华为应用市场']),
+  ...[data.en,data.zh].flatMap(copy => [
+    copy.name, copy.tagline, ...copy.badges, copy.description,
+    ...copy.highlights.flatMap(h=>[h.title,h.description])
+  ])
+])].join(' ');
+---
+<a href={pathFor(lang,id)} data-category={data.category} data-search={searchText}
+   class="group flex items-center gap-3.5 py-3.5 min-w-0 border-b border-black/6 dark:border-white/8 md:flex-col md:items-stretch md:justify-between md:gap-0 md:bg-surface md:dark:bg-darkcard md:rounded-[22px] md:p-5 md:border md:shadow-card md:dark:shadow-card-dark md:hover:border-black/12 md:dark:hover:border-white/18 md:hover:shadow-card-hover md:hover:-translate-y-0.5 transition-all">
+  <div class="min-w-0 grow grid grid-cols-[56px_minmax(0,1fr)] items-center gap-x-3.5 md:gap-y-3.5">
+    <img draggable="false" class="squircle-icon row-span-3 md:row-span-1 size-14" width="56" height="56" alt="" src={data.icon} loading={index < 6 ? 'eager' : 'lazy'}/>
+    <div class="min-w-0">
+      <h2 class="font-semibold text-[15px] md:text-base tracking-tight leading-snug wrap-anywhere">{name}</h2>
+      <div class="hidden md:block text-xs muted mt-0.5">{labels[lang][data.category]}</div>
+    </div>
+    <p class="md:col-span-2 text-[13px] md:text-[13.5px] muted min-w-0 max-md:truncate md:line-clamp-2 md:leading-relaxed md:self-start">{tagline}</p>
+    <div class="md:col-span-2 md:self-end flex items-center gap-2 md:gap-1.5 flex-wrap mt-1 md:mt-0 md:pt-3.5 md:border-t border-black/5 dark:border-white/6">
+      <div class="flex flex-wrap items-center gap-2 md:gap-1.5">
+        {sources.map(s=><span class="inline-flex items-center gap-1 text-[11px] font-medium muted md:bg-white md:dark:bg-white/6 md:px-2.5 md:py-1 rounded-full md:border border-black/6 dark:border-transparent"><Platform store={s.key}/>{s.label}</span>)}
+      </div>
+      <span class="hidden md:inline text-[11px] font-medium text-neutral-500 dark:text-neutral-400 shrink-0 ml-auto">{badges[0]}</span>
+    </div>
+  </div>
+  <span class="md:hidden shrink-0 px-4 py-1.5 rounded-full bg-surface dark:bg-darkcard text-[13px] font-semibold">{lang==='zh'?'查看':'View'}</span>
+</a>

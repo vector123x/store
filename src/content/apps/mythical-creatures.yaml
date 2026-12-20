@@ -1,0 +1,104 @@
+category: life
+applicationCategory: ReferenceApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2026-07-04'
+icon: /images/mythical-creatures/icon.webp
+accent: '#bd8a34'
+platforms:
+  googlePlay:
+    usPrice: 0.99
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.yaoguaizhidian.catalog
+    name:
+      en: 妖怪知典：山海经妖怪图鉴
+      zh: 妖怪知典：山海经妖怪图鉴
+    url: https://play.google.com/store/apps/details?id=com.vector123.yaoguaizhidian.catalog
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/refs/heads/master/yaoguaizhidian-privacy-policy.md
+    privacyLang: en
+    version: 1.0.1
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.yaoguaizhidian.catalog
+    name:
+      zh: 妖怪知典
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.yaoguaizhidian.catalog
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.3
+screenshots:
+  en:
+  - src: /images/mythical-creatures/play-1.webp
+    alt: Illustrated catalog of Chinese creatures
+  - src: /images/mythical-creatures/play-2.webp
+    alt: Ginseng spirit profile
+  - src: /images/mythical-creatures/play-3.webp
+    alt: Search, filters and favorites
+  - src: /images/mythical-creatures/play-4.webp
+    alt: Themed collections and ancient references
+  - src: /images/mythical-creatures/play-5.webp
+    alt: Comparison of two fox legends
+  zh:
+  - src: /images/mythical-creatures/hm-1.webp
+    alt: 中国妖怪图鉴首页
+  - src: /images/mythical-creatures/hm-2.webp
+    alt: 人参精的图鉴资料
+  - src: /images/mythical-creatures/hm-3.webp
+    alt: 妖怪专题与古籍参考
+  - src: /images/mythical-creatures/hm-4.webp
+    alt: 九尾狐和狐精的区别
+  - src: /images/mythical-creatures/hm-5.webp
+    alt: 检索、筛选与收藏图鉴
+en:
+  name: Chinese Mythical Creatures
+  tagline: Explore creatures from Chinese folklore
+  description: Meet creatures from the Classic of Mountains and Seas and other Chinese traditions through illustrated entries. Read the source text alongside a modern explanation, then piece an illustration together to study the features that distinguish each creature.
+  badges:
+  - Bestiary
+  - Classic texts
+  - Puzzles
+  highlights:
+  - icon: image
+    title: Illustrated creatures
+    description: Compare horns, feathers and silhouettes against the written descriptions.
+  - icon: layout
+    title: Original and modern text
+    description: Read a classical passage beside a modern Chinese explanation and check where the creature appears in the original text.
+  - icon: grid
+    title: Explore the folklore
+    description: Move from mythical beasts to spirits and the stories surrounding them.
+  - icon: hand
+    title: Picture puzzles
+    description: Match colors and contours to reconstruct a creature from fragments.
+  faqs:
+  - q: Can I explore the entries without knowing Classical Chinese?
+    a: Read the modern Chinese explanation and study the illustration before comparing the original passage.
+  - q: What clues help with a creature puzzle?
+    a: Look for distinctive horns, wings or scales, then match colors and outlines across the pieces.
+zh:
+  name: 妖怪知典
+  tagline: 浏览山海异兽和民间精怪图鉴，挑战妖怪拼图
+  description: 翻开以《山海经》等古籍为线索的妖怪图鉴，从插画认识异兽、神兽与精怪。读过原文和白话解读后，还可以把插画拼回原貌，在碎片中辨认角、羽翼和鳞片等细节。
+  badges:
+  - 异兽图鉴
+  - 古文对照
+  - 插画拼图
+  highlights:
+  - icon: image
+    title: 异兽插画
+    description: 对照图像和文字，从头角、羽毛和身体形态辨认不同异兽。
+  - icon: layout
+    title: 古文与白话
+    description: 对照古籍原文与白话解读，查看异兽的形貌特征和出处。
+  - icon: grid
+    title: 神兽与精怪
+    description: 从神话异兽读到精怪传说，了解不同故事里的角色。
+  - icon: hand
+    title: 图鉴拼图
+    description: 根据图中局部的色彩和轮廓把碎片拼回完整形象。
+  faqs:
+  - q: 不熟悉《山海经》的古文也能读懂吗？
+    a: 条目提供白话解读，可以先看插画和现代说明，再对照原文里的形貌描述。
+  - q: 图鉴里的异兽可以怎样玩拼图？
+    a: 利用角、羽翼和鳞片等局部线索，按颜色和轮廓把插画碎片拼回原图。

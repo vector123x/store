@@ -1,0 +1,88 @@
+category: life
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/style-formula/icon.webp
+accent: '#cbb28f'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.styleformula
+    name:
+      zh: 穿搭公式
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.styleformula
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/style-formula/hm-1.webp
+    alt: Daily outfit suggestions
+  - src: /images/style-formula/hm-2.webp
+    alt: Selecting a destination and conditions
+  - src: /images/style-formula/hm-3.webp
+    alt: Outfit combinations by occasion
+  - src: /images/style-formula/hm-4.webp
+    alt: Saved shirt combinations
+  zh:
+  - src: /images/style-formula/hm-1.webp
+    alt: 今日穿搭建议
+  - src: /images/style-formula/hm-2.webp
+    alt: 选择出行目的与当天情况
+  - src: /images/style-formula/hm-3.webp
+    alt: 按场景浏览穿搭公式
+  - src: /images/style-formula/hm-4.webp
+    alt: 收藏的白衬衫搭配
+en:
+  name: Style Formula
+  tagline: Find outfit ideas for clothes you already own
+  description: Choose an outfit around the weather, how warm you feel and where you’re going. Start with pieces you already own and use the suggested combinations, steps and substitutions to put together a look without uploading a photo.
+  badges:
+  - Offline ideas
+  - Alternatives
+  - Favorites
+  highlights:
+  - icon: target
+    title: Dress for the occasion
+    description: Filter combinations by occasion, weather and how warm you want to feel.
+  - icon: layout
+    title: Pieces and alternatives
+    description: Each outfit includes a list of pieces, the order to put them together and alternatives if an item is missing.
+  - icon: check
+    title: Save a useful look
+    description: Revisit a saved combination when a similar occasion or forecast comes around.
+  - icon: shield
+    title: Browse offline
+    description: Read outfit steps on your device without photographing your wardrobe.
+  faqs:
+  - q: Do I have to photograph my wardrobe first?
+    a: No photos are required. Filter by weather, occasion, comfort and pieces you own to browse outfit ideas offline.
+  - q: What if I’m missing one piece of a look?
+    a: Consult the item list and substitutions, then adapt the steps around a similar piece you already own.
+zh:
+  name: 穿搭公式
+  tagline: 按搭配公式选衣服，无需上传照片也能离线查阅
+  description: 早上不知道穿什么时，从今天的天气、体感和要去的地方开始选。看看手边已有的单品能搭成哪几套，再顺着搭配步骤和替换建议，把参考方案变成自己能穿出门的一身。
+  badges:
+  - 离线选衣
+  - 单品替换
+  - 搭配收藏
+  highlights:
+  - icon: target
+    title: 按场合筛选
+    description: 结合天气、体感和使用场景，缩小今天要考虑的搭配范围。
+  - icon: layout
+    title: 单品与替换
+    description: 每套方案都列出单品、搭配步骤和替换建议，缺少一件也能找到替代。
+  - icon: check
+    title: 收藏常穿搭配
+    description: 把喜欢的方案收藏起来，遇到相似天气或场合时再翻出来。
+  - icon: shield
+    title: 离线选衣
+    description: 在手机上查看搭配和提示，无需拍照上传自己的衣物。
+  faqs:
+  - q: 找搭配需要先拍下整个衣柜吗？
+    a: 不用上传照片。按天气、场合、体感和已有单品筛选，就可以离线浏览搭配方案。
+  - q: 喜欢一套穿搭，但缺其中一件怎么办？
+    a: 打开单品清单和替换建议，看看哪件现有衣服可以代替，再按步骤调整其余搭配。

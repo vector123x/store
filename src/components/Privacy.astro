@@ -1,0 +1,33 @@
+---
+import Consent from '../components/Consent.astro';
+import Site from '../layouts/Site.astro';
+import { type Locale, prefix } from '../lib/catalog';
+import { trackingEnabled } from '../lib/download';
+interface Props { lang: Locale }
+const {lang}=Astro.props;
+const zh=lang==='zh';
+const tracking = !trackingEnabled ? '' : zh
+  ? '只有在你允许后，官网才会使用 Google Analytics 4 统计页面浏览和下载按钮点击。Google 可能使用第一方 Cookie 区分访问者和会话。我们向 Google 发送页面地址、来源网站、页面语言和应用标识，点击下载按钮时还会发送目标商店及按钮位置。统计不包含站内搜索词，本站关闭了 Google 信号和广告个性化。统计偏好保存在此浏览器的本地存储中，可在本页随时更改。拒绝或撤回后，本站会停止统计并清除本站专用的统计 Cookie。'
+  : 'Only with your permission do we use Google Analytics 4 to measure page views and download button clicks. Google may use first-party cookies to distinguish visitors and sessions. We send Google the page address, referring site, page language and app identifier. Download clicks also include the store and button position. We exclude on-site search terms and disable Google signals and ads personalization. Your browser stores your choice locally. Change it here at any time. Declining turns off analytics and clears this site’s analytics cookies. ';
+const heading=zh?'网站隐私政策':'Website Privacy Policy';
+const scope=zh?'本页说明 Vector123 官网如何处理浏览、搜索、语言和主题设置。':'How the Vector123 website handles browsing, local searches, language and theme preferences.';
+const sections = zh ? [
+  ['访问官网','浏览应用无需登录。网站托管服务在提供页面和图片时会接收 IP 地址、请求的路径和浏览器信息等常规请求数据。'],
+  ['搜索与偏好设置','应用搜索和分类筛选在浏览器内完成。分类有独立页面，搜索词只写入网址的 # 片段。分享链接或查看浏览历史时可能看到搜索词。手动选择的语言和明暗主题保存在当前浏览器的本地存储中，可通过清除本站数据移除。'],
+  ['应用商店和独立应用',tracking+(trackingEnabled?'商店链接含官网来源、语言和按钮位置。':'')+'前往 Google Play、华为应用市场或其他外部页面后，相关服务会按其政策处理访问数据。应用详情页底部提供应用隐私政策链接。各平台的具体政策可在对应商店查看。'],
+] : [
+  ['Visiting this site','You can browse without an account. To deliver pages and images, the hosting provider receives standard request data such as your IP address, the requested path and information about your browser.'],
+  ['Search and preferences','Search and category filters run in your browser. Each category has a separate page. Your search stays in the part of the URL after # and can appear in history or a link you share. Your browser stores your language and theme choices locally. Clear site data to remove it.'],
+  ['Stores and apps',tracking+(trackingEnabled?'Store links include the source site, language and button position. ':'')+'Google Play, Huawei AppGallery and other external sites process visits under their own policies. Each product page links to an app privacy policy. See the relevant store listing for platform-specific policies.']
+];
+---
+<Site {lang} path="privacy/" title={heading+' | Vector123'} description={scope}>
+  <article class="mx-auto max-w-3xl px-5 pt-24">
+    <a href={prefix(lang)} class="muted text-sm">← {zh?'首页':'Home'}</a>
+    <h1 class="mt-7 font-bold text-3xl tracking-tight">{heading}</h1>
+    <p class="muted mt-4">{scope}</p>
+    {trackingEnabled && <Consent {lang} settings />}
+    {sections.map(([title,body])=><section class="mt-8"><h2 class="font-semibold text-lg">{title}</h2><p class="leading-relaxed mt-2 muted">{body}</p></section>)}
+    <p class="mt-8">{zh?'联系我们':'Contact us'} · <a class="underline" href="mailto:vector123studio@outlook.com">vector123studio@outlook.com</a></p>
+  </article>
+</Site>

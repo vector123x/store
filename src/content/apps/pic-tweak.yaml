@@ -1,0 +1,90 @@
+category: visual
+visible: true
+featured: false
+order: 0
+publishedAt: '2023-08-16'
+icon: /images/pic-tweak/icon.webp
+accent: '#5592f1'
+platforms:
+  googlePlay:
+    usPrice: 0.49
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.imageresizer
+    name:
+      en: Pic Tweak - Image Resizer
+      zh: Pic Tweak - 证件照快速缩小，优化上传
+    url: https://play.google.com/store/apps/details?id=com.vector123.imageresizer
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/image-resizer-privacy-policy.md
+    privacyLang: en
+    version: 1.0.22
+screenshots:
+  en:
+  - src: /images/pic-tweak/play-1.webp
+    alt: Chameleon photo with resize options
+  - src: /images/pic-tweak/play-2.webp
+    alt: Smaller size selected for a strawberry photo
+  - src: /images/pic-tweak/play-3.webp
+    alt: Mountain landscape and output size choices
+  - src: /images/pic-tweak/play-4.webp
+    alt: Photo selection screen
+  zh:
+  - src: /images/pic-tweak/play-1.webp
+    alt: 变色龙照片与尺寸选项
+  - src: /images/pic-tweak/play-2.webp
+    alt: 为草莓照片选择缩小尺寸
+  - src: /images/pic-tweak/play-3.webp
+    alt: 山景照片和输出大小选项
+  - src: /images/pic-tweak/play-4.webp
+    alt: 选择照片的起始界面
+en:
+  name: Pic Tweak
+  tagline: Resize a photo for an upload
+  description: Some upload forms limit pixel dimensions while others cap the file size. Resize a photo, compress it or combine the two to prepare a lighter copy for an application form, a post or a message.
+  badges:
+  - Resizing
+  - Compression
+  - Pixel control
+  highlights:
+  - icon: layout
+    title: Reduce dimensions
+    description: Reduce a high-resolution image to better match a destination’s dimensions.
+  - icon: chart
+    title: Compress a file
+    description: Use compression to reduce the amount of data in an attachment.
+  - icon: check
+    title: Prepare an upload
+    description: Use a smaller copy of an ID photo for a form that sets a maximum upload size.
+  - icon: image
+    title: Sharing copies
+    description: Prepare a smaller version for a chat or post instead of sending a full-size photo.
+  faqs:
+  - q: What should I change for a form with a width or height limit?
+    a: Resize the image to fit the pixel limits first. Check the resulting file size if the form also has a byte limit.
+  - q: My dimensions already fit. How can I reduce file size?
+    a: Try compression first. Check the new file size and detail before deciding whether to reduce the dimensions further.
+zh:
+  name: Pic Tweak
+  tagline: 调整照片尺寸和文件大小，适配上传限制
+  description: 照片上传时，有的网站限制像素尺寸，有的限制文件大小。可以按要求缩小分辨率、压缩照片，给表单、帖子或聊天附件准备一份更轻的图片。
+  badges:
+  - 尺寸调整
+  - 图片压缩
+  - 减小体积
+  highlights:
+  - icon: layout
+    title: 缩小像素尺寸
+    description: 把高分辨率照片调小，让宽高更接近目标页面的要求。
+  - icon: chart
+    title: 调整文件体积
+    description: 需要减小附件时使用压缩选项，减少传输的数据量。
+  - icon: check
+    title: 表单上传
+    description: 遇到表单限制上传大小时，可以另存一份尺寸更小的证件照。
+  - icon: image
+    title: 日常分享
+    description: 为聊天或发帖准备缩小的副本，避免每次都发送大尺寸原片。
+  faqs:
+  - q: 上传表单限制宽高，应该调哪一项？
+    a: 先按表单给出的像素上限缩小图片尺寸。若还限制文件大小，再检查压缩后的体积。
+  - q: 照片的分辨率已经合适，文件还是太大怎么办？
+    a: 先试图片压缩，另存后检查文件大小和细节，再决定是否继续缩小分辨率。

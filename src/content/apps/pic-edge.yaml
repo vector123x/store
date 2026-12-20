@@ -1,0 +1,92 @@
+category: visual
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/pic-edge/icon.webp
+accent: '#a95dbf'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-07'
+    package: com.vector123.picedge.hm
+    name:
+      zh: 边边工坊
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.picedge.hm
+    privacy: https://vector123.com/legal/pic-edge-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.1.1
+screenshots:
+  en:
+  - src: /images/pic-edge/hm-1.webp
+    alt: Adding a white border
+  - src: /images/pic-edge/hm-2.webp
+    alt: Watermark and emoji frame options
+  - src: /images/pic-edge/hm-3.webp
+    alt: Color sampled for a matching frame
+  - src: /images/pic-edge/hm-4.webp
+    alt: Frosted glass background
+  - src: /images/pic-edge/hm-5.webp
+    alt: Batch export with consistent frames
+  zh:
+  - src: /images/pic-edge/hm-1.webp
+    alt: 给照片添加经典白边
+  - src: /images/pic-edge/hm-2.webp
+    alt: 水印和表情边框选择
+  - src: /images/pic-edge/hm-3.webp
+    alt: 从照片取色搭配边框
+  - src: /images/pic-edge/hm-4.webp
+    alt: 毛玻璃背景预览
+  - src: /images/pic-edge/hm-5.webp
+    alt: 统一边框风格批量出图
+en:
+  name: PicEdge
+  tagline: Add borders to a batch of photos
+  description: Frame a series of photos with consistent margins, proportions and text watermarks. Sample a color from the image or try a gradient or blurred edge, then choose an output size that brings landscape and portrait shots together.
+  badges:
+  - Batch frames
+  - Color picker
+  - Watermarks
+  highlights:
+  - icon: grid
+    title: Work on a set
+    description: Select several photos and apply a shared text watermark across the set.
+  - icon: palette
+    title: Sample the photo
+    description: Sample a color directly from the photo so that its frame picks up a shade already in the shot.
+  - icon: layout
+    title: Proportions and margins
+    description: Switch between square, wide and tall layouts and set the border in pixels.
+  - icon: hand
+    title: Fine-tune the mark
+    description: Adjust size, angle, spacing and opacity to keep the subject prominent.
+  faqs:
+  - q: How do I sign a whole set of photos consistently?
+    a: Set the text, size, opacity and angle, then apply the watermark to all photos instead of just the current one.
+  - q: Can the frame match a specific patch of sky?
+    a: Use manual color picking and tap that part of the photo to sample the border color.
+zh:
+  name: 边边工坊
+  tagline: 为多张照片统一加边框，批量设置自定义水印
+  description: 给一组照片统一留白、比例和文字水印，整理成一套连贯的作品。可以从原片取色，也能试试渐变和虚化边框，最后按需要调整输出尺寸，让横图和竖图放在一起更协调。
+  badges:
+  - 批量边框
+  - 照片取色
+  - 文字水印
+  highlights:
+  - icon: grid
+    title: 批量处理
+    description: 一次选择多张照片，给同一组作品统一添加文字水印。
+  - icon: palette
+    title: 从画面取色
+    description: 从照片中拾取一种颜色作为边框，让边框与画面呼应。
+  - icon: layout
+    title: 比例与留白
+    description: 在方形、横版和竖版比例之间切换，按像素控制边框大小。
+  - icon: hand
+    title: 水印细调
+    description: 调整文字的大小、角度、间距和透明度，让水印避开视觉重点。
+  faqs:
+  - q: 一组照片怎样加上同样的签名？
+    a: 输入文字水印，调整字号、透明度和角度后选“添加到所有照片”。只改一张时选当前照片。
+  - q: 能让边框颜色和照片里的天空一致吗？
+    a: 可以进入手动取色模式，点选原片中的天空，使用该位置的颜色做边框。

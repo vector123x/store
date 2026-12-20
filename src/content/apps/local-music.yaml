@@ -1,0 +1,93 @@
+category: tools
+applicationCategory: MultimediaApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/local-music/icon.webp
+accent: '#834ba4'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-14'
+    package: com.vector123.hm.localmusic.tingcang
+    name:
+      zh: 听仓音乐
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.localmusic.tingcang
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.2.2
+screenshots:
+  en:
+  - src: /images/local-music/hm-1.webp
+    alt: Synced lyrics and playback queue
+  - src: /images/local-music/hm-2.webp
+    alt: Now playing with album artwork
+  - src: /images/local-music/hm-3.webp
+    alt: Importing local audio files
+  - src: /images/local-music/hm-4.webp
+    alt: Music library and track groups
+  - src: /images/local-music/hm-5.webp
+    alt: Listening history statistics
+  zh:
+  - src: /images/local-music/hm-1.webp
+    alt: 同步歌词与播放队列
+  - src: /images/local-music/hm-2.webp
+    alt: 带专辑封面的播放界面
+  - src: /images/local-music/hm-3.webp
+    alt: 导入本地音频文件
+  - src: /images/local-music/hm-4.webp
+    alt: 本地曲库与曲目分类
+  - src: /images/local-music/hm-5.webp
+    alt: 听歌时长统计
+en:
+  name: Local Music Player
+  tagline: Play music stored on your device
+  description: Turn the audio files on your phone into a personal offline music library. Pick up a song from recent plays on your commute, then look back at the artists and tracks that have filled your headphones lately.
+  badges:
+  - Offline audio
+  - Listening stats
+  - Desktop lyrics
+  highlights:
+  - icon: grid
+    title: Your local library
+    description: Browse audio files already on your device and choose a track to play.
+  - icon: clock
+    title: Recently played
+    description: Find a track you heard earlier even if you’ve forgotten its name.
+  - icon: chart
+    title: Listening history
+    description: See your listening time and discover which tracks and artists you return to most.
+  - icon: layout
+    title: Lyrics over other apps
+    description: On supported HarmonyOS versions, follow line-by-line lyrics while using another app.
+  faqs:
+  - q: Which songs can I play without a connection?
+    a: Audio files already stored on your device are available without a connection or an online account.
+  - q: Can lyrics stay visible over another app?
+    a: On compatible HarmonyOS versions, turn on desktop lyrics for tracks that have lyrics available.
+zh:
+  name: 听仓音乐
+  tagline: 整理设备中的音频文件，离线播放本地音乐
+  description: 把手机里已有的歌曲整理成自己的离线曲库，通勤路上或没有网络时也能播放。可以从最近播放找回没听完的歌，再看一看这段时间最常听的歌手和曲目。
+  badges:
+  - 离线播放
+  - 听歌统计
+  - 桌面歌词
+  highlights:
+  - icon: grid
+    title: 本地曲库
+    description: 浏览设备上已有的音频文件，直接选择想播放的曲目。
+  - icon: clock
+    title: 最近播放
+    description: 忘了歌名时，从最近听过的曲目中找回那首歌。
+  - icon: chart
+    title: 听歌统计
+    description: 查看听歌时长，回顾常听歌曲和歌手。
+  - icon: layout
+    title: 桌面歌词
+    description: 在支持的鸿蒙系统上打开桌面歌词，切换应用也能逐行跟唱。
+  faqs:
+  - q: 没有网络时能播放哪些歌曲？
+    a: 可以播放已经保存在设备上的音频文件，不需要在线账号。
+  - q: 切到别的应用还能看到歌词吗？
+    a: 在支持桌面歌词的 HarmonyOS 版本上可以开启该功能，播放有歌词的曲目时逐行查看。

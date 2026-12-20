@@ -1,0 +1,92 @@
+category: puzzle
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/brain-training/icon.webp
+accent: '#2c7cf9'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.braincore
+    name:
+      zh: 认知训练营
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.braincore
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.3
+screenshots:
+  en:
+  - src: /images/brain-training/hm-1.webp
+    alt: Overview of twelve cognitive exercises
+  - src: /images/brain-training/hm-2.webp
+    alt: Memory, focus and language activities
+  - src: /images/brain-training/hm-3.webp
+    alt: Attention and response challenges
+  - src: /images/brain-training/hm-4.webp
+    alt: Short practice session
+  - src: /images/brain-training/hm-5.webp
+    alt: Daily training plan
+  zh:
+  - src: /images/brain-training/hm-1.webp
+    alt: 十二项认知训练概览
+  - src: /images/brain-training/hm-2.webp
+    alt: 记忆、专注与语言等训练项目
+  - src: /images/brain-training/hm-3.webp
+    alt: 抗干扰和反应训练
+  - src: /images/brain-training/hm-4.webp
+    alt: 碎片时间短练习
+  - src: /images/brain-training/hm-5.webp
+    alt: 每日训练计划
+en:
+  name: Cognitive Training
+  tagline: Practice attention and memory
+  description: Pick a short exercise for a spare moment, from testing your reactions to spotting patterns. The library combines 13 training activities with four unscored puzzles, so you can follow a daily plan or choose a single challenge.
+  badges:
+  - 13 exercises
+  - Daily plan
+  - Puzzles
+  highlights:
+  - icon: zap
+    title: React to green
+    description: Wait for the screen to turn green, then tap as soon as you notice the change.
+  - icon: hand
+    title: Connect the dots
+    description: Scan the scattered numbers and link the dots in sequence.
+  - icon: palette
+    title: Find the dominant color
+    description: Look across a grid of tiles and decide which color appears most often.
+  - icon: clock
+    title: Set your own pace
+    description: Follow a daily plan or try one of four unscored puzzles when you have a few minutes.
+  faqs:
+  - q: Which activity can I try in a spare minute?
+    a: Try tapping when the screen turns green or finding the most frequent color in a grid.
+  - q: Are there activities without scores?
+    a: Yes. The puzzle section has four unscored activities alongside the 13 training exercises.
+zh:
+  name: 认知训练营
+  tagline: 选择专注力与记忆力练习，穿插益智小游戏
+  description: 在几分钟的空档里做一轮反应、记忆或观察练习。13 项训练和 4 个不计分的益智小游戏提供了不同玩法，既能按每日计划进行，也能挑一项自己感兴趣的单独玩。
+  badges:
+  - 13 项训练
+  - 每日计划
+  - 趣味解谜
+  highlights:
+  - icon: zap
+    title: 变色点击
+    description: 等画面变绿再点击，试试自己能否抓准颜色变化的瞬间。
+  - icon: hand
+    title: 数字连线
+    description: 在散落的数字中寻找下一个目标，按顺序把圆点连起来。
+  - icon: palette
+    title: 宫格辨色
+    description: 观察一屏彩色方格，判断哪种颜色出现的次数最多。
+  - icon: clock
+    title: 每日练习与自由挑战
+    description: 可以跟随每日计划，也可在空闲时选择四种不计分的益智练习。
+  faqs:
+  - q: 想先试一项短练习，选哪一种？
+    a: 可以试试速度点击，等屏幕变绿再点。喜欢观察图案时，可以在宫格里找出现最多的颜色。
+  - q: 有没有不计分的玩法？
+    a: 有。除了 13 项训练，还有 4 款不计分的益智练习，可以单独选择。

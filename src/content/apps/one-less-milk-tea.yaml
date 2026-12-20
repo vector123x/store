@@ -1,0 +1,92 @@
+category: life
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/one-less-milk-tea/icon.webp
+accent: '#e89470'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-21'
+    package: com.vectro123.hm.onelessmilktea
+    name:
+      zh: 奶茶少喝点
+    url: https://appgallery.huawei.com/app/detail?id=com.vectro123.hm.onelessmilktea
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.3
+screenshots:
+  en:
+  - src: /images/one-less-milk-tea/hm-1.webp
+    alt: Time since the last milk tea
+  - src: /images/one-less-milk-tea/hm-2.webp
+    alt: Ten-minute waiting timer
+  - src: /images/one-less-milk-tea/hm-3.webp
+    alt: Monthly drink calendar
+  - src: /images/one-less-milk-tea/hm-4.webp
+    alt: Progress from skipped drinks
+  - src: /images/one-less-milk-tea/hm-5.webp
+    alt: Cumulative stats and milestones
+  zh:
+  - src: /images/one-less-milk-tea/hm-1.webp
+    alt: 距离上次喝奶茶的时间
+  - src: /images/one-less-milk-tea/hm-2.webp
+    alt: 十分钟等待计时
+  - src: /images/one-less-milk-tea/hm-3.webp
+    alt: 每月饮用记录日历
+  - src: /images/one-less-milk-tea/hm-4.webp
+    alt: 少喝奶茶的成果统计
+  - src: /images/one-less-milk-tea/hm-5.webp
+    alt: 累计数据和里程碑
+en:
+  name: One Less Milk Tea
+  tagline: Keep a milk tea diary
+  description: Keep track of the time since your last milk tea and the cups you decided to skip. Compare your current routine with your old one to estimate cups, cost and added sugar saved, even if you occasionally start a new streak.
+  badges:
+  - Savings
+  - Streaks
+  - Calendar
+  highlights:
+  - icon: clock
+    title: Current streak
+    description: See time since your last drink alongside your personal best and milestones.
+  - icon: chart
+    title: Spending and savings
+    description: Compare your spending on drinks with the savings from days you skipped milk tea.
+  - icon: layout
+    title: Your own baseline
+    description: Base estimates on your usual weekly count, price and added sugar per cup.
+  - icon: grid
+    title: A calendar of cups
+    description: Look back at individual days and correct a missed entry.
+  faqs:
+  - q: Does one milk tea erase my previous savings?
+    a: It restarts the current streak. Previous estimates of skipped cups and money saved stay in your totals.
+  - q: How does the app account for different drink prices?
+    a: Enter your usual weekly cup count and average price per cup. The estimate uses your own baseline.
+zh:
+  name: 奶茶少喝点
+  tagline: 记录奶茶摄入，看看少喝一杯省了多少钱
+  description: 记下最后一次喝奶茶的时间，也记住那些决定少喝一杯的日子。按自己过去的饮用习惯估算少买了几杯、少花了多少钱，偶尔再喝一杯也能保留此前累计的成果。
+  badges:
+  - 省钱估算
+  - 连续记录
+  - 奶茶日历
+  highlights:
+  - icon: clock
+    title: 连续时间
+    description: 对照最近一次饮用时间、历史最长纪录和已经达到的里程碑。
+  - icon: chart
+    title: 花费与节省
+    description: 对照喝奶茶的支出和没喝时省下的钱，回顾自己的消费习惯。
+  - icon: layout
+    title: 自定义估算
+    description: 填入过去每周的杯数、单价和每杯添加糖量，让估算贴近个人习惯。
+  - icon: grid
+    title: 奶茶日历
+    description: 回看喝过与没喝的日子，漏记后可以补填或修正。
+  faqs:
+  - q: 中途喝了一杯，之前少花的钱会清零吗？
+    a: 只会重新开始当前连续记录，之前累计少喝的杯数和估算节省金额会保留。
+  - q: 每个人常点的奶茶价格不同，节省金额怎么算？
+    a: 先填以前每周大约喝几杯和每杯平均价格，应用用这组个人数据估算节省金额。

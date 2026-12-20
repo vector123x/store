@@ -1,0 +1,95 @@
+category: visual
+applicationCategory: DesktopEnhancementApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2024-04-13'
+icon: /images/arttext-widget/icon.webp
+accent: '#6e7cfd'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.arttextwidget
+    name:
+      en: ArtText Widget
+      zh: 艺文组件 - 文字小部件、文本小部件 & 桌面备忘录小部件
+    url: https://play.google.com/store/apps/details?id=com.vector123.arttextwidget
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/arttextwidget-privacy-policy.md
+    privacyLang: en
+    version: 1.11.1
+screenshots:
+  en:
+  - src: /images/arttext-widget/play-1.webp
+    alt: Fruit emoji tiles and a quote widget
+  - src: /images/arttext-widget/play-2.webp
+    alt: Birthday wishes on pastel backgrounds
+  - src: /images/arttext-widget/play-3.webp
+    alt: Orange lettering on dark widgets
+  - src: /images/arttext-widget/play-4.webp
+    alt: Colorful motivational quotes on black
+  - src: /images/arttext-widget/play-5.webp
+    alt: Morning greetings on colored cards
+  zh:
+  - src: /images/arttext-widget/play-1.webp
+    alt: 水果表情方格与语录桌面组件
+  - src: /images/arttext-widget/play-2.webp
+    alt: 浅色背景上的生日祝福
+  - src: /images/arttext-widget/play-3.webp
+    alt: 深色组件中的橙色文字
+  - src: /images/arttext-widget/play-4.webp
+    alt: 黑底彩色励志语录
+  - src: /images/arttext-widget/play-5.webp
+    alt: 多色卡片上的早安寄语
+en:
+  name: ArtText Widget
+  tagline: Put a quote or reminder on your home screen
+  description: Turn a note, a favorite line or a word you’re learning into a home screen widget. Choose a theme, style the lettering and frame it against your wallpaper so the message is easy to spot whenever you unlock your phone.
+  badges:
+  - Text widgets
+  - Font effects
+  - Borders
+  highlights:
+  - icon: layout
+    title: A note in plain sight
+    description: Choose a short quote for a decorative card or leave a reminder where you will see it each morning.
+  - icon: palette
+    title: Match your wallpaper
+    description: Try the same line in different themes to find a look that suits your icons.
+  - icon: sparkles
+    title: Lettering effects
+    description: Make a short phrase stand out with bold, italic, shadow or outline effects.
+  - icon: grid
+    title: Frame your words
+    description: Choose a border that separates your note from a busy background.
+  faqs:
+  - q: How can I make text stand out on a busy wallpaper?
+    a: Pick a contrasting theme and try bold lettering or a shadow. A border can separate the note from the pattern.
+  - q: Can I put my own reminder on the home screen?
+    a: Yes. Enter your note, style it and add the text widget to your home screen.
+zh:
+  name: 艺文组件
+  tagline: 把短句或备忘做成桌面文字组件
+  description: 把一句话做成能放在手机桌面上的文字组件。写下今天要带的东西、正在背的单词，或是一句喜欢的歌词，再搭配主题、字体效果和边框，让文字在壁纸上清楚可读。
+  badges:
+  - 桌面文字
+  - 字体特效
+  - 装饰边框
+  highlights:
+  - icon: layout
+    title: 桌面上的短笺
+    description: 可以放一句喜欢的话作装饰，也可以把每日提醒写在桌面上。
+  - icon: palette
+    title: 主题搭配
+    description: 用不同主题试配同一句话，看看哪一种和桌面图标最协调。
+  - icon: sparkles
+    title: 字体效果
+    description: 用粗体强调关键词，也可以试试斜体、阴影或空心字。
+  - icon: grid
+    title: 边框装饰
+    description: 为文字加一道边框，把便签从背景图案里区分出来。
+  faqs:
+  - q: 怎样让文字在花色壁纸上更醒目？
+    a: 先选与壁纸反差明显的主题，再试试粗体或阴影。图案较密时可以加一道边框。
+  - q: 可以把自己的备忘放在桌面吗？
+    a: 可以，输入自己的短句并选好样式，把文字组件添加到主屏幕即可。

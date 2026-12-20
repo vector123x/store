@@ -1,0 +1,94 @@
+category: visual
+visible: true
+featured: false
+order: 0
+publishedAt: '2021-05-14'
+icon: /images/square-fit/icon.webp
+accent: '#7d73ed'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.nocrop.squareborder.squarefitphoto
+    name:
+      en: Square Fit - Square Photo
+      zh: 正方形构图 - 发布全尺寸的照片 & 让图片更出色
+    url: https://play.google.com/store/apps/details?id=com.vector123.nocrop.squareborder.squarefitphoto
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/square-fit-privacy-policy.md
+    privacyLang: en
+    version: 2.6.3
+screenshots:
+  en:
+  - src: /images/square-fit/play-1.webp
+    alt: Rose portrait with a matching solid border
+  - src: /images/square-fit/play-2.webp
+    alt: Autumn portrait with a gradient background
+  - src: /images/square-fit/play-3.webp
+    alt: Color swatches framing a portrait
+  - src: /images/square-fit/play-4.webp
+    alt: Blurred background behind a dish
+  - src: /images/square-fit/play-5.webp
+    alt: Cat photo with gray margins
+  zh:
+  - src: /images/square-fit/play-1.webp
+    alt: 红色花冠人像的纯色边框
+  - src: /images/square-fit/play-2.webp
+    alt: 秋景人像的渐变背景
+  - src: /images/square-fit/play-3.webp
+    alt: 色卡环绕的人像
+  - src: /images/square-fit/play-4.webp
+    alt: 美食照片的虚化背景
+  - src: /images/square-fit/play-5.webp
+    alt: 猫咪照片的灰色留边
+en:
+  name: Square Fit
+  tagline: Fit a full picture into a square
+  description: Fit a tall portrait or wide landscape into a square without losing people or scenery at the edges. Reposition the photo, change the margins and fill the space with a color picked from the original.
+  badges:
+  - No crop
+  - Color picker
+  - Margins
+  highlights:
+  - icon: layout
+    title: Keep the whole frame
+    description: Center a wide shot within a square frame and choose a background to fill the margins.
+  - icon: hand
+    title: Position the subject
+    description: Shift the image and adjust the blank space around it to balance the subject.
+  - icon: palette
+    title: Suggested colors
+    description: Choose a suggested background from colors extracted from the picture.
+  - icon: target
+    title: Pick a precise shade
+    description: Tap the sky or a piece of clothing to use that exact shade.
+  faqs:
+  - q: How do I keep everyone in a wide group shot when making it square?
+    a: Scale the full picture to fit the square, reposition it and fill the space above and below with a background color.
+  - q: What if I don’t like the suggested background colors?
+    a: Tap a particular shade in the photo, such as the sky or someone’s shirt, to sample it directly.
+zh:
+  name: 正方形构图
+  tagline: 调整留白和照片位置，不裁剪也能生成方图
+  description: 把长照片或横向风景放进正方形画布，保留原图两端的人物和景物。通过移动照片、调整留白、挑选背景色，让空出来的部分和画面里的颜色自然连在一起。
+  badges:
+  - 免裁剪
+  - 背景取色
+  - 位置调整
+  highlights:
+  - icon: layout
+    title: 完整方图
+    description: 把横向照片放在方框中央，选择背景填充上下留白。
+  - icon: hand
+    title: 调整位置
+    description: 移动原图并调整周围留白，把视觉中心放在合适的位置。
+  - icon: palette
+    title: 智能取色
+    description: 从照片里提取一组颜色，挑一种做背景，减少反复试色。
+  - icon: target
+    title: 指定取色点
+    description: 直接点一下照片里的天空或衣服，让背景跟随这个位置的颜色。
+  faqs:
+  - q: 横向合影做成方图，怎么保留两边的人？
+    a: 把整张照片缩放到方形画布内，再移动到合适位置，上下留白可以用背景色填充。
+  - q: 推荐的背景色都不合适怎么办？
+    a: 直接点选原图里想要的颜色，例如衣服或天空，让背景使用这个色值。

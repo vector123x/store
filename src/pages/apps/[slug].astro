@@ -1,0 +1,9 @@
+---
+import Detail from '../../components/Detail.astro';
+import { catalog } from '../../lib/catalog';
+export async function getStaticPaths() {
+  const products = await catalog();
+  return products.map(product => ({ params: { slug: product.id }, props: { product } }));
+}
+---
+<Detail product={Astro.props.product} lang="en" />

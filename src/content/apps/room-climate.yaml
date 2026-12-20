@@ -1,0 +1,92 @@
+category: tools
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/room-climate/icon.webp
+accent: '#307f6f'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.room.temperature.recorder
+    name:
+      zh: 温湿度助手
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.room.temperature.recorder
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/room-climate/hm-1.webp
+    alt: Temperature and humidity gauges
+  - src: /images/room-climate/hm-2.webp
+    alt: Comfort summary for a reading
+  - src: /images/room-climate/hm-3.webp
+    alt: History of room measurements
+  - src: /images/room-climate/hm-4.webp
+    alt: Temperature and humidity trend lines
+  - src: /images/room-climate/hm-5.webp
+    alt: Scatter plot of preferred conditions
+  zh:
+  - src: /images/room-climate/hm-1.webp
+    alt: 温度与湿度仪表
+  - src: /images/room-climate/hm-2.webp
+    alt: 单次测量的舒适度总结
+  - src: /images/room-climate/hm-3.webp
+    alt: 居家温湿度历史记录
+  - src: /images/room-climate/hm-4.webp
+    alt: 温度和湿度变化曲线
+  - src: /images/room-climate/hm-5.webp
+    alt: 个人舒适区间散点图
+en:
+  name: Room Climate Log
+  tagline: Record indoor temperature and humidity
+  description: Enter readings from a room thermometer and hygrometer and choose an activity such as sleeping or working. Review the comfort estimate, make a change in the room and enter a fresh reading to compare the two moments.
+  badges:
+  - Manual entry
+  - Comfort rating
+  - Comparison
+  highlights:
+  - icon: hand
+    title: Enter your readings
+    description: Pair temperature and relative humidity in one entry with how the room felt.
+  - icon: target
+    title: Ratings by activity
+    description: Enter readings manually and compare comfort ratings for sleep, desk work and indoor exercise.
+  - icon: layout
+    title: Ideas for the room
+    description: Browse ideas such as ventilation, shading or humidification for your readings.
+  - icon: chart
+    title: Before and after
+    description: Compare a second reading with the first to see what changed.
+  faqs:
+  - q: Does the phone measure the room by itself?
+    a: You enter the readings from a thermometer and hygrometer, then select sleep, desk work or exercise.
+  - q: Can I compare readings before and after opening a window?
+    a: Yes. Keep the original reading and enter a fresh measurement afterward to compare both temperature and humidity.
+zh:
+  name: 温湿度助手
+  tagline: 记录室内温湿度，对照不同环境下的体感
+  description: 把家中温湿度计的读数手动记下来，再选择睡眠、办公或运动等场景，看看当前环境的舒适度参考。调整房间后重新录入数据，就能把前后两次的变化放在一起看。
+  badges:
+  - 手动录入
+  - 场景评分
+  - 前后对比
+  highlights:
+  - icon: hand
+    title: 手动录入
+    description: 把温度和相对湿度记在同一条记录里，对照当时的体感。
+  - icon: target
+    title: 场景评分
+    description: 手动输入读数，查看睡眠、办公和居家运动等场景的舒适度评分。
+  - icon: layout
+    title: 改善参考
+    description: 结合读数浏览通风、遮光和加湿等不同方向的建议。
+  - icon: chart
+    title: 前后对比
+    description: 重新测量后并排查看两次结果，了解温湿度各自改变了多少。
+  faqs:
+  - q: 手机会自己测出室内温度和湿度吗？
+    a: 这里用的是手动录入。把温湿度计上的读数填进去，再选择睡眠、办公或运动场景。
+  - q: 开窗前后能直接比较两次读数吗？
+    a: 可以。保留第一次记录，开窗后重新测量并录入，再对照温度和湿度各自的变化。

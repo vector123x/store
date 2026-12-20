@@ -1,0 +1,104 @@
+category: efficiency
+applicationCategory: ReferenceApplication
+visible: true
+featured: true
+order: 4
+publishedAt: '2026-11-20'
+icon: /images/sheetref/icon.webp
+accent: '#298f57'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.excel.formula.guide
+    name:
+      en: 'SheetRef: Spreadsheet Formulas'
+      zh: 表格公式速查
+    url: https://play.google.com/store/apps/details?id=com.vector123.excel.formula.guide
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/excel-formula-guide-privacy-policy.md
+    privacyLang: en
+    version: 1.0.1
+  harmonyOS:
+    versionReleasedAt: '2026-11-27'
+    package: com.vector123.hm.excel.formula.guide
+    name:
+      zh: Excel公式速查
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.excel.formula.guide
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.5
+screenshots:
+  en:
+  - src: /images/sheetref/play-1.webp
+    alt: Salary lookup formula example
+  - src: /images/sheetref/play-2.webp
+    alt: Steps to build a payroll sheet
+  - src: /images/sheetref/play-3.webp
+    alt: Payroll spreadsheet template
+  - src: /images/sheetref/play-4.webp
+    alt: Checklist before sending a workbook
+  - src: /images/sheetref/play-5.webp
+    alt: Formula and task search
+  zh:
+  - src: /images/sheetref/hm-1.webp
+    alt: 查看公式写法与示例
+  - src: /images/sheetref/hm-2.webp
+    alt: 按步骤查找表格操作
+  - src: /images/sheetref/hm-3.webp
+    alt: 选择表格模板
+  - src: /images/sheetref/hm-4.webp
+    alt: 发送前逐项检查工作簿
+  - src: /images/sheetref/hm-5.webp
+    alt: 按问题查找 Excel 操作
+en:
+  name: SheetRef
+  tagline: Look up spreadsheet formulas offline
+  description: Look up an Excel formula by task or function name, check its arguments against a worked example and copy it into your spreadsheet. You can also start with an editable template and review your workbook with a checklist before sharing it.
+  badges:
+  - Offline guide
+  - Examples
+  - Task search
+  highlights:
+  - icon: target
+    title: Search by task
+    description: Search for a task such as removing duplicates and check the syntax and argument order.
+  - icon: layout
+    title: Editable templates
+    description: Preview a template and its instructions, then save or share the XLSX file for editing.
+  - icon: check
+    title: Workbook checklists
+    description: Use the checklist to review data, formulas and formatting before you send a workbook.
+  - icon: clock
+    title: Offline reference
+    description: Keep frequent references in Favorites or reopen a recent lookup while offline.
+  faqs:
+  - q: Can I look up a task without knowing the function name?
+    a: Search for a task such as removing duplicates. Open the steps or formula example and adapt it to your data.
+  - q: Can I edit my workbook inside the guide?
+    a: Use the guide for instructions and examples. To edit a workbook, open it in your spreadsheet app.
+zh:
+  name: Excel公式速查
+  tagline: 离线速查 Excel 公式，对照示例检查函数写法
+  description: 想给表格去重或查找匹配项，却记不清该用哪个函数？用任务关键词或函数名查公式，对照示例核对参数，再复制到自己的工作表。还可使用可编辑的表格模板和交付前的检查清单。
+  badges:
+  - 离线速查
+  - 公式示例
+  - 任务搜索
+  highlights:
+  - icon: target
+    title: 按任务找公式
+    description: 输入“去重”等关键词，查看相关函数的语法、参数顺序和操作步骤。
+  - icon: layout
+    title: 可编辑的表格模板
+    description: 预览模板和使用说明，保存或分享 XLSX 文件，在表格软件里继续编辑。
+  - icon: check
+    title: 交付前检查
+    description: 对照检查清单，逐项核对输入数据、公式和显示格式。
+  - icon: clock
+    title: 离线收藏与回看
+    description: 收藏常用条目，或从最近浏览重新打开刚才核对过的公式。
+  faqs:
+  - q: 只知道要去重，不知道函数名怎么查？
+    a: 直接搜索“去重”这样的任务词，找到相关操作步骤或函数示例，再对照自己的数据调整。
+  - q: 可以在这里直接编辑我的工作簿吗？
+    a: 这里主要用来查公式和操作步骤。请在表格软件中打开并编辑自己的工作簿。

@@ -1,0 +1,156 @@
+---
+import Consent from '../components/Consent.astro';
+import '../styles/global.css';
+import { prefix, type Locale } from '../lib/catalog';
+import { trackingEnabled } from '../lib/download';
+interface Props {
+  lang: Locale; path?: string; title: string; description: string;
+  image?: string; schema?: object[]; detail?: boolean; notFound?: boolean;
+}
+const {lang, path = '', title, description, image = '/share.webp', schema = [], detail, notFound} = Astro.props;
+const zh = lang === 'zh';
+const site = Astro.site!;
+const url = new URL(prefix(lang) + path, site);
+const alt = (locale: Locale) => new URL(prefix(locale) + path, site);
+const company = zh ? '深圳矢量一二三科技有限公司' : 'Shenzhen Vector 123 Technology Company Limited';
+const organizationId = new URL('#organization',site);
+const graph = JSON.stringify({
+  '@context':'https://schema.org',
+  '@graph': [
+    { '@type':'Organization', '@id':organizationId, name:'Vector123', legalName:company, url:site },
+    { '@type':'WebSite', '@id':site.href+'#site', name:'Vector123', alternateName:'Vector123 Apps',
+      url:site, publisher:{'@id':organizationId}, inLanguage:['en','zh-CN'] },
+    ...schema
+  ]
+}).replaceAll('<', '\\u003c');
+const email = 'vector123studio@outlook.com';
+// Vector123 Store uses a separate data stream from the blog.
+const production = process.env.CF_PAGES === '1' && process.env.CF_PAGES_BRANCH === 'main';
+const ga4Id = trackingEnabled && !notFound && import.meta.env.PROD && production
+  && site.origin === 'https://store.vector123.com'
+  ? 'G-XDS9F8VCDW'
+  : undefined;
+---
+<!doctype html>
+<html lang={zh ? 'zh-CN' : 'en'} data-ga4-id={ga4Id}>
+<head>
+  <meta charset="UTF-8" />
+  {!zh && !notFound && <script is:inline data-zh={prefix('zh') + path}>
+    // Keep same-site navigation in the selected language even if storage is blocked.
+    if (!document.referrer.startsWith(location.origin + '/')) {
+      let language;
+      try { language = localStorage.getItem('vector123-language'); } catch {}
+      if (language !== 'en' && language !== 'zh') {
+        const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
+        language = languages.map(tag => tag?.toLowerCase().split('-')[0])
+          .find(code => code === 'zh' || code === 'en');
+      }
+      if (language === 'zh') {
+        location.replace(document.currentScript.dataset.zh + location.search + location.hash);
+      }
+    }
+  </script>}
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="icon" href="/favicon.svg" />
+  {notFound ? <meta name="robots" content="noindex" /> : <>
+  <link rel="canonical" href={url} />
+  <link rel="alternate" hreflang="en" href={alt('en')} />
+  <link rel="alternate" hreflang="zh-CN" href={alt('zh')} />
+  <link rel="alternate" hreflang="x-default" href={alt('en')} />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Vector123" />
+  <meta property="og:locale" content={zh ? 'zh_CN' : 'en_US'} />
+  <meta property="og:locale:alternate" content={zh ? 'en_US' : 'zh_CN'} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={url} />
+  <meta property="og:image" content={new URL(image, site)} />
+  <meta property="og:image:alt" content={title} />
+  <meta name="twitter:card" content={detail ? 'summary' : 'summary_large_image'} />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={new URL(image, site)} />
+  <script type="application/ld+json" set:html={graph}></script>
+  </>}
+  <script is:inline>
+    let theme;
+    try { theme = localStorage.getItem('vector123-theme') } catch {}
+    document.documentElement.classList.toggle('dark', theme ? theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
+    document.documentElement.classList.add('js');
+  </script>
+  <script>
+    import { startAnalytics } from '../lib/analytics';
+    startAnalytics(window);
+  </script>
+</head>
+<body class:list={['bg-white dark:bg-darkbg text-ink dark:text-[#F5F5F7] antialiased min-h-screen flex flex-col transition-colors duration-200',detail && 'pb-20 md:pb-0']}>
+  <header id="site-header" data-detail={detail || undefined} class="fixed top-0 inset-x-0 z-40 h-14 transition-all duration-200 border-b border-black/[0.06] dark:border-white/[0.08] bg-white/85 dark:bg-darkbg/85 backdrop-blur-xl">
+    <div class="wrap h-full flex items-center justify-between gap-2">
+      <a href={prefix(lang)} class="flex items-center gap-2.5 group shrink-0">
+        <img src="/favicon.svg" width="28" height="28" alt="" class="dark:invert group-hover:scale-105 transition-transform" />
+        <span class="font-semibold text-[15px] tracking-tight">Vector123</span>
+      </a>
+      <div class="flex items-center gap-2">
+        <nav class="flex p-0.5 rounded-full bg-black/5 dark:bg-white/8 border border-black/5 dark:border-white/6" aria-label={zh?'语言':'Language'}>
+          {(['en','zh'] as const).map(code =>
+            <a lang={code} href={prefix(code)+path} data-language={code} aria-current={lang===code?'page':undefined}
+              class:list={['px-2.5 py-1 rounded-full text-[11px] font-semibold', lang===code ? 'bg-white dark:bg-white/15 shadow-sm' : 'muted']}>
+              {code==='en'?'EN':'中文'}
+            </a>)}
+        </nav>
+        <button type="button" id="theme-toggle-btn" data-action="toggle-theme" aria-label={zh ? "切换深色模式" : "Toggle dark mode"} class="interactive w-8 h-8 rounded-full flex items-center justify-center bg-black/[0.05] dark:bg-white/[0.08] hover:bg-black/[0.09] dark:hover:bg-white/[0.14] border border-black/[0.05] dark:border-white/[0.06] text-ink dark:text-[#F5F5F7] transition-all active:scale-95">
+          <!-- Sun icon (shown in Dark mode) -->
+          <svg class="w-4 h-4 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-14.93 7.07 1.41-1.41m11.32-11.32 1.41-1.41"/>
+          </svg>
+          <!-- Moon icon (shown in Light mode) -->
+          <svg class="w-4 h-4 block dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="flex-1"><slot /></main>
+  <footer class="border-t border-black/6 dark:border-white/8 mt-16 sm:mt-24">
+    <div class="wrap py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs muted">
+      <p>© {new Date().getFullYear()} {company}</p>
+      <div class="flex items-center gap-4">
+        <a href={'mailto:'+email} class="hover:underline">{email}</a>
+        <a href={prefix(lang)+'privacy/'} class="hover:underline">{zh?'网站隐私政策':'Privacy Policy'}</a>
+      </div>
+    </div>
+  </footer>
+  {trackingEnabled && !notFound && path !== 'privacy/' && <Consent {lang} />}
+  <script>
+    document.querySelectorAll<HTMLAnchorElement>('a[data-language]').forEach(link => {
+      link.addEventListener('click', () => {
+        try { localStorage.setItem('vector123-language', link.dataset.language!); } catch {}
+      });
+    });
+    document.querySelectorAll('main img[draggable="false"]').forEach(image => {
+      image.addEventListener('contextmenu', event => event.preventDefault());
+    });
+    const toggle = document.querySelector<HTMLButtonElement>('#theme-toggle-btn')!;
+    const root = document.documentElement;
+    toggle.ariaPressed = String(root.classList.contains('dark'));
+    toggle.addEventListener('click', () => {
+      const dark = root.classList.toggle('dark');
+      toggle.ariaPressed = String(dark);
+      try { localStorage.setItem('vector123-theme', dark ? 'dark' : 'light'); } catch {}
+    });
+    const header = document.querySelector<HTMLElement>('#site-header[data-detail]');
+    if (header) {
+      const update = () => header.classList.toggle('at-top', scrollY < 8);
+      update();
+      addEventListener('scroll', update, {passive:true});
+    }
+  </script>
+</body>
+</html>
+<style>
+  .at-top {background: transparent; border-color: transparent; backdrop-filter: none}
+</style>

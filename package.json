@@ -1,0 +1,30 @@
+{
+  "name": "vector123-store",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "node --test tests/*.test.mjs",
+    "check": "astro check",
+    "pages:dev": "npx --yes wrangler@4.176.0 pages dev dist --ip 127.0.0.1 --port 8788"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.8",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.2",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^24.19.5",
+    "linkedom": "^0.18.15",
+    "typescript": "^5.9.3",
+    "yaml": "^2.9.1"
+  }
+}

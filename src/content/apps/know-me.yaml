@@ -1,0 +1,92 @@
+category: puzzle
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/know-me/icon.webp
+accent: '#afae87'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.knowme
+    name:
+      zh: 情侣默契挑战
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.knowme
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/know-me/hm-1.webp
+    alt: Challenge for friends and couples
+  - src: /images/know-me/hm-2.webp
+    alt: Questions about personal preferences
+  - src: /images/know-me/hm-3.webp
+    alt: Passing the phone to the other player
+  - src: /images/know-me/hm-4.webp
+    alt: Comparing guesses and answers
+  - src: /images/know-me/hm-5.webp
+    alt: Shareable score poster
+  zh:
+  - src: /images/know-me/hm-1.webp
+    alt: 朋友和情侣默契挑战
+  - src: /images/know-me/hm-2.webp
+    alt: 日常偏好问题
+  - src: /images/know-me/hm-3.webp
+    alt: 回答后把手机交给对方猜
+  - src: /images/know-me/hm-4.webp
+    alt: 对照双方答案
+  - src: /images/know-me/hm-5.webp
+    alt: 可分享的默契成绩海报
+en:
+  name: Know Me
+  tagline: See how well you know each other
+  description: Pass one phone between you. One person answers a question and the other guesses what they picked. See which small details you already know about each other and use the surprising answers to start a conversation.
+  badges:
+  - Pass and play
+  - 5 questions
+  - 10 questions
+  highlights:
+  - icon: clock
+    title: Quick or extended rounds
+    description: Choose five or ten questions. Answer first, hand over the phone and let your partner guess.
+  - icon: hand
+    title: Pass the phone
+    description: Make your choice first, then pass the phone over for a guess.
+  - icon: target
+    title: Compare choices
+    description: Compare the guess with the original choice and pick the biggest surprise.
+  - icon: sparkles
+    title: Switch roles
+    description: Trade places next round to test how well you know your partner’s preferences.
+  faqs:
+  - q: How do we take turns on one phone?
+    a: One person answers first and passes the phone to the other to guess. Compare both choices at the reveal.
+  - q: Which round works for a short break?
+    a: Start with five questions. Choose ten for a longer round and swap who answers and who guesses.
+zh:
+  name: 情侣默契挑战
+  tagline: 两个人轮流回答问题，看看彼此有多了解
+  description: 两个人共用一部手机，一个人先给出自己的答案，再让对方猜。猜对的题能看出平时留意过的小细节，答案不一样的题则可以留到揭晓后聊聊，听听彼此为什么这样选。
+  badges:
+  - 同机问答
+  - 5 题快测
+  - 10 题挑战
+  highlights:
+  - icon: clock
+    title: 两种题量
+    description: 选择 5 题快测或 10 题挑战，自己先答，再把手机交给对方猜。
+  - icon: hand
+    title: 轮流作答
+    description: 先独立选好自己的答案，再把手机交给对方做判断。
+  - icon: target
+    title: 揭晓差异
+    description: 揭晓后对照两个人的选择，看看哪一题最出乎意料。
+  - icon: sparkles
+    title: 换个角度再玩
+    description: 下一轮交换答题和猜题的人，看看谁更熟悉对方的偏好。
+  faqs:
+  - q: 两个人怎么用同一部手机答题？
+    a: 一个人先选自己的答案，再把手机交给对方猜，揭晓后就能对照两人的选择。
+  - q: 只有几分钟，选哪一轮合适？
+    a: 先选 5 题快测。想多聊几轮，可以改选 10 题挑战，再交换回答和猜题的角色。

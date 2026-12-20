@@ -1,0 +1,104 @@
+category: tools
+applicationCategory: CommunicationApplication
+visible: true
+featured: false
+order: 0
+publishedAt: '2026-11-21'
+icon: /images/smart-reply/icon.webp
+accent: '#8f4b3a'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.reply.smart
+    name:
+      en: Chinese Smart Reply Assistant
+      zh: 高情商接话助手 · 聊天回复与话题
+    url: https://play.google.com/store/apps/details?id=com.vector123.reply.smart
+    privacy: https://raw.githubusercontent.com/vector123x/tofu-knife-resources/master/chat-flow-privacy-policy.md
+    privacyLang: en
+    version: 1.1.2
+  harmonyOS:
+    versionReleasedAt: '2026-12-07'
+    package: com.vector123.hm.reply.smart
+    name:
+      zh: 高情商接话助手
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.reply.smart
+    privacy: https://vector123.com/legal/chat-flow-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.1.2
+screenshots:
+  en:
+  - src: /images/smart-reply/play-1.webp
+    alt: Pasting a message for suggestions
+  - src: /images/smart-reply/play-2.webp
+    alt: Weekend dinner invitation example
+  - src: /images/smart-reply/play-3.webp
+    alt: Suggested invitation replies
+  - src: /images/smart-reply/play-4.webp
+    alt: Conversation ideas by situation
+  - src: /images/smart-reply/play-5.webp
+    alt: Topic suggestions for a new chat
+  zh:
+  - src: /images/smart-reply/hm-1.webp
+    alt: 粘贴消息查找接话示例
+  - src: /images/smart-reply/hm-2.webp
+    alt: 输入周末吃饭邀约
+  - src: /images/smart-reply/hm-3.webp
+    alt: 可选的邀约回复话术
+  - src: /images/smart-reply/hm-4.webp
+    alt: 按聊天场景查找灵感
+  - src: /images/smart-reply/hm-5.webp
+    alt: 开启对话的话题列表
+en:
+  name: Chinese Smart Reply Assistant
+  tagline: Find a natural reply in Chinese
+  description: Paste a message to find matching replies in a built-in Simplified Chinese collection. Matching works offline on your device. Browse conversation starters, choose a response that sounds natural and adapt it before sending it in your chat.
+  badges:
+  - Local matching
+  - Chinese replies
+  - Favorites
+  highlights:
+  - icon: target
+    title: On-device matching
+    description: Enter a message to find relevant examples in the local Chinese reply collection.
+  - icon: grid
+    title: Choose a situation
+    description: Choose examples for a casual joke, an invitation or a graceful way to end the conversation.
+  - icon: sparkles
+    title: Start a conversation
+    description: Browse questions about hobbies, everyday life and imaginary situations.
+  - icon: check
+    title: Save useful lines
+    description: Search by keyword and keep favorite replies and topics for another conversation.
+  faqs:
+  - q: Does it generate a brand-new response to my message?
+    a: It matches your text against built-in examples on the device. Copy a suggestion and personalize it before sending.
+  - q: Does the English product page mean the app offers English replies?
+    a: The built-in replies and topics are currently in Simplified Chinese. Search with Chinese keywords and save useful examples.
+zh:
+  name: 高情商接话助手
+  tagline: 离线查找中文接话示例，按聊天场景挑选话题
+  description: 收到消息却一时想不到怎么回？粘贴对方的话，在手机上离线匹配内置的简体中文回复。也可以按聊天场景翻找话题，把合适的句子复制出来，改成自己的口吻再发送。
+  badges:
+  - 本地匹配
+  - 简体中文
+  - 话题收藏
+  highlights:
+  - icon: target
+    title: 本地匹配
+    description: 输入一句话，从内置的中文示例中查找与当前消息相近的回复。
+  - icon: grid
+    title: 按场景接话
+    description: 从日常调侃、发出邀约到礼貌结束对话，按当前场景挑选表达。
+  - icon: sparkles
+    title: 另起话题
+    description: 从日常生活、兴趣爱好和假设问题中找一个适合当下的话题。
+  - icon: check
+    title: 收藏常用句
+    description: 用关键词搜索并收藏常用回复和话题，下次直接找回来。
+  faqs:
+  - q: 它会根据消息生成一条全新的回答吗？
+    a: 输入或粘贴消息后，应用在设备上匹配内置的回复示例。选好后可以复制到聊天框，自行修改再发送。
+  - q: 官网有英文介绍，里面也有英文话术吗？
+    a: 目前内置回复和话题为简体中文。可以用中文关键词搜索并收藏常用表达。

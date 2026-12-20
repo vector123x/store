@@ -1,0 +1,94 @@
+category: tools
+visible: true
+featured: false
+order: 0
+publishedAt: '2020-01-16'
+icon: /images/qr-code-kit/icon.webp
+accent: '#965554'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.toolbox.qrcode
+    name:
+      en: QRCodeKit - Scan & Create QR
+      zh: QRCodeKit - 扫一扫二维码、条形码 & 制作二维码
+    url: https://play.google.com/store/apps/details?id=com.vector123.toolbox.qrcode
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/qr-code-kit-privacy-policy.md
+    privacyLang: en
+    version: 2.0.7
+screenshots:
+  en:
+  - src: /images/qr-code-kit/play-1.webp
+    alt: QR scanner view
+  - src: /images/qr-code-kit/play-2.webp
+    alt: History with a Wi-Fi entry
+  - src: /images/qr-code-kit/play-3.webp
+    alt: QR code type selector
+  - src: /images/qr-code-kit/play-4.webp
+    alt: Wi-Fi encryption settings
+  - src: /images/qr-code-kit/play-5.webp
+    alt: Contact fields for a vCard code
+  zh:
+  - src: /images/qr-code-kit/play-1.webp
+    alt: 二维码扫描界面
+  - src: /images/qr-code-kit/play-2.webp
+    alt: 含无线网络条目的扫码历史
+  - src: /images/qr-code-kit/play-3.webp
+    alt: 选择要生成的二维码类型
+  - src: /images/qr-code-kit/play-4.webp
+    alt: 无线网络加密设置
+  - src: /images/qr-code-kit/play-5.webp
+    alt: 名片二维码的联系人信息
+en:
+  name: QRCodeKit
+  tagline: Scan barcodes and create QR codes
+  description: Scan QR codes and barcodes or create a code for a website, network or contact. Match the colors and logo to a project, then export a transparent version for a business card, a poster or a printed sign.
+  badges:
+  - Scanning
+  - vCard codes
+  - Transparency
+  highlights:
+  - icon: target
+    title: Scan existing codes
+    description: Read a QR code or barcode to inspect its contents.
+  - icon: grid
+    title: Codes for different tasks
+    description: Make separate codes for a website, a Wi-Fi connection or an email address.
+  - icon: layout
+    title: Contact cards
+    description: Encode contact details as a vCard for an in-person introduction.
+  - icon: palette
+    title: Style and export
+    description: Set foreground and background colors, add a logo or export with transparency.
+  faqs:
+  - q: Which code should I use for exchanging contact details?
+    a: Choose vCard for several contact fields. For a single website or email address, choose that specific code type.
+  - q: How do I remove the white box around a code on a poster?
+    a: Export with a transparent background. Check the contrast against the poster and test the final code with a scanner.
+zh:
+  name: QRCodeKit
+  tagline: 识别条形码和二维码，自定义生成要分享的码
+  description: 扫描二维码和条形码，也能把网址、WiFi 信息或联系人做成自己的二维码。给不同用途的码换上合适的颜色和标志，导出透明背景版本，放进名片、海报或店内指引。
+  badges:
+  - 扫码识别
+  - 名片二维码
+  - 透明背景
+  highlights:
+  - icon: target
+    title: 扫码读取
+    description: 用手机读取二维码或条形码，查看其中包含的信息。
+  - icon: grid
+    title: 多种二维码
+    description: 可以分别为网站、WiFi 连接和电子邮件地址创建二维码。
+  - icon: layout
+    title: 电子名片
+    description: 把姓名与联系方式做成 vCard 二维码，方便见面时交换资料。
+  - icon: palette
+    title: 外观与导出
+    description: 分别设置前景色和底色，加入标志或导出透明背景图片。
+  faqs:
+  - q: 交换联系方式应该生成哪种码？
+    a: 想让对方获取多项联系资料时选 vCard。只分享网址或邮箱时可以直接选对应类型。
+  - q: 把二维码放在彩色海报上，怎样去掉白底？
+    a: 选择透明背景导出，让海报底色透出来。放好后检查前景与底色的对比并试扫。

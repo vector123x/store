@@ -1,0 +1,93 @@
+category: life
+applicationCategory: HealthApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/growth-tracker/icon.webp
+accent: '#a9f1cb'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-07'
+    package: com.vector123.hm.grow_track
+    name:
+      zh: 身高成长记录
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.grow_track
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/growth-tracker/hm-1.webp
+    alt: Height entry slider
+  - src: /images/growth-tracker/hm-2.webp
+    alt: Separate growth curves for each child
+  - src: /images/growth-tracker/hm-3.webp
+    alt: Weekly, monthly and full history
+  - src: /images/growth-tracker/hm-4.webp
+    alt: Calculated change in height
+  - src: /images/growth-tracker/hm-5.webp
+    alt: Local record storage
+  zh:
+  - src: /images/growth-tracker/hm-1.webp
+    alt: 滑动输入孩子身高
+  - src: /images/growth-tracker/hm-2.webp
+    alt: 多名儿童的独立成长曲线
+  - src: /images/growth-tracker/hm-3.webp
+    alt: 七天、三十天及全部身高记录
+  - src: /images/growth-tracker/hm-4.webp
+    alt: 身高增长幅度统计
+  - src: /images/growth-tracker/hm-5.webp
+    alt: 本机记录保存说明
+en:
+  name: Height Tracker
+  tagline: Record a child’s height over time
+  description: Record each height measurement with a date and watch the points form a growth curve. Separate profiles keep siblings’ measurements apart, so you can review a recent change or look back across several years.
+  badges:
+  - Profiles
+  - Height chart
+  - Unit options
+  highlights:
+  - icon: layout
+    title: Separate profiles
+    description: Switch profiles to review one child’s measurements at a time.
+  - icon: clock
+    title: Dated entries
+    description: Keep the original date and height together for each measurement.
+  - icon: chart
+    title: Growth over time
+    description: See which stretches of the curve show the largest changes.
+  - icon: target
+    title: Units and time ranges
+    description: Switch between centimeters and inches, then compare the past week, month or full history.
+  faqs:
+  - q: Will two children’s heights share one curve?
+    a: Each child has a separate profile. Select the right child before entering a measurement and date.
+  - q: How do I see just the past month of measurements?
+    a: Choose the last 30 days. You can also narrow the view to seven days or show all entries.
+zh:
+  name: 身高成长记录
+  tagline: 分次记录孩子身高，在曲线上查看成长变化
+  description: 把每次量到的身高按日期记下来，沿着成长曲线回看一段时间里的变化。家里有多个孩子时，可以分别建立记录，让每个孩子的身高数据和曲线都清楚地归在一起。
+  badges:
+  - 多孩档案
+  - 身高曲线
+  - 单位切换
+  highlights:
+  - icon: layout
+    title: 多个孩子独立记录
+    description: 切换孩子的档案，分别查看每个人的测量历史。
+  - icon: clock
+    title: 按日期登记
+    description: 为每次测量留下日期和身高，回头能找到当时的具体数值。
+  - icon: chart
+    title: 成长曲线
+    description: 把前后几次记录连成曲线，直观看到哪段时间变化较多。
+  - icon: target
+    title: 单位与时间范围
+    description: 可切换厘米和英寸，查看最近 7 天、30 天或全部身高记录。
+  faqs:
+  - q: 家里两个孩子的身高会画在同一条曲线上吗？
+    a: 每个孩子都有独立档案。测量前切到对应的孩子，再录入日期和身高。
+  - q: 怎样只看最近一个月的身高变化？
+    a: 把时间范围切到最近 30 天。还可以改看最近 7 天或全部记录。

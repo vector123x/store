@@ -1,0 +1,92 @@
+category: puzzle
+visible: true
+featured: false
+order: 0
+publishedAt: '2026-11-27'
+icon: /images/water-sort/icon.webp
+accent: '#888a8d'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-27'
+    package: com.vector123.hm.watersort
+    name:
+      zh: 倒水排序迷局
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.watersort
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.25
+screenshots:
+  en:
+  - src: /images/water-sort/hm-1.webp
+    alt: Sorting mixed colors into separate tubes
+  - src: /images/water-sort/hm-2.webp
+    alt: Five random difficulty levels
+  - src: /images/water-sort/hm-3.webp
+    alt: Undoing a move in level one
+  - src: /images/water-sort/hm-4.webp
+    alt: Symbols distinguishing similar colors
+  - src: /images/water-sort/hm-5.webp
+    alt: Custom themes and liquid colors
+  zh:
+  - src: /images/water-sort/hm-1.webp
+    alt: 将混合颜色分入不同试管
+  - src: /images/water-sort/hm-2.webp
+    alt: 五档随机关卡难度
+  - src: /images/water-sort/hm-3.webp
+    alt: 第一关撤销上一步
+  - src: /images/water-sort/hm-4.webp
+    alt: 用图案区分相近颜色
+  - src: /images/water-sort/hm-5.webp
+    alt: 自定义主题和液体颜色
+en:
+  name: Water Sort
+  tagline: Sort layers of colored water
+  description: Sort layers of colored water until each occupied tube holds a single color. Check the top layer and free space before every pour. An empty tube gives you room to move, but deciding when to use it is part of the puzzle.
+  badges:
+  - Offline play
+  - Color sort
+  - New boards
+  highlights:
+  - icon: hand
+    title: Tap to pour
+    description: Choose a source tube and tap the destination for the pour.
+  - icon: palette
+    title: Match the top layer
+    description: Pour into an empty tube or onto the same color with room to spare.
+  - icon: target
+    title: Plan the free space
+    description: Decide which layer to uncover before using the last empty slot.
+  - icon: grid
+    title: Fresh arrangements
+    description: A fresh arrangement of colors gives you a new puzzle once you finish a level.
+  faqs:
+  - q: Why can’t I pour into a tube that has space?
+    a: Unless the tube is empty, the top color must match the layer you’re pouring. There must also be enough room.
+  - q: When is a board complete?
+    a: Finish by leaving a single color in each occupied tube. The next board has a new arrangement.
+zh:
+  name: 倒水排序迷局
+  tagline: 规划每次倒水的顺序，让每支试管只留一种颜色
+  description: 几支试管、几层混在一起的颜色，怎样才能把它们各自归到一处？留意顶部颜色和剩余空间，利用空管暂存液体，为下一次倒水腾出位置，直到每支非空试管只剩一种颜色。
+  badges:
+  - 离线闯关
+  - 同色排序
+  - 动态出题
+  highlights:
+  - icon: hand
+    title: 点选倒水
+    description: 先选装有液体的试管，再点想倒入的目标管。
+  - icon: palette
+    title: 同色归类
+    description: 只能倒入空管或顶部同色且空间足够的试管。
+  - icon: target
+    title: 安排空位
+    description: 先想好下一步需要露出哪种颜色，再决定把顶层暂放在哪。
+  - icon: grid
+    title: 新的颜色组合
+    description: 过关后继续生成新的颜色组合，每局都需要重新安排倒水顺序。
+  faqs:
+  - q: 目标试管明明有空位，为什么倒不进去？
+    a: 除了空管，目标管顶层还必须和倒出的颜色相同，而且剩余空间要足够。
+  - q: 什么时候算完成一关？
+    a: 每支非空试管都只剩一种颜色时就完成了，下一关会换一组颜色排列。

@@ -1,0 +1,93 @@
+category: tools
+applicationCategory: FinanceApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/true-hourly/icon.webp
+accent: '#474c9e'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-20'
+    package: com.vector123.hm.truehourly
+    name:
+      zh: 工资时薪计算
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.truehourly
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/true-hourly/hm-1.webp
+    alt: Hourly pay including commute and overtime
+  - src: /images/true-hourly/hm-2.webp
+    alt: Breakdown of working and travel time
+  - src: /images/true-hourly/hm-3.webp
+    alt: Job comparison by income and time
+  - src: /images/true-hourly/hm-4.webp
+    alt: Break-even pay for a job change
+  - src: /images/true-hourly/hm-5.webp
+    alt: Sharing preview with income hidden
+  zh:
+  - src: /images/true-hourly/hm-1.webp
+    alt: 计入加班和通勤后的实际时薪
+  - src: /images/true-hourly/hm-2.webp
+    alt: 工作、加班与通勤时间明细
+  - src: /images/true-hourly/hm-3.webp
+    alt: 对比不同工作的收入与时间
+  - src: /images/true-hourly/hm-4.webp
+    alt: 换工作保本收入测算
+  - src: /images/true-hourly/hm-5.webp
+    alt: 默认隐藏收入的分享预览
+en:
+  name: True Hourly Pay
+  tagline: See what you earn per hour
+  description: What happens to your hourly rate when a job adds an hour of travel each day? Enter monthly pay, working days, regular hours, overtime and commuting time. Compare three rates based on how much time you count.
+  badges:
+  - Hourly rates
+  - Commute
+  - Time chart
+  highlights:
+  - icon: clock
+    title: Regular hours
+    description: Get a baseline from monthly pay, days worked and regular daily hours.
+  - icon: chart
+    title: Include overtime
+    description: Include extra hours to see how the rate changes at the same monthly pay.
+  - icon: layout
+    title: Count the commute
+    description: Add travel in both directions for a door-to-door view of time spent.
+  - icon: grid
+    title: Break down the day
+    description: Use the time breakdown to see how much of a working day goes to the commute.
+  faqs:
+  - q: Why does a single salary produce three hourly rates?
+    a: The first uses regular hours, the next adds overtime and the third also includes travel in both directions.
+  - q: Which two figures isolate the effect of commuting?
+    a: Compare the rate including overtime with the one that also counts travel. The estimates use your entries and do not calculate payroll.
+zh:
+  name: 工资时薪计算
+  tagline: 把加班和通勤算进去，比较不同工作的实际时薪
+  description: 同样的月薪，如果每天多花一小时在路上，每小时投入对应的收入会差多少？填入工作天数、工时、加班和通勤时间，对照三种时薪结果，比较不同工作的时间成本。
+  badges:
+  - 三种时薪
+  - 通勤成本
+  - 工时图表
+  highlights:
+  - icon: clock
+    title: 正常工时
+    description: 用月薪、当月工作天数和每日工时算出基础时薪。
+  - icon: chart
+    title: 加班后时薪
+    description: 把额外工作时间加进去，查看月薪不变时每小时收入的变化。
+  - icon: layout
+    title: 通勤成本
+    description: 进一步加入上下班路程，比较离家到回家这段时间对应的时薪。
+  - icon: grid
+    title: 时间分布
+    description: 在时间图表中比较正常工作、加班与通勤各占多少时间。
+  faqs:
+  - q: 为什么输入一份月薪会得到三个时薪？
+    a: 三次计算采用的时间范围不同，依次按正常工时、加上加班、再加上往返通勤计算。
+  - q: 想单独看通勤的影响，应该对比哪两项？
+    a: 保持工资和工作时间不变，对照加班后时薪与计入通勤后的结果。这里按输入时间估算，不是工资结算单。

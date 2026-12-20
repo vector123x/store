@@ -1,0 +1,92 @@
+category: puzzle
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/dual-pong/icon.webp
+accent: '#947294'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-12-01'
+    package: com.vector123.hm.dualpong
+    name:
+      zh: 双人同屏对战
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.dualpong
+    privacy: https://vector123.com/legal/app-privacy-policy.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/dual-pong/hm-1.webp
+    alt: Two players facing each other on one device
+  - src: /images/dual-pong/hm-2.webp
+    alt: Timed reaction and target finding games
+  - src: /images/dual-pong/hm-3.webp
+    alt: Hold and release precision challenge
+  - src: /images/dual-pong/hm-4.webp
+    alt: Paddle match with different ball modes
+  - src: /images/dual-pong/hm-5.webp
+    alt: Five offline activities for two players
+  zh:
+  - src: /images/dual-pong/hm-1.webp
+    alt: 两人面对面同屏互动
+  - src: /images/dual-pong/hm-2.webp
+    alt: 反应速度与寻找目标比拼
+  - src: /images/dual-pong/hm-3.webp
+    alt: 按住变化再松手锁定目标
+  - src: /images/dual-pong/hm-4.webp
+    alt: 滑动挡板接球与多种对战模式
+  - src: /images/dual-pong/hm-5.webp
+    alt: 五种离线双人互动项目
+en:
+  name: Two Player Challenge
+  tagline: Play head-to-head on one phone
+  description: Put a phone between two players and turn a spare minute into a face-to-face challenge. Five games test different skills, from rapid tapping to spotting a target or waiting for the right signal.
+  badges:
+  - Two players
+  - 5 games
+  - Reflex tests
+  highlights:
+  - icon: hand
+    title: Claim territory
+    description: Tap your side repeatedly to push the dividing line toward your opponent.
+  - icon: zap
+    title: Wait for green
+    description: In the reaction round, wait for green. Tapping a false signal gives the other player a point.
+  - icon: target
+    title: Spot the target
+    description: Race to find the requested shape on two mirrored boards.
+  - icon: clock
+    title: Against the clock
+    description: Play a 30-second territory round or practice tapping on your own.
+  faqs:
+  - q: Why did the other player score when I tapped first?
+    a: Wait for green in the reaction game. An early tap or a false signal gives the point to the other player.
+  - q: Do both players need a phone?
+    a: Share one screen and play on opposite sides. Try the 30-second territory round for a quick match.
+zh:
+  name: 双人同屏对战
+  tagline: 两人共用一部手机，通过点击和滑动比拼反应
+  description: 两个人坐在桌子两边，一部手机就能开局。五种同屏玩法里，有的要连续点击争夺地盘，有的要等准信号或找出目标，聚会时换个项目就能再比一轮。
+  badges:
+  - 同屏双人
+  - 5 种玩法
+  - 反应挑战
+  highlights:
+  - icon: hand
+    title: 区域争夺
+    description: 连续点击自己的区域，把分界线往对方那边推。
+  - icon: zap
+    title: 反应抢按
+    description: 反应抢按要等绿灯出现，提前按下或误点假信号就会给对方加分。
+  - icon: target
+    title: 镜像找图
+    description: 双方看着镜像排列的图形，抢先找到这一轮指定的目标。
+  - icon: clock
+    title: 限时对局
+    description: 区域点击可选 30 秒限时模式，也可以单人练习手速。
+  faqs:
+  - q: 为什么先按屏幕反而给对方加分？
+    a: 反应抢按要等绿色信号出现。提前点击或误点假信号，都会给对方加分。
+  - q: 两个人要各自准备一部手机吗？
+    a: 只用一部，两人在屏幕两侧操作。想快速比一局，可以试试 30 秒区域点击。

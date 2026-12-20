@@ -1,0 +1,93 @@
+category: efficiency
+applicationCategory: FinanceApplication
+visible: true
+featured: false
+order: 0
+publishedAt: null
+icon: /images/expense-ledger/icon.webp
+accent: '#fabf48'
+platforms:
+  harmonyOS:
+    versionReleasedAt: '2026-11-28'
+    package: com.vector123.hm.caichoushu.finance
+    name:
+      zh: 记账笔笔清
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.caichoushu.finance
+    privacy: https://vector123.com/legal/app-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.3
+screenshots:
+  en:
+  - src: /images/expense-ledger/hm-1.webp
+    alt: Account balance and recent transactions
+  - src: /images/expense-ledger/hm-2.webp
+    alt: Spending breakdown by category
+  - src: /images/expense-ledger/hm-3.webp
+    alt: Monthly budget usage
+  - src: /images/expense-ledger/hm-4.webp
+    alt: Transaction search and filters
+  - src: /images/expense-ledger/hm-5.webp
+    alt: Net assets across three accounts
+  zh:
+  - src: /images/expense-ledger/hm-1.webp
+    alt: 账户总余额与近期交易
+  - src: /images/expense-ledger/hm-2.webp
+    alt: 按类别查看支出占比
+  - src: /images/expense-ledger/hm-3.webp
+    alt: 月度预算使用进度
+  - src: /images/expense-ledger/hm-4.webp
+    alt: 搜索和筛选交易记录
+  - src: /images/expense-ledger/hm-5.webp
+    alt: 三个账户的净资产汇总
+en:
+  name: Expense Ledger
+  tagline: Track spending across accounts
+  description: Record income and expenses as they happen. The overview brings balances, monthly totals and recent transactions together, while category reports show how actual spending compares with the amounts you planned.
+  badges:
+  - Offline log
+  - Budgets
+  - Reports
+  highlights:
+  - icon: zap
+    title: Everyday entries
+    description: Keep incoming payments and purchases distinct as you log them.
+  - icon: layout
+    title: Account overview
+    description: Check balances, monthly income, outgoings and recent entries together.
+  - icon: target
+    title: Budget progress
+    description: Set a monthly budget or a separate limit for each category. Reports show how much you have used.
+  - icon: chart
+    title: Spending breakdown
+    description: Compare category totals to decide which transactions to review.
+  faqs:
+  - q: How do I check what’s left for meals this month?
+    a: Set a dining budget and check the category’s used percentage and remaining amount separately from the monthly total.
+  - q: How can I trace a change in my monthly balance?
+    a: Start with monthly income and expenses, then use the category breakdown to locate the transactions to review.
+zh:
+  name: 记账笔笔清
+  tagline: 分账户记录收支，用报表对照预算
+  description: 平时随手记下一笔收入或支出，月底就能从总览看到余额、当月结余和最近交易。再按分类查看报表，把实际花销和预算放在一起，找出这个月变化最大的项目。
+  badges:
+  - 离线记账
+  - 分类预算
+  - 收支报表
+  highlights:
+  - icon: zap
+    title: 日常收支
+    description: 分别记下收入和支出，保留每笔钱的来处和用途。
+  - icon: layout
+    title: 账户总览
+    description: 在同一处查看账户余额、当月收支和近期记录。
+  - icon: target
+    title: 预算进度
+    description: 按月或分类设置预算，查看每类支出的使用比例和剩余额度。
+  - icon: chart
+    title: 分类报表
+    description: 回看各类花销所占的份额，找到想进一步核对的支出。
+  faqs:
+  - q: 只想控制每月餐费，怎么查看还能花多少？
+    a: 为餐饮分类设置预算，再看这一类的使用比例和剩余额度，其他支出可在月度总览查看。
+  - q: 怎样查本月结余是由哪些收支组成的？
+    a: 先看总览里的当月收入和支出，再用分类报表找到要核对的项目，回查相应交易。

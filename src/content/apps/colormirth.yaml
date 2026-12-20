@@ -1,0 +1,103 @@
+category: visual
+visible: true
+featured: true
+order: 6
+publishedAt: '2026-11-28'
+icon: /images/colormirth/icon.webp
+accent: '#c38f9b'
+platforms:
+  googlePlay:
+    usPrice: 0
+    priceCheckedAt: '2026-12-19'
+    package: com.vector123.colormirth.colorbynumber
+    name:
+      en: 'ColorMirth: Color by Number'
+      zh: 数字填色画室 - 离线解压涂色书
+    url: https://play.google.com/store/apps/details?id=com.vector123.colormirth.colorbynumber
+    privacy: https://github.com/vector123x/tofu-knife-resources/blob/master/colormirth-privacy-policy.md
+    privacyLang: en
+    version: 1.0.2
+  harmonyOS:
+    versionReleasedAt: '2026-12-07'
+    package: com.vector123.hm.colormirth.colorbynumber
+    name:
+      zh: 数字填色画室
+    url: https://appgallery.huawei.com/app/detail?id=com.vector123.hm.colormirth.colorbynumber
+    privacy: https://vector123.com/legal/colormirth-privacy-policy-hm.html
+    privacyLang: zh-CN
+    version: 1.0.2
+screenshots:
+  en:
+  - src: /images/colormirth/play-1.webp
+    alt: Coloring a fox in a scarf by number
+  - src: /images/colormirth/play-2.webp
+    alt: Gallery of 224 individual pictures
+  - src: /images/colormirth/play-3.webp
+    alt: Animal Seasons theme album
+  - src: /images/colormirth/play-4.webp
+    alt: Resume a partly colored drawing
+  - src: /images/colormirth/play-5.webp
+    alt: Save or share a finished picture
+  zh:
+  - src: /images/colormirth/hm-1.webp
+    alt: 按数字给围巾小狐狸填色
+  - src: /images/colormirth/hm-2.webp
+    alt: 224 幅免费单幅画作列表
+  - src: /images/colormirth/hm-3.webp
+    alt: 小动物的四季主题画集
+  - src: /images/colormirth/hm-4.webp
+    alt: 继续上次未完成的石榴线稿
+  - src: /images/colormirth/hm-5.webp
+    alt: 保存或分享翠鸟作品
+en:
+  name: ColorMirth
+  tagline: Color pictures by number
+  description: Choose a line drawing, pick a color and tap the matching numbers to bring the scene to life. Spend a few minutes on a dessert illustration or work through a detailed landscape over several sessions, even offline.
+  badges:
+  - Offline coloring
+  - Color hints
+  - 224 free pictures
+  highlights:
+  - icon: grid
+    title: Browse by subject
+    description: Choose among animals, plants, desserts and geometric designs to suit your mood.
+  - icon: palette
+    title: Follow the numbers
+    description: Pick a swatch and fill the regions marked with its number.
+  - icon: target
+    title: Catch tiny gaps
+    description: Zoom in on small shapes and use a hint to find the last empty areas of a color.
+  - icon: clock
+    title: Resume a picture
+    description: Progress stays on your device so you can reopen a picture and carry on.
+  faqs:
+  - q: How do I find the last gap for a color?
+    a: Select the color and use a hint to locate an empty area. Pinch to zoom if it’s too small to tap.
+  - q: Can I leave a picture unfinished and resume later?
+    a: Yes. Progress stays on your device. You can keep coloring free pictures and artwork you’ve already unlocked offline.
+zh:
+  name: 数字填色画室
+  tagline: 挑选线稿按编号填色，离线也能继续画
+  description: 从一幅线稿开始，选中颜色，找到对应的数字，逐格填出完整画面。可以挑一张甜点小图在等车时涂几笔，也可以慢慢完成一幅风景画，离线时也能接着上次的进度画。
+  badges:
+  - 离线填色
+  - 色号提示
+  - 224 幅免费画作
+  highlights:
+  - icon: grid
+    title: 主题画廊
+    description: 在动物、植物、甜点和几何图案之间切换，按心情挑一幅线稿。
+  - icon: palette
+    title: 色号指引
+    description: 点选色板上的颜色，再依次填入画面中标着相同数字的区域。
+  - icon: target
+    title: 找到遗漏的小块
+    description: 双指放大细小色块，用提示找到当前色号还没填完的区域。
+  - icon: clock
+    title: 接着上次画
+    description: 填色进度保存在设备上，重新打开作品就能继续完成剩下的部分。
+  faqs:
+  - q: 选中的色号还差一小块，怎么找？
+    a: 先选中这个颜色，再使用提示定位尚未填色的区域。双指放大后更容易点中细小色块。
+  - q: 没画完就退出，下次还能接着画吗？
+    a: 可以，进度保存在本机。重新打开画作就能接着画，免费和已解锁的画作都能离线填色。
